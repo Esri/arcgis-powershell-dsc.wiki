@@ -119,6 +119,9 @@ PowerShell.exe -Command "& Set-ExecutionPolicy RemoteSigned -Force;winrm quickco
 ## Appendix B - Install-PreReqs.ps1
 
 Use the given PowerShell script to Push the ArcGIS module from Orchestrating Machine to the Remote Machine. (Pass in Comma Separated List of Remote Machines in the Deployment and ModuleSourcePath on the Orchestrating Machine. If Necessary edit the Version of the Module in the script.)
+```powershell
+Install-Prereqs.ps1 -ServerMachines [Comma separated list of all target machines of the configuration] -ModuleSourcePath [module network address or local path]
+```
 
 ``` powershell
 Param(
