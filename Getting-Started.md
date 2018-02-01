@@ -26,7 +26,7 @@ winrm quickconfig
 * Download software installers and licenses from myesri.com. 
 * If your ArcGIS deployment spans more than a single machine, then use one of the following options -
     * Add the Files to a FileShare. Grant permissions on the FileShare to the Local System Account of the Machines on which Installations needs to execute. The LCM (Local Configuration Manager) component of PowerShell DSC runs as the Windows Local System Account
-    * Manually copy Files and Licenses to each of the Machines.
+    * Manually copy software installation files and Licenses to each of the Remote Machines in the deployment.
 * Edit the desired JSON configuration file. (Examples can be found in the SampleConfigs folder)
 * Run the Configure-ArcGIS commandlet and provide the path to the configuration file as an input parameter. Mode and Credential are optional arguments
 ```powershell
@@ -42,7 +42,7 @@ or simply,
 * Download software installers and licenses from myesri.com
 * If your ArcGIS deployment spans more than a single machine, then use one of the following options -
     * Add the Files to a FileShare. Grant permissions on the FileShare to the Local System Account of the Machines on which Installations needs to execute. The LCM (Local Configuration Manager) component of PowerShell DSC runs as the Windows Local System Account
-    * Manually copy Files and Licenses to each of the Machines.
+    * Manually copy software installation files and Licenses to each of the Remote Machines in the deployment.
 * Install the ArcGIS module using the command Install-Module arcgis.
 * Download sample configuration files from the GitHub repository.
 * Edit the desired JSON configuration file. 
