@@ -84,7 +84,7 @@
 			* **Path** - The path to the installer file that should be installed. 
 		* **AdminAccessEnabled** - (Optional) Default value is False. Enables access to Server Manager and Server Admin Directories.
 	* **Federation**
-		* **PortalHostName** - (Optional) Required when federating specialised server with a remote Portal
+		* **PortalHostName** - (Optional) Required when federating specialised server with a remote Portal. (Needs to be a FQDN)
 		* **PortalPort** - (Optional)  Required when federating specialised server with a remote Portal
 		* **PortalContext** - (Optional)  Required when federating specialised server with a remote Portal
 		* **PrimarySiteAdmin** - A primary admin user for Portal with which the GIS Site will be federated with.
