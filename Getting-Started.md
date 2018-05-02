@@ -5,16 +5,13 @@
 * 10.6
 
 ## Supported OS Platforms
-* Windows 7 or Windows Server 2008 (R2)
-  - WMF 5 (Recommended) or WMF 4 (Minimum requirement) must be installed.
-
 * Windows 8 (8.1) or Windows Server 2012 (R2)
   - WMF 5 (Recommended) or WMF 4 (Minimum requirement) is preinstalled.
 
 * Windows 10 or Windows Server 2016
   - WMF 5 (Recommended) is preinstalled. Nothing more to install
 
-**Note** - For client SKUs' (Windows 7,8.x,10), run the following commands i.e. Windows 8.1 and 10 to enable Windows PS Remoting.
+**Note** - For client SKUs' (8.x, 10), run the following commands i.e. Windows 8.1 and 10 to enable Windows PS Remoting.
 ```powershell
 Set-ExecutionPolicy RemoteSigned
 winrm quickconfig
