@@ -107,7 +107,7 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 			* **Path** - The path to the web adaptor's Installer file that should be installed. 
 		* **AdminAccessEnabled** - (Optional) This enables access to ArcGIS Server Manager and the ArcGIS Server Admin Directory. The default value is `false`. 
 	* **LoadBalancer** - Load Balancer requires IIS URL Rewrite Module 2 and Microsoft Application Request Routing 3.0
-		* **InstallerPath** - Array of the module details needed to be installed to make Load Balancer work 
+		* **InstallerPath** - Array of two blocks giving details of the modules that need to be installed to make Load Balancer work 
 			* **FilePath** - File Path of Module. 
 			* **Name** - Name of the Module. 
 			* **ProductId** - Product Id of the Module. 
