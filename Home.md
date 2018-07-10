@@ -22,6 +22,6 @@ The following group of workflows will install and configure a specific ArcGIS Se
 
 [Deploy an ArcGIS Image Server site on one machine](Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
 
-All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://devtopia.esri.com/WebGIS/arcgis-automation-dsc/tree/master/SampleConfigs) folder of this repository. For a guide to the variables you'll edit, see the [Variables reference page](Variables-reference-page-for-JSON-configuration-files).
+All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs) folder of this repository. For a guide to the variables you'll edit, see the [Variables reference page](Variables-reference-page-for-JSON-configuration-files).
 
 We also provide [two sample scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module) from your workstation to a remote machine, or to the PsModule Path.
