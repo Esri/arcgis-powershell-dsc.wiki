@@ -3,6 +3,7 @@
 * 10.5
 * 10.5.1
 * 10.6
+* 10.6.1
 
 ## Supported OS Platforms
 * Windows 8 (8.1) or Windows Server 2012 (R2)
