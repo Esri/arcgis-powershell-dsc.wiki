@@ -24,6 +24,7 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 	* **Credentials**
 		* **ServiceAccount** - The Windows user account that will be used to install and run the different services of the components. Set the 'IsDomainAccount' Parameter to 'true' if the ServiceAccount is a domain account.
 		* **PrimarySiteAdmin** - A primary administrator user for the different components of ArcGIS Enterprise.
+		* **ADServiceUser** - An Active Directory Service user for enabling use of Integrated Windows Authentication with your portal.
 	* **SslRootOrIntermediate** - (Optional) - Can have multiple blocks of Root and Intermediate CA Certificates
 		* **Alias** - Root and Intermediate CA Certificate Alias
 		* **Path** -  Root and Intermediate CA Certificate Path
@@ -54,6 +55,7 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 		* **LicenseFilePath** - The Path where your [.pvrc] or [.ecp] license file from My Esri resides.
 		* **LicensePassword** - (Optional) License Password associated with the License File.
 		* **ContentDirectoryLocation** - The path where content of your new site will be initialized. Generally, it is the `ContentDir` mentioned above, followed by `\arcgisportal\content`, but it can be a completely independent path as well.
+		* **EnableAutomaticAccountCreation** - (Optional) Set this Boolean to enable Automatic Account Creation if Integrated Windows Authentication is enabled by specifying 'ADServiceUser' Credential in the Credentials block.
 		* **SslCertifcate**
 			* **Path** - The file path of your SSL Certificate. A local or network share address of the certificate that needs to be installed on the portal's Web Adaptor.
 			* **Password** - The password of the SSL certificate to be installed.
