@@ -11,9 +11,10 @@ If there is a newer version of the PowerShell DSC Module in this repository, add
 
 ## Edit your configuration files
 
-Retrieve all of the JSON configuration files you used in your initial installation effort. You only need to make two changes to each file:
+Retrieve all of the JSON configuration files you used in your initial installation effort. You only need to make three changes to each file:
 1. Modify the `Version` parameter to match the version you are upgrading *to*.
 2. Add a new parameter, `OldVersion`, and specify it as the version you are upgrading *from*.
+3. Change the paths to the installer and authorization files you obtained from My Esri.
 
 ## Run the upgrade
 
