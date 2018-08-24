@@ -1,6 +1,6 @@
 If you want to uninstall an ArcGIS Enterprise deployment you had installed using the PowerShell DSC Module, you can do so by running the same command as for installation. Note that uninstalling is *not* required in order to upgrade your deployment to a new version; the PowerShell DSC Module is capable of running an in-place upgrade using the `Configure-ArcGIS` cmdlet.
 
-Learn how to upgrade ArcGIS Enterprise with the PowerShell DSC Module (link)
+Learn how to upgrade ArcGIS Enterprise with the PowerShell DSC Module [(link)](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-an-ArcGIS-Enterprise-deployment)
 
 ## Uninstall a deployment
 
