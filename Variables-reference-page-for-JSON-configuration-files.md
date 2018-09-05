@@ -20,7 +20,7 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 	* **FileShareName** - The name of the file share on the remote machine.
 	* **ServerContext** - The context of the Server's Web Adaptor.
 	* **PortalContext** - The context of the Portal's Web Adaptor.
-	* **ServerRole** - The role value for a specialized GIS Server. Accepted values are 'GeneralPurposeServer', 'GeoAnalytics', 'GeoEvent', and 'RasterAnalytics'.
+	* **ServerRole** - The role value for a specialized GIS Server. Accepted values are 'GeneralPurposeServer', 'GeoAnalytics', 'GeoEvent', 'ImageHosting' and 'RasterAnalytics'.
 	* **Credentials**
 		* **ServiceAccount** - The Windows user account that will be used to install and run the different services of the components. Set the 'IsDomainAccount' Parameter to 'true' if the ServiceAccount is a domain account.
 		* **PrimarySiteAdmin** - A primary administrator user for the different components of ArcGIS Enterprise.
