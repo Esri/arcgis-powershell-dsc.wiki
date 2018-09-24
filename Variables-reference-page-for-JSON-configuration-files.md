@@ -19,6 +19,7 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 	* **OldVersion** - To be provided for upgrades only; this is the present version of the different components that will be upgraded.
 	* **FileShareLocalPath** - The local path of the file share on your remote file share machine, if you're using one.
 	* **FileShareName** - The name of the file share on the remote machine.
+	* **ExternalLoadBalancer** - External Load Balancer Endpoint fronting Web Adaptors. This parameter can be used to use alternate Load Balancer (HAProxy, Nginx, F5, etc.) to IIS-ARR Load Balancer.
 	* **ServerContext** - The context of the Server's Web Adaptor.
 	* **PortalContext** - The context of the Portal's Web Adaptor.
 	* **ServerRole** - The role value for a specialized GIS Server. Accepted values are 'GeneralPurposeServer', 'GeoAnalytics', 'GeoEvent', 'ImageHosting' and 'RasterAnalytics'.
