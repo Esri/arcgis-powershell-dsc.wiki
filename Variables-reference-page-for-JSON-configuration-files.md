@@ -5,10 +5,11 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 	* **NodeName** -  Each node is represented by a node name, which can be a machine name or an IP address.  
 	* **Role** - The software component role of the node; this can accept one or multiple values as a comma-separated list. Enter in the order you want to execute the roles on the node. Accepted values  are 'Server', 'Portal', 'DataStore', 'ServerWebAdaptor', 'PortalWebAdaptor', 'LoadBalancer', and 'RasterDataStoreItem'.
 	* **DataStoreType** -  This is a valid parameter when the node role is 'DataStore'. Valid values are 'Relational | SpatioTemporal | TileCache'.
-	* **SslCertifcate** - (Optional) SSL Certificate specific to the node. This block will override global SSL Certificate values defined in the "ConfigData" block.
+	* **SslCertifcate** - (Optional) SSL Certificates specific to the node. This block is an array where each SSL Certificate in the array can target multiple components or each of them individually.
 		* **Path** - The file path of your SSL Certificate. A local or network share address.
 		* **Password** - The password of the SSL certificate to be installed.
 		* **Alias** - The alias with which the certificate will be used.
+		* **Target** - Target Components (array) on Node on which the Certificate will be installed on [Server | Portal | WebAdaptor | LoadBalancer].
 	* **PortalLicenseFilePath** - (Optional) License File Path to be used with the given Portal installed on the Node. Overrides the file path given in "ConfigData" block.
 	* **PortalLicensePassword** - (Optional) License Password associated with the Portal License File.
 	* **ServerLicenseFilePath** - (Optional) License File Path to be used with the given Server installed on the Node. Overrides the file path given in "ConfigData" block.
@@ -42,10 +43,6 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 			* **Name** - Name of the Local Data Directories
 			* **PhysicalPath** - Physical path of the Data Directory. Can be a Local Path or Network Share Path
 			* **DirectoryType** - Type of Directory. Example - CACHE | JOBS | OUTPUT
-		* **SslCertifcate**
-			* **Path** - The file path of your SSL Certificate. A local or network share address of the certificate that needs to be installed on the server's Web Adaptor.
-			* **Password** - The password of the SSL certificate to be installed.
-			* **Alias** - The alias with which the certificate will be used.
 	* **Portal**
 		* **Installer**
 			* **Path** - The path to the portal Installer file you downloaded from My Esri. 
@@ -56,10 +53,6 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 		* **LicensePassword** - (Optional) License Password associated with the License File.
 		* **ContentDirectoryLocation** - The path where content of your new site will be initialized. Generally, it is the `ContentDir` mentioned above, followed by `\arcgisportal\content`, but it can be a completely independent path as well.
 		* **EnableAutomaticAccountCreation** - (Optional) Set this Boolean to enable Automatic Account Creation if Integrated Windows Authentication is enabled by specifying 'ADServiceUser' Credential in the Credentials block.
-		* **SslCertifcate**
-			* **Path** - The file path of your SSL Certificate. A local or network share address of the certificate that needs to be installed on the portal's Web Adaptor.
-			* **Password** - The password of the SSL certificate to be installed.
-			* **Alias** - The alias with which the certificate will be used.
 	* **DataStore**
 		* **Installer**
 			* **Path** - The path to the data store Installer file you downloaded from My Esri. 
