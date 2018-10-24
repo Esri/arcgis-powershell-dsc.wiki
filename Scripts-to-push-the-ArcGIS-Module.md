@@ -51,21 +51,42 @@ if(Test-Path "$($env:SystemDrive)\$DSC_TARGET"){
 Write-Host "Copying ArcGIS Module to Local Machine"
 Copy-Item -Recurse -Path $ModuleSourcePath -Destination "$($env:SystemDrive)\$DSC_TARGET" -Force
 Write-Host "Successfully Copied ArcGIS Module to Local Machine"
-foreach($machineName in $ServerMachines) {
-    if(-not($machineName -ieq $env:computername)){
-        $RD = ((Get-WMIObject -class Win32_OperatingSystem -Computername $machineName).SystemDrive)
-        $RemoteSystemDrive = $RD.trimend(":")
-        if(Test-Path "\\$machineName\$RemoteSystemDrive$\$DSC_TARGET"){
-            Write-Host "Deleting existing ArcGIS Module on $machineName"
-            Invoke-Command -Computer $machineName -ScriptBlock {Remove-Item $args[0] -Force -Recurse } -ArgumentList "$RD\$DSC_TARGET"
-        }
-        Write-Host "Copying ArcGIS Module to $machineName"
-        Copy-Item -Path $ModuleSourcePath -Destination "$RD\$DSC_TARGET" -ToSession (New-PSSession -ComputerName $machineName) -Recurse -Force
-        Write-Host "Successfully Copied ArcGIS Module to $machineName"
-        Write-Host "Unblocking ArcGIS Module on $machineName"
-        Invoke-Command -Computer $machineName -ScriptBlock { Get-ChildItem -Path $args[0] -Recurse | Unblock-File } -ArgumentList "$RD\$DSC_TARGET"
-        Write-Host "Successfully Unblocking ArcGIS Module on $machineName"
+
+$s = New-PSSession $ServerMachines
+Invoke-Command -Session $s -ScriptBlock { 
+    $DscModulePath = "$($env:SystemDrive)\Program Files\WindowsPowerShell\Modules\ArcGIS"
+    if(Test-Path $DscModulePath){
+        Start-Job -Name "DeleteArcGISModule" -ScriptBlock {Remove-Item $args[0] -Force -Recurse} -ArgumentList $DscModulePath
     }
 }
+Invoke-Command -Session $s -Command {
+    $DscModulePath = "$($env:SystemDrive)\Program Files\WindowsPowerShell\Modules\ArcGIS"
+    if(Test-Path $DscModulePath){
+        Wait-Job -Name "DeleteArcGISModule"
+    }
+}
+Remove-PSSession $s
+
+workflow ParallelCopyArcGISDSCModule {
+    param ([string[]]$ServerMachineNames, [string]$ModuleSourcePath )
+    foreach -parallel ($machineName in $ServerMachineNames) {
+        InlineScript {
+            if(-not($machineName -ieq $env:computername)){
+                $RD = ((Get-WMIObject -class Win32_OperatingSystem -Computername $using:machineName).SystemDrive)
+                $RemoteSystemDrive = $RD.trimend(":")
+                $DSC_TARGET = "Program Files\WindowsPowerShell\Modules\ArcGIS"
+                $ModulePath =  "$RD\$DSC_TARGET"
+                Write-Host "Copying ArcGIS Module to $using:machineName"
+                Copy-Item $using:ModuleSourcePath -Destination "\\$using:machineName\$RemoteSystemDrive$\$DSC_TARGET" -Recurse -Force
+                Write-Host "Successfully Copied ArcGIS Module to $using:machineName"
+                Write-Host "Unblocking ArcGIS Module on $using:machineName"
+                Invoke-Command -Computer $using:machineName -ScriptBlock { Get-ChildItem -Path $args[0] -Recurse | Unblock-File } -ArgumentList $ModulePath
+                Write-Host "Successfully Unblocking ArcGIS Module on $using:machineName"
+            }
+        }
+    }
+}
+
+ParallelCopyArcGISDSCModule -ServerMachineNames $ServerMachines -ModuleSourcePath $ModuleSourcePath
 
 ```
