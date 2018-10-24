@@ -44,36 +44,27 @@ Param(
     $ModuleSourcePath
 )
 
-$Version = "0.8.2"
-$OchestratingOS = (Get-WmiObject -Computer $env:computername -Class Win32_OperatingSystem).caption
-
-if($OchestratingOS -match 'Windows Server 2012'){
-    $DSC_TARGET = "Program Files\WindowsPowerShell\Modules\ArcGIS"
-}elseif($OchestratingOS -match 'Windows Server 2016'){
-    $DSC_TARGET = "Program Files\WindowsPowerShell\Modules\ArcGIS\$Version"
-}
-
+$DSC_TARGET = "Program Files\WindowsPowerShell\Modules\ArcGIS"
 if(Test-Path "$($env:SystemDrive)\$DSC_TARGET"){
     Remove-Item "$($env:SystemDrive)\$DSC_TARGET" -Force -ErrorAction Ignore -Recurse
 }
+Write-Host "Copying ArcGIS Module to Local Machine"
 Copy-Item -Recurse -Path $ModuleSourcePath -Destination "$($env:SystemDrive)\$DSC_TARGET" -Force
-
+Write-Host "Successfully Copied ArcGIS Module to Local Machine"
 foreach($machineName in $ServerMachines) {
     if(-not($machineName -ieq $env:computername)){
-        Write-Host "Copying Module to $machineName"
-        $RD = (Get-WMIObject -class Win32_OperatingSystem -Computername $machineName).SystemDrive
-        $RemoteMachineOS = (Get-WmiObject -Computer $machineName -Class Win32_OperatingSystem).caption
-        if($RemoteMachineOS -match 'Windows Server 2012'){
-            $DSC_TARGET = "Program Files\WindowsPowerShell\Modules\ArcGIS"
-        }elseif($RemoteMachineOS -match 'Windows Server 2016'){
-            $DSC_TARGET = "Program Files\WindowsPowerShell\Modules\ArcGIS\$Version"
-        }
-
-        $RemoteSystemDrive = $RD.Substring(0,$RD.Length-1)
+        $RD = ((Get-WMIObject -class Win32_OperatingSystem -Computername $machineName).SystemDrive)
+        $RemoteSystemDrive = $RD.trimend(":")
         if(Test-Path "\\$machineName\$RemoteSystemDrive$\$DSC_TARGET"){
-            Remove-Item "\\$machineName\$RemoteSystemDrive$\$DSC_TARGET" -Force -ErrorAction Ignore -Recurse
+            Write-Host "Deleting existing ArcGIS Module on $machineName"
+            Invoke-Command -Computer $machineName -ScriptBlock {Remove-Item $args[0] -Force -Recurse } -ArgumentList "$RD\$DSC_TARGET"
         }
-        Copy-Item $ModuleSourcePath -Destination "\\$machineName\$RemoteSystemDrive$\$DSC_TARGET" -Recurse -Force
+        Write-Host "Copying ArcGIS Module to $machineName"
+        Copy-Item -Path $ModuleSourcePath -Destination "$RD\$DSC_TARGET" -ToSession (New-PSSession -ComputerName $machineName) -Recurse -Force
+        Write-Host "Successfully Copied ArcGIS Module to $machineName"
+        Write-Host "Unblocking ArcGIS Module on $machineName"
+        Invoke-Command -Computer $machineName -ScriptBlock { Get-ChildItem -Path $args[0] -Recurse | Unblock-File } -ArgumentList "$RD\$DSC_TARGET"
+        Write-Host "Successfully Unblocking ArcGIS Module on $machineName"
     }
 }
 
