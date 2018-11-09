@@ -6,7 +6,7 @@ Log in to [My Esri](my.esri.com). Download your latest ArcGIS Enterprise softwar
 
 If there is a newer version of the PowerShell DSC Module in this repository, add it to your machine using one of two options:
 
-1. [Clone this repository](https://services.github.com/on-demand/github-cli/clone-repo-cli) to your local machine.
+1. Clone this [repository](https://github.com/Esri/arcgis-powershell-dsc) to your local machine.
 2. Install the module from your PowerShell Gallery using the command `Install-Module arcgis`, then download the `SampleConfigs` folder from this GitHub repository.
 
 ## Edit your configuration files
