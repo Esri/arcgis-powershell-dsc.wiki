@@ -21,7 +21,7 @@ You can prepare the files either through GitHub or using the PowerShell gallery:
 
 ## Option 1: Prepare your deployment using GitHub
 
-1.	[Clone this repository](https://services.github.com/on-demand/github-cli/clone-repo-cli) to your local machine.
+1.	Clone this [repository](https://github.com/Esri/arcgis-powershell-dsc) to your local machine.
 2.	Add the "ArcGIS" modules folder to your `PsModulePath`, or copy the modules into the default PowerShell Modules folder (e.g. `C:\Program Files\WindowsPowerShell\Modules`).
 3.	Log in to [My Esri](my.esri.com). Download your ArcGIS Enterprise software installation files and licenses to the machine.
 4.	Because you’re planning a multiple-machine deployment of ArcGIS Enterprise, you will need to place the software installation files and licenses on each machine. You can do this in one of two ways:
