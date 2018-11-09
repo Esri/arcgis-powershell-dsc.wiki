@@ -23,7 +23,7 @@ You can prepare the files either through GitHub or using the PowerShell gallery:
 
 1.	Clone this [repository](https://github.com/Esri/arcgis-powershell-dsc) to your local machine.
 2.	Add the "ArcGIS" modules folder to your `PsModulePath`, or copy the modules into the default PowerShell Modules folder (e.g. `C:\Program Files\WindowsPowerShell\Modules`).
-3.	Log in to [My Esri](my.esri.com). Download your ArcGIS Enterprise software installation files and licenses to the machine.
+3.	Log in to [My Esri](https://my.esri.com). Download your ArcGIS Enterprise software installation files and licenses to the machine.
 
 ## Option 2: Prepare your deployment using the PowerShell Gallery
 
