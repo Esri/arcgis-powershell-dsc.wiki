@@ -2,7 +2,7 @@ When you have deployed ArcGIS Enterprise using the PowerShell DSC Module, you ca
 
 ## Prepare to upgrade
 
-Log in to [My Esri](my.esri.com). Download your latest ArcGIS Enterprise software installation files and licenses to the machine.
+Log in to [My Esri](https://my.esri.com). Download your latest ArcGIS Enterprise software installation files and licenses to the machine.
 
 If there is a newer version of the PowerShell DSC Module in this repository, add it to your machine using one of two options:
 
