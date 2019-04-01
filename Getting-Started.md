@@ -4,15 +4,17 @@
 * 10.5.1
 * 10.6
 * 10.6.1
+* 10.7
 
 ## Supported OS Platforms
+
 * Windows 8 (8.1) or Windows Server 2012 (R2)
   - WMF 5 (Recommended) or WMF 4 (Minimum requirement) is preinstalled.
 
-* Windows 10 or Windows Server 2016
+* Windows 10 or Windows Server 2016 or Windows Server 2019
   - WMF 5 (Recommended) is preinstalled. Nothing more to install
 
-**Note** - For client SKUs' (8.x, 10), run the following commands i.e. Windows 8.1 and 10 to enable Windows PS Remoting.
+**Note** - For client SKUs' (Windows 7,8.x,10), run the following commands i.e. Windows 8.1 and 10 to enable Windows PS Remoting.
 ```powershell
 Set-ExecutionPolicy RemoteSigned
 winrm quickconfig
@@ -28,12 +30,12 @@ winrm quickconfig
 * Edit the desired JSON configuration file. (Examples can be found in the SampleConfigs folder)
 * Run the Configure-ArcGIS commandlet and provide the path to the configuration file as an input parameter. Mode and Credential are optional arguments
 ```powershell
-Configure-ArcGIS -ConfigurationParametersFile [[Path to Configuration json File]] -Mode [Install | Uninstall | Upgrade] -Credential [Config RunAs - Optional] 
+Configure-ArcGIS -ConfigurationParametersFile [[Path to Configuration json File]] -Mode [Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade] -Credential [Config RunAs - Optional] 
 ```
 or simply,
 
 ```powershell
- Configure-ArcGIS [[Path to Configuration json File]] [Install | Uninstall | Upgrade] -Credential [Config RunAs - Optional]
+ Configure-ArcGIS [[Path to Configuration json File]] [Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade] -Credential [Config RunAs - Optional]
 ```
 
 ## Instructions on how to get started using the artifacts from PowerShell Gallery
@@ -46,10 +48,10 @@ or simply,
 * Edit the desired JSON configuration file. 
 * Run the Configure-ArcGIS commandlet and provide the path to the configuration file as an input parameter. Mode and Credential are optional arguments
 ```powershell
-Configure-ArcGIS -ConfigurationParametersFile [[Path to Configuration json File]] -Mode [Install | Uninstall | Upgrade] -Credential [Config RunAs - Optional] 
+Configure-ArcGIS -ConfigurationParametersFile [[Path to Configuration json File]] -Mode [Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade] -Credential [Config RunAs - Optional] 
 ```
 or simply,
 
 ```powershell
- Configure-ArcGIS [[Path to Configuration json File]] [Install | Uninstall | Upgrade] -Credential [Config RunAs - Optional]
+ Configure-ArcGIS [[Path to Configuration json File]] [Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade] -Credential [Config RunAs - Optional]
 ```
