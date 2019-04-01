@@ -19,14 +19,16 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 	* **OldVersion** - To be provided for upgrades only; this is the present version of the different components that will be upgraded.
 	* **FileShareLocalPath** - The local path of the file share on your remote file share machine, if you're using one.
 	* **FileShareName** - The name of the file share on the remote machine.
-	* **ExternalLoadBalancer** - External Load Balancer Endpoint fronting Web Adaptors. This parameter can be used to use alternate Load Balancer (HAProxy, Nginx, F5, etc.) to IIS-ARR Load Balancer.
+    * **ExternalLoadBalancer** - External Load Balancer Endpoint fronting Web Adaptors. This parameter can be used to use alternate Load Balancer (HAProxy, Nginx, F5, etc.) to IIS-ARR Load Balancer.
 	* **ServerContext** - The context of the Server's Web Adaptor.
 	* **PortalContext** - The context of the Portal's Web Adaptor.
 	* **ServerRole** - The role value for a specialized GIS Server. Accepted values are 'GeneralPurposeServer', 'GeoAnalytics', 'GeoEvent', 'ImageHosting' and 'RasterAnalytics'.
+	* **SevenZipInstallerDir** - The path where the 7-Zip setup will be installed.
+	* **SevenZipInstallerPath** - The path to the 7-Zip MSI Installer file.
 	* **Credentials**
 		* **ServiceAccount** - The Windows user account that will be used to install and run the different services of the components. Set the 'IsDomainAccount' Parameter to 'true' if the ServiceAccount is a domain account.
 		* **PrimarySiteAdmin** - A primary administrator user for the different components of ArcGIS Enterprise.
-		* **ADServiceUser** - An Active Directory Service user for enabling use of Integrated Windows Authentication with your portal.
+        * **ADServiceUser** - An Active Directory Service user for enabling use of Integrated Windows Authentication with your portal.
 	* **SslRootOrIntermediate** - (Optional) - Can have multiple blocks of Root and Intermediate CA Certificates
 		* **Alias** - Root and Intermediate CA Certificate Alias
 		* **Path** -  Root and Intermediate CA Certificate Path
@@ -50,10 +52,11 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 			* **InstallDir** - The path where the Portal component will be installed. 
 			* **ContentDir** - The Path where the initial site will be configured.
 			* **PatchesDir** - (Optional)
-		* **LicenseFilePath** - The Path where your [.pvrc] or [.ecp] license file from My Esri resides.
+		* **LicenseFilePath** - The Path where your [.pvrc], [.ecp] or [.json] license file from My Esri resides.
+		* **PortalLicenseUserType** - Licence User Type Name to be assigned to the Primary Site Administrator account while creating a site.
 		* **LicensePassword** - (Optional) License Password associated with the License File.
 		* **ContentDirectoryLocation** - The path where content of your new site will be initialized. Generally, it is the `ContentDir` mentioned above, followed by `\arcgisportal\content`, but it can be a completely independent path as well.
-		* **EnableAutomaticAccountCreation** - (Optional) Set this Boolean to enable Automatic Account Creation if Integrated Windows Authentication is enabled by specifying 'ADServiceUser' Credential in the Credentials block.
+        * **EnableAutomaticAccountCreation** - (Optional) Set this Boolean to enable Automatic Account Creation if Integrated Windows Authentication is enabled by specifying 'ADServiceUser' Credential in the Credentials block.
 	* **DataStore**
 		* **Installer**
 			* **Path** - The path to the data store Installer file you downloaded from My Esri. 
@@ -74,7 +77,7 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 			* **FilePath** - File Path of Module. 
 			* **Name** - Name of the Module. 
 			* **ProductId** - Product Id of the Module. 
-	* **Federation**
+	* **Federation** - (Required only when deploying a federated GIS server role)
 		* **PortalHostName** - (Optional) The hostname of the portal with which you're federating the server. Required when federating a specialized server with a remote portal. (Needs to be a Fully Qualified Domain Name)
 		* **PortalPort** - (Optional) The port number of the portal with which you're federating the server. Required when federating a specialized server with a remote portal.
 		* **PortalContext** - (Optional) The context of the portal with which you're federating the server. Required when federating a specialized server with a remote portal.
