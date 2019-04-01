@@ -21,9 +21,9 @@ You can prepare the files either through GitHub or using the PowerShell gallery:
 
 ## Option 1: Prepare your deployment using GitHub
 
-1.	Clone this [repository](https://github.com/Esri/arcgis-powershell-dsc) to your local machine.
+1.	[Clone this repository](https://services.github.com/on-demand/github-cli/clone-repo-cli) to your local machine.
 2.	Add the "ArcGIS" modules folder to your `PsModulePath`, or copy the modules into the default PowerShell Modules folder (e.g. `C:\Program Files\WindowsPowerShell\Modules`).
-3.	Log in to [My Esri](https://my.esri.com). Download your ArcGIS Enterprise software installation files and licenses to the machine.
+3.	Log in to [My Esri](my.esri.com). Download your ArcGIS Enterprise software installation files and licenses to the machine.
 4.	Because you’re planning a multiple-machine deployment of ArcGIS Enterprise, you will need to place the software installation files and licenses on each machine. You can do this in one of two ways:
 - a)	Add the file to a file share. Grant permissions on the file share to the LocalSystem Account of each machine that will be in the deployment. The LCM (Local Configuration Manager) component of PowerShell DSC runs as the Windows LocalSystem Account.
 - b)	Manually copy software installation files and licenses to each machine.
@@ -46,10 +46,8 @@ You can prepare the files either through GitHub or using the PowerShell gallery:
 
 In PowerShell DSC, run the `Configure-ArcGIS` cmdlet and provide the path to the configuration file as an input parameter. `Mode` and `Credential` are optional arguments.
 
-     Configure-ArcGIS -ConfigurationParametersFile [[Path to Configuration JSON File]] -Mode [Install | Uninstall | 
-     Upgrade] -Credential [Config RunAs - Optional]
+     Configure-ArcGIS -ConfigurationParametersFile [[Path to Configuration JSON File]] -Mode [Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade] -Credential [Config RunAs - Optional]
 
 or
 
-    Configure-ArcGIS [[Path to Configuration json File]] [Install | Uninstall | Upgrade] -Credential [Config RunAs - 
-    Optional]
+    Configure-ArcGIS [[Path to Configuration json File]] [Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade] -Credential [Config RunAs - Optional]
