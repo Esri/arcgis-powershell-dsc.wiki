@@ -8,7 +8,7 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 	* **SslCertificates** - (Optional) SSL Certificates specific to the node. This block is an array where each SSL Certificate in the array can target multiple components or each of them individually.
 		* **Path** - The file path of your SSL Certificate. A local or network share address.
 		* **Password** - The password of the SSL certificate to be installed.
-		* **Alias** - The alias with which the certificate will be used. The alias refers to a fully qualified domain name (CN/SAN) associated with the certificate.
+		* **Alias** - The alias with which the certificate will be used. The alias refers to a fully qualified domain name (CN/SAN) associated with the certificate and is not the same as the parameter of the Portal Admin REST API operation "importExistingServerCertificate".
 		* **Target** - Target Components (array) on Node on which the Certificate will be installed on [Server | Portal | WebAdaptor | LoadBalancer].
 	* **PortalLicenseFilePath** - (Optional) License File Path to be used with the given Portal installed on the Node. Overrides the file path given in "ConfigData" block.
 	* **PortalLicensePassword** - (Optional) License Password associated with the Portal License File.
