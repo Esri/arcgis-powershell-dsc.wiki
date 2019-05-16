@@ -4,7 +4,7 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 * **AllNodes** - This contains all the nodes on which the components of ArcGIS Enterprise will be installed.
 	* **NodeName** -  Each node is represented by a node name, which can be a machine name or an IP address.  
 	* **Role** - The software component role of the node; this can accept one or multiple values as a comma-separated list. Enter in the order you want to execute the roles on the node. Accepted values  are 'Server', 'Portal', 'DataStore', 'ServerWebAdaptor', 'PortalWebAdaptor', 'LoadBalancer', and 'RasterDataStoreItem'.
-	* **DataStoreType** -  This is a valid parameter when the node role is 'DataStore'. Valid values are 'Relational | SpatioTemporal | TileCache'.
+	* **DataStoreTypes** -  This is a valid parameter when the node role is 'DataStore'. Valid values are 'Relational | SpatioTemporal | TileCache'.
 	* **SslCertificates** - (Optional) SSL Certificates specific to the node. This block is an array where each SSL Certificate in the array can target multiple components or each of them individually.
 		* **Path** - The file path of your SSL Certificate. A local or network share address.
 		* **Password** - The password of the SSL certificate to be installed.
