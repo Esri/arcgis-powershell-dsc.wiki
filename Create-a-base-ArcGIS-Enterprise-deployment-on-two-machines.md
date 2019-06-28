@@ -1,4 +1,4 @@
-This workflow guides you through the first-time installation of a base ArcGIS Enterprise 10.6 deployment across two machines. When the PowerShell DSC for ArcGIS module is finished, your two machines will have the following components installed and configured:
+This workflow guides you through the first-time installation of a base ArcGIS Enterprise deployment across two machines. When the PowerShell DSC for ArcGIS module is finished, your two machines will have the following components installed and configured:
 
 - One ArcGIS Server instance configured as your hosting server
 - An ArcGIS Enterprise portal, powered by the Portal for ArcGIS software
