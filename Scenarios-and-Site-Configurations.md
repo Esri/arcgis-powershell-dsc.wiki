@@ -4,7 +4,7 @@
 2. Multi-Machine ArcGIS Enterprise  
 	This consists of all ArcGIS Enterprise components (Server, Portal, Data Store, Web Adaptor) hosted on different machines.
 3. Single to Multi Machine ArcGIS Server   
-	This consists of an N machine (N >= 1) ArcGIS Server site with optional federation to a base enterprise deployment and optionally an enterprise geodatabase in SQL Server that is registered with the ArcGIS Server site.
+	This consists of an N machine (N >= 1) ArcGIS Server site with the optional federation to a base enterprise deployment and optionally an enterprise geodatabase in SQL Server that is registered with the ArcGIS Server site.
 4. Upgrade Enterprise
 	This will allow you to upgrade an Enterprise deployment to the latest release.
 5. Uninstall Enterprise
