@@ -1,10 +1,39 @@
-## Supported ArcGIS versions
+## Supported ArcGIS Enterprise versions
 * 10.4.1
 * 10.5
 * 10.5.1
 * 10.6
 * 10.6.1
 * 10.7
+
+## Supported ArcGIS Desktop versions
+* 10.4
+* 10.4.1
+* 10.5
+* 10.5.1
+* 10.6
+* 10.6.1
+* 10.7
+
+## Supported ArcGIS Enterprise versions
+* 10.4.1
+* 10.5
+* 10.5.1
+* 10.6
+* 10.6.1
+* 10.7
+
+## Supported ArcGIS Pro versions
+* 2.0
+* 2.1
+* 2.2
+* 2.3
+* 2.4
+
+## Supported ArcGIS License Manager versions
+* 2018.0
+* 2018.1
+* 2019.0
 
 ## Supported OS Platforms
 
