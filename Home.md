@@ -1,6 +1,6 @@
 Welcome to the **ArcGIS Automation using Windows PowerShell DSC** wiki!
 
-[Esri](http://www.esri.com) provides a Powershell DSC Module to automate the software installs, configuration, upgrades, and uninstalls of [ArcGIS Enterprise](https://enterprise.arcgis.com) deployments on your own infrastructure. The resources in this repository cover a range of different deployment patterns, supporting ArcGIS Enterprise 10.4.1 and later. The repository contains the module itself and several sample configuration JSON files to run in PowerShell DSC.
+[Esri](http://www.esri.com) provides a Powershell DSC Module to automate the software installs, configuration, upgrades, and uninstalls of [ArcGIS Enterprise](https://enterprise.arcgis.com), [ArcGIS Desktop](http://desktop.arcgis.com/en/) and [ArcGIS Pro](https://pro.arcgis.com/en/) deployments on your own infrastructure. The resources in this repository cover a range of different deployment patterns, supporting ArcGIS Enterprise 10.4.1 and later, ArcGIS Desktop 10.4.0 and later, and ArcGIS Pro 2.0 and later. The repository contains the module itself and several sample configuration JSON files to run in PowerShell DSC.
 
 Use the following workflows for the fresh installation of a specific ArcGIS Enterprise deployment:
 
@@ -22,6 +22,20 @@ The following group of workflows will install and configure a specific ArcGIS Se
 
 [Deploy an ArcGIS Image Server site on one machine](Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
 
-All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs) folder of this repository. For a guide to the variables you'll edit, see the [Variables reference page](Variables-reference-page-for-JSON-configuration-files).
+Use the following workflows for the fresh installation of a specific ArcGIS Desktop deployment:
+
+[Deploy an ArcGIS Desktop Single Use License](Deploy-an-ArcGIS-Desktop-Single-Use)
+
+[Deploy an ArcGIS Desktop Float Use License](Deploy-an-ArcGIS-Desktop-Float-Use)
+
+Use the following workflows for the fresh installation of a specific ArcGIS Pro deployment:
+
+[Deploy an ArcGIS Pro Single Use License](Deploy-an-ArcGIS-Pro-Single-Use)
+
+[Deploy an ArcGIS Pro Concurrent Use License](Deploy-an-ArcGIS-Pro-Concurrent-Use)
+
+[Deploy an ArcGIS Pro Named User License](Deploy-an-ArcGIS-Pro-Named-User)
+
+All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://devtopia.esri.com/WebGIS/arcgis-automation-dsc/tree/master/SampleConfigs) folder of this repository. For a guide to the variables, you'll edit, see the [Variables reference page](Variables-reference-page-for-JSON-configuration-files).
 
 We also provide [two sample scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module) from your workstation to a remote machine, or to the PsModule Path.
