@@ -1,4 +1,4 @@
-This workflow guides you through the first-time installation of a base ArcGIS Enterprise 10.6 deployment across three machines. When the PowerShell DSC for ArcGIS module is finished, your machines will have the following components installed and configured:
+This workflow guides you through the first-time installation of a base ArcGIS Enterprise deployment across three machines. When the PowerShell DSC for ArcGIS module is finished, your machines will have the following components installed and configured:
 
 - One ArcGIS Server instance configured as your hosting server
 - An ArcGIS Enterprise portal, powered by the Portal for ArcGIS software
@@ -39,7 +39,7 @@ You can prepare the files either through GitHub or using the PowerShell gallery:
 
 # Edit the configuration file
 
-1.	Open the **BaseDeployment-ThreeMachine-10.6.json** file from the **SampleConfigs** folder on your local machine.
+1.	Open the **BaseDeployment-ThreeMachine.json** file from the **SampleConfigs** folder on your local machine.
 2.	Replace the placeholder variables in brackets with your deployment properties and parameters. Refer to the Variables reference page for a full list.
 
 # Install your deployment
