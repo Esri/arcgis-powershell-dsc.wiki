@@ -1,7 +1,7 @@
 ### [Home](Home)
 ### [Getting Started](Getting-Started)
 ### [Variables reference page](Variables-reference-page-for-JSON-configuration-files)
-### [SampleConfigs](https://devtopia.esri.com/WebGIS/arcgis-automation-dsc/tree/master/SampleConfigs)
+### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs)
 
 ## ArcGIS Enterprise
 
