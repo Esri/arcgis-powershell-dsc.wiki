@@ -70,7 +70,8 @@ When you edit the appropriate JSON file from our SampleConfigs folder for use in
 	* **DataStoreItems** - Only `RasterStore` is being tested and supported as of now. We will support `Folder`, `CloudStore` and `BigDataFileShare` in future releases.  
 		* **RasterStore**  
 			* **FileShareName** - The name of the raster file share
-			* **FileShareLocalPath** - The local path of the raster file share on a specified machine
+			* **FileShareLocalPath** - The local path of the raster file share on a specified machine (Only required when a new file share needs to be created)
+			* **ExternalFileSharePath** - Reference an external raster file share
 	* **WebAdaptor**
 		* **Installer**
 			* **Path** - The path to the web adaptor's Installer file that should be installed. 
