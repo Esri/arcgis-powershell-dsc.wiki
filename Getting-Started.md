@@ -5,6 +5,7 @@
 * 10.6
 * 10.6.1
 * 10.7
+* 10.7.1
 
 ## Supported ArcGIS Desktop versions
 * 10.4
@@ -14,6 +15,7 @@
 * 10.6
 * 10.6.1
 * 10.7
+* 10.7.1
 
 ## Supported ArcGIS Enterprise versions
 * 10.4.1
@@ -22,6 +24,7 @@
 * 10.6
 * 10.6.1
 * 10.7
+* 10.7.1
 
 ## Supported ArcGIS Pro versions
 * 2.0
