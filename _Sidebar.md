@@ -1,33 +1,79 @@
 ### [Home](Home)
-### [Getting Started](Getting-Started)
-### [Variables reference page](Variables-reference-page-for-JSON-configuration-files)
-### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs)
 
-## ArcGIS Enterprise
+### [Version 3](V3.-Getting-Started)
+<details>
+<summary>Click to Expand</summary>
 
-#### [Scenarios and Site Configurations](Scenarios-and-Site-Configurations)
-#### [Create a base ArcGIS Enterprise deployment on one machine](Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
-#### [Create a base ArcGIS Enterprise deployment on two machines](Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
-#### [Create a base ArcGIS Enterprise deployment on three machines](Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
-#### [Create a base ArcGIS Enterprise deployment on many machines](Create-a-base-ArcGIS-Enterprise-deployment-on-many-machines)
-#### [Deploy an ArcGIS GeoAnalytics Server site on one machine](Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
-#### [Deploy an ArcGIS GeoEvent Server site on one machine](Deploy-an-ArcGIS-GeoEvent-Server-site-on-one-machine)
-#### [Deploy an ArcGIS GIS Server site on one machine](Deploy-an-ArcGIS-GIS-Server-site-on-one-machine)
-#### [Deploy an ArcGIS Image Server site on one machine](Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
-#### [Uninstall an ArcGIS Enterprise deployment](Uninstall-an-ArcGIS-Enterprise-deployment)
-#### [Upgrade an ArcGIS Enterprise deployment](Upgrade-an-ArcGIS-Enterprise-deployment)
+> #### [Getting Started](V3.-Getting-Started)
+> #### [Variables reference page](V3.-Variables-reference-page-for-JSON-configuration-files)
+> #### [SampleConfigs](https://devtopia.esri.com/WebGIS/arcgis-automation-dsc/tree/master/SampleConfigs/v3)
+> #### [Password Files and Encrypted Deployments](V3.-Password-Files-and-Encrypted-Deployments)
+> 
+> #### ArcGIS Enterprise
+> 
+> ##### [Scenarios and Site Configurations](V3.-Scenarios-and-Site-Configurations)
+> ##### [Create a base ArcGIS Enterprise deployment on one machine](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
+> ##### [Create a base ArcGIS Enterprise deployment on two machines](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
+> ##### [Create a base ArcGIS Enterprise deployment on three machines](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
+> ##### [Create a base ArcGIS Enterprise deployment on many machines](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-many-machines)
+> ##### [Deploy an ArcGIS GeoAnalytics Server site on one machine](V3.-Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
+> ##### [Deploy an ArcGIS Notebook Server site on one machine](V3.-Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine)
+> ##### [Deploy an ArcGIS Notebook Server site on many machines](V3.-Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines)
+> ##### [Deploy an ArcGIS GeoEvent Server site on one machine](V3.-Deploy-an-ArcGIS-GeoEvent-Server-site-on-one-machine)
+> ##### [Deploy an ArcGIS GIS Server site on one machine](V3.-Deploy-an-ArcGIS-GIS-Server-site-on-one-machine)
+> ##### [Deploy an ArcGIS Image Server site on one machine](V3.-Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
+> ##### [Register an Enterprise Geodatabase with ArcGIS Server site](V3.-Register-an-Enterprise-Geodatabase-with-ArcGIS-Server-site)
+> ##### [Uninstall an ArcGIS Enterprise deployment](V3.-Uninstall-an-ArcGIS-Enterprise-deployment)
+> ##### [Upgrade an ArcGIS Enterprise deployment](V3.-Upgrade-an-ArcGIS-Enterprise-deployment)
+> 
+> #### ArcGIS Pro 
+> 
+> ##### [Deploy an ArcGIS Pro Single Use License](V3.-Deploy-an-ArcGIS-Pro-Single-Use)
+> ##### [Deploy an ArcGIS Pro Concurrent Use License](V3.-Deploy-an-ArcGIS-Pro-Concurrent-Use)
+> ##### [Deploy an ArcGIS Pro Named User License](V3.-Deploy-an-ArcGIS-Pro-Named-User)
+> 
+> #### ArcGIS Desktop
+> 
+> ##### [Deploy an ArcGIS Desktop Single Use License](V3.-Deploy-an-ArcGIS-Desktop-Single-Use)
+> ##### [Deploy an ArcGIS Desktop Float Use License](V3.-Deploy-an-ArcGIS-Desktop-Float-Use)
 
-## ArcGIS Pro 
+</details>
 
-#### [Deploy an ArcGIS Pro Single Use License](Deploy-an-ArcGIS-Pro-Single-Use)
-#### [Deploy an ArcGIS Pro Concurrent Use License](Deploy-an-ArcGIS-Pro-Concurrent-Use)
-#### [Deploy an ArcGIS Pro Named User License](Deploy-an-ArcGIS-Pro-Named-User)
+### [Version 2](V2.-Getting-Started)
+<details>
+<summary>Click to Expand</summary>
 
-## ArcGIS Desktop
+> #### [Getting Started](V2.-Getting-Started)
+> #### [Variables reference page](V2.-Variables-reference-page-for-JSON-configuration-files)
+> #### [SampleConfigs](https://devtopia.esri.com/WebGIS/arcgis-automation-dsc/tree/master/SampleConfigs/v2)
+> 
+> #### ArcGIS Enterprise
+> 
+> ##### [Scenarios and Site Configurations](V2.-Scenarios-and-Site-Configurations)
+> ##### [Create a base ArcGIS Enterprise deployment on one machine](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
+> ##### [Create a base ArcGIS Enterprise deployment on two machines](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
+> ##### [Create a base ArcGIS Enterprise deployment on three machines](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines-v2)
+> ##### [Create a base ArcGIS Enterprise deployment on many machines](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-many-machines)
+> ##### [Deploy an ArcGIS GeoAnalytics Server site on one machine](V2.-Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
+> ##### [Deploy an ArcGIS GeoEvent Server site on one machine](V2.-Deploy-an-ArcGIS-GeoEvent-Server-site-on-one-machine)
+> ##### [Deploy an ArcGIS GIS Server site on one machine](V2.-Deploy-an-ArcGIS-GIS-Server-site-on-one-machine)
+> ##### [Deploy an ArcGIS Image Server site on one machine](V2.-Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
+> ##### [Uninstall an ArcGIS Enterprise deployment](V2.-Uninstall-an-ArcGIS-Enterprise-deployment)
+> ##### [Upgrade an ArcGIS Enterprise deployment](V2.-Upgrade-an-ArcGIS-Enterprise-deployment)
+> 
+> ### ArcGIS Pro 
+> 
+> ##### [Deploy an ArcGIS Pro Single Use License](V2.-Deploy-an-ArcGIS-Pro-Single-Use)
+> ##### [Deploy an ArcGIS Pro Concurrent Use License](V2.-Deploy-an-ArcGIS-Pro-Concurrent-Use)
+> ##### [Deploy an ArcGIS Pro Named User License](V2.-Deploy-an-ArcGIS-Pro-Named-User)
+> 
+> #### ArcGIS Desktop
+> 
+> ##### [Deploy an ArcGIS Desktop Single Use License](V2.-Deploy-an-ArcGIS-Desktop-Single-Use)
+> ##### [Deploy an ArcGIS Desktop Float Use License](V2.-Deploy-an-ArcGIS-Desktop-Float-Use)
 
-#### [Deploy an ArcGIS Desktop Single Use License](Deploy-an-ArcGIS-Desktop-Single-Use)
-#### [Deploy an ArcGIS Desktop Float Use License](Deploy-an-ArcGIS-Desktop-Float-Use)
+</details>
 
-## Appendix
+### Appendix
 
 #### [Scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module)
