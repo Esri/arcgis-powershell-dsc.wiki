@@ -6,7 +6,7 @@
 
 > #### [Getting Started](V3.-Getting-Started)
 > #### [Variables reference page](V3.-Variables-reference-page-for-JSON-configuration-files)
-> #### [SampleConfigs](https://devtopia.esri.com/WebGIS/arcgis-automation-dsc/tree/master/SampleConfigs/v3)
+> #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v3)
 > #### [Password Files and Encrypted Deployments](V3.-Password-Files-and-Encrypted-Deployments)
 > 
 > #### ArcGIS Enterprise
@@ -45,7 +45,7 @@
 
 > #### [Getting Started](V2.-Getting-Started)
 > #### [Variables reference page](V2.-Variables-reference-page-for-JSON-configuration-files)
-> #### [SampleConfigs](https://devtopia.esri.com/WebGIS/arcgis-automation-dsc/tree/master/SampleConfigs/v2)
+> #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v2)
 > 
 > #### ArcGIS Enterprise
 > 
