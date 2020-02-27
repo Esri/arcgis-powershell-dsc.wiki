@@ -52,7 +52,7 @@
 > ##### [Scenarios and Site Configurations](V2.-Scenarios-and-Site-Configurations)
 > ##### [Create a base ArcGIS Enterprise deployment on one machine](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
 > ##### [Create a base ArcGIS Enterprise deployment on two machines](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
-> ##### [Create a base ArcGIS Enterprise deployment on three machines](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines-v2)
+> ##### [Create a base ArcGIS Enterprise deployment on three machines](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
 > ##### [Create a base ArcGIS Enterprise deployment on many machines](V2.-Create-a-base-ArcGIS-Enterprise-deployment-on-many-machines)
 > ##### [Deploy an ArcGIS GeoAnalytics Server site on one machine](V2.-Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
 > ##### [Deploy an ArcGIS GeoEvent Server site on one machine](V2.-Deploy-an-ArcGIS-GeoEvent-Server-site-on-one-machine)
