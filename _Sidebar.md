@@ -7,7 +7,7 @@
 > #### [Getting Started](V3.-Getting-Started)
 > #### [Variables reference page](V3.-Variables-reference-page-for-JSON-configuration-files)
 > #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v3)
-> #### [PowerShell DSC ArcGIS Module Command Line Parameters](https://github.com/Esri/arcgis-powershell-dsc/wiki/PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
+> #### [PowerShell DSC ArcGIS Module Command Line Parameters](PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
 > #### [Password Files and Encrypted Deployments](V3.-Password-Files-and-Encrypted-Deployments)
 > #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
 
