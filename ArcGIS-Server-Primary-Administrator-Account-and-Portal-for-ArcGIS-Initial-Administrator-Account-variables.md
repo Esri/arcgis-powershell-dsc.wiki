@@ -49,3 +49,7 @@ The [ArcGIS Server Primary Administrator account](https://enterprise.arcgis.com/
 2. Add the **"PrimarySiteAdmin"** variable to the `"Server":{}` block. For the username/password use the same values as the ones specified in your original `"Credentials":{}` block. You can find a sample in the [BaseDeployment-SingleMachine.json](https://github.com/Esri/arcgis-powershell-dsc/blob/f6a35a8355c799210848bc8205a20b4fdf0a7e36/SampleConfigs/v3/Base%20Deployment/BaseDeployment-SingleMachine.json#L92).
 > Note Prior to running the module, if you want to designate a different username/password for the ArcGIS Server primary site administrator, you can modify it. Follow the steps outlined in [Edit the primary site administrator account in the ArcGIS Server help](https://enterprise.arcgis.com/en/server/latest/administer/windows/editing-the-primary-site-administrator-account.htm).
 3. Remove the **"PrimarySiteAdmin"** variable from the `"Credentials":{}` block
+
+### Security Question Index List
+
+The **"SecurityQuestionIndex"** parameter defines a security question that will be used when retrieving forgotten passwords. A full list can be found in the [Secret questions & indexes](https://developers.arcgis.com/rest/enterprise-administration/portal/create-site.htm) page.
