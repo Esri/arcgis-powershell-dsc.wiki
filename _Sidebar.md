@@ -9,7 +9,7 @@
 > #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v3)
 > #### [PowerShell DSC ArcGIS Module Command Line Parameters](https://github.com/Esri/arcgis-powershell-dsc/wiki/PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
 > #### [Password Files and Encrypted Deployments](V3.-Password-Files-and-Encrypted-Deployments)
-> #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](https://github.com/Esri/arcgis-powershell-dsc/wiki/V3.0.1-Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
+> #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
 
 > 
 > #### ArcGIS Enterprise
