@@ -7,11 +7,15 @@
 > #### [Getting Started](V3.-Getting-Started)
 > #### [Variables reference page](V3.-Variables-reference-page-for-JSON-configuration-files)
 > #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v3)
+> #### [PowerShell DSC ArcGIS Module Command Line Parameters](https://github.com/Esri/arcgis-powershell-dsc/wiki/PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
 > #### [Password Files and Encrypted Deployments](V3.-Password-Files-and-Encrypted-Deployments)
+> #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](https://github.com/Esri/arcgis-powershell-dsc/wiki/V3.0.1-Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
+
 > 
 > #### ArcGIS Enterprise
 > 
 > ##### [Scenarios and Site Configurations](V3.-Scenarios-and-Site-Configurations)
+> ##### [ArcGIS Server Primary Administrator Account and Portal for ArcGIS Initial Administrator Account variables](https://github.com/Esri/arcgis-powershell-dsc/wiki/v3.0.1-ArcGIS-Server-Primary-Administrator-Account-and-Portal-for-ArcGIS-Initial-Administrator-Account-variables)
 > ##### [Create a base ArcGIS Enterprise deployment on one machine](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
 > ##### [Create a base ArcGIS Enterprise deployment on two machines](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
 > ##### [Create a base ArcGIS Enterprise deployment on three machines](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
