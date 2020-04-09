@@ -15,7 +15,7 @@
 > #### ArcGIS Enterprise
 > 
 > ##### [Scenarios and Site Configurations](V3.-Scenarios-and-Site-Configurations)
-> ##### [ArcGIS Server Primary Administrator Account and Portal for ArcGIS Initial Administrator Account variables](https://github.com/Esri/arcgis-powershell-dsc/wiki/v3.0.1-ArcGIS-Server-Primary-Administrator-Account-and-Portal-for-ArcGIS-Initial-Administrator-Account-variables)
+> ##### [ArcGIS Server Primary Administrator Account and Portal for ArcGIS Initial Administrator Account variables](ArcGIS-Server-Primary-Administrator-Account-and-Portal-for-ArcGIS-Initial-Administrator-Account-variables)
 > ##### [Create a base ArcGIS Enterprise deployment on one machine](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
 > ##### [Create a base ArcGIS Enterprise deployment on two machines](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
 > ##### [Create a base ArcGIS Enterprise deployment on three machines](V3.-Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
