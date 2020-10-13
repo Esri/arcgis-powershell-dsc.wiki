@@ -35,11 +35,14 @@
 > ##### [Deploy an ArcGIS Pro Single Use License](V3.-Deploy-an-ArcGIS-Pro-Single-Use)
 > ##### [Deploy an ArcGIS Pro Concurrent Use License](V3.-Deploy-an-ArcGIS-Pro-Concurrent-Use)
 > ##### [Deploy an ArcGIS Pro Named User License](V3.-Deploy-an-ArcGIS-Pro-Named-User)
+> ##### [Upgrade an ArcGIS Pro Single Use deployment](V3.-Upgrade-an-ArcGIS-Pro-Single-Use-deployment)
 > 
 > #### ArcGIS Desktop
 > 
 > ##### [Deploy an ArcGIS Desktop Single Use License](V3.-Deploy-an-ArcGIS-Desktop-Single-Use)
 > ##### [Deploy an ArcGIS Desktop Float Use License](V3.-Deploy-an-ArcGIS-Desktop-Float-Use)
+> ##### [Upgrade an ArcGIS Desktop Single Use deployment](V3.-Upgrade-an-ArcGIS-Desktop-Single-Use-deployment)
+> ##### [Upgrade an ArcGIS License Manager deployment](V3.-Upgrade-an-ArcGIS-License-Manager-deployment)
 
 </details>
 
