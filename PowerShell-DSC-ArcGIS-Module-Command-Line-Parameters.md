@@ -10,8 +10,7 @@ The `Invoke-ArcGISConfiguration` cmdlet executes the configuration file on a loc
 
 ### Syntax
 ```
-Invoke-ArcGISConfiguration [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>]
-    [-DebugSwitch]  [<CommonParameters>]
+Invoke-ArcGISConfiguration [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>][-DebugSwitch][<CommonParameters>]
 ```
 
 ### Parameters
@@ -41,27 +40,42 @@ Path to a configuration json file containing variable parameters. Example:
 
   * **Upgrade**: Upgrades the components specified in the configuration file. With `-Mode Upgrade`, an array of configuration parameter json files can be specified in the `-ConfigurationParametersFile` parameter to allow you to upgrade multiple components. Example:
 
-    `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json, C:\config\AdditionalFederatedServer.json -Mode Upgrade`
+```
+Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json, C:\config\AdditionalFederatedServer.json -Mode Upgrade
+```
 
 
 **-Credential**
 
 Specifies a user name for the credential, such as User01 or Domain01\User01. The parameter name, -Credential, is optional. When you submit the command and specify a user name, you're prompted for a password. If you omit this parameter, you're prompted for a user name and a password. Example of providing the -Credential parameter:
 
-   `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username`
-
+```
+Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username
+```
 
 **-MappedDriveOverrideFlag**
 
 Set to _true_ if using mapped network drives for the Portal content directory ("ContentDirectoryLocation"), and/or the ArcGIS Server configuration store and directories ("ConfigStoreLocation", "ServerDirectoriesRootLocation", "ServerDirectories"). Otherwise, the default is _false_. Example:
 
-  `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username -MappedDriveOverrideFlag true`
+```
+Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username -MappedDriveOverrideFlag true
+```
 
 **-DebugSwitch**
 
 Enables debug logging in the output stream for PowerShell DSC. Example:
 
-  `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -DebugSwitch`
+```
+Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -DebugSwitch
+```
+
+**-EnableMSILogging**
+
+Creates an MSI log file for each ArcGIS Enterprise setup that is being installed (available at v3.2.0 and above). Example:
+
+```
+Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -EnableMSILogging
+```
 
 # V2.1.1 and Below
 
@@ -75,8 +89,7 @@ The `ArcGIS-Configure` cmdlet executes the configuration file on a local or remo
 
 ### Syntax
 ```    
-ArcGIS-Configure [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>]
-    [-DebugSwitch]  [<CommonParameters>]
+ArcGIS-Configure [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>][-DebugSwitch][<CommonParameters>]
 ```
 
 ### Parameters
