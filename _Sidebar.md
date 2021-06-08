@@ -5,7 +5,6 @@
 <summary>Click to Expand</summary>
 
 > #### [Getting Started](V3.-Getting-Started)
-> #### [Variables reference page](V3.-Variables-reference-page-for-JSON-configuration-files)
 > #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v3)
 > #### [PowerShell DSC ArcGIS Module Command Line Parameters](PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
 > #### [Password Files and Encrypted Deployments](V3.-Password-Files-and-Encrypted-Deployments)
@@ -51,7 +50,6 @@
 <summary>Click to Expand</summary>
 
 > #### [Getting Started](V2.-Getting-Started)
-> #### [Variables reference page](V2.-Variables-reference-page-for-JSON-configuration-files)
 > #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v2)
 > 
 > #### ArcGIS Enterprise
@@ -80,6 +78,12 @@
 > ##### [Deploy an ArcGIS Desktop Float Use License](V2.-Deploy-an-ArcGIS-Desktop-Float-Use)
 
 </details>
+
+### Variable Reference Guides
+
+#### [v3.2.0](v3.2.0-Variables-reference-page-for-JSON-configuration-files)
+#### [v3.0.0-v3.1.1](V3.-Variables-reference-page-for-JSON-configuration-files)
+#### [v2.0.0-v2.1.1](V2.-Variables-reference-page-for-JSON-configuration-files)
 
 ### Appendix
 
