@@ -63,7 +63,11 @@ Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment
 
 **-DebugSwitch**
 
-Enables debug logging in the output stream for PowerShell DSC. Example:
+Changes the portal [logLevel](https://developers.arcgis.com/rest/enterprise-administration/portal/edit-log-settings.htm) and server [logLevel](https://developers.arcgis.com/rest/enterprise-administration/server/editlogsettings.htm) settings from WARNING to DEBUG. Additionally, it displays debug logging in the output stream for PowerShell DSC. 
+
+> Note: This should only be used for debugging purposes only, when done debugging re-run DSC without the -DebugSwitch to change the server and portal logLevel back to WARNING.
+
+Example:
 
 ```
 Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -DebugSwitch
