@@ -26,6 +26,7 @@
 > ##### [Deploy an ArcGIS GIS Server site on one machine](V3.-Deploy-an-ArcGIS-GIS-Server-site-on-one-machine)
 > ##### [Deploy an ArcGIS Image Server site on one machine](V3.-Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
 > ##### [Register an Enterprise Geodatabase with ArcGIS Server site](V3.-Register-an-Enterprise-Geodatabase-with-ArcGIS-Server-site)
+> ##### [Publish GIS services](Publishing-GIS-Services-via-the-ArcGIS-Module)
 > ##### [Uninstall an ArcGIS Enterprise deployment](V3.-Uninstall-an-ArcGIS-Enterprise-deployment)
 > ##### [Upgrade an ArcGIS Enterprise deployment](V3.-Upgrade-an-ArcGIS-Enterprise-deployment)
 > 
