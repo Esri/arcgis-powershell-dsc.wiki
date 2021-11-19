@@ -32,8 +32,10 @@ PowerShell.exe -Command "& Set-ExecutionPolicy RemoteSigned -Force;winrm quickco
 
 Use this script to push the ArcGIS module from your workstation to the remote machine. (Pass in a comma-separated list of your remote machines in the `Deployment` and `ModuleSourcePath` variables on the workstation. If necessary, edit the `Version` of the `Module` in the script.)
 ```powershell
-Install-Prereqs.ps1 -ServerMachines [Comma-separated list of all target machines of the configuration] -ModuleSourcePath [module network address or local path]
+Install-Prereqs.ps1 -ServerMachines [Comma-separated list of all target machines of the configuration] -ModuleSourcePath [module network address or local path] -UseWinRMSSL -Credential [User Credential]
+
 ```
+> Note: The -UseWinRMSSL and -Credential parameters are required for WinRM HTTPS connections, otherwise it will default to using WinRM HTTP.
 
 ``` powershell
 Param(
@@ -41,7 +43,14 @@ Param(
     $ServerMachines,
 
     [System.String]
-    $ModuleSourcePath
+    $ModuleSourcePath,
+
+    [Switch]
+    $UseWinRMSSL,
+
+    [Parameter(Mandatory=$False)]
+    [System.Management.Automation.PSCredential]
+    $Credential
 )
 
 $DSC_TARGET = "Program Files\WindowsPowerShell\Modules\ArcGIS"
@@ -52,23 +61,28 @@ Write-Host "Copying ArcGIS Module to Local Machine"
 Copy-Item -Recurse -Path $ModuleSourcePath -Destination "$($env:SystemDrive)\$DSC_TARGET" -Force
 Write-Host "Successfully Copied ArcGIS Module to Local Machine"
 
-$s = New-PSSession $ServerMachines
+if($UseWinRMSSL){
+    $s = New-PSSession $ServerMachines -UseSSL -Credential $Credential
+}else{
+    $s = New-PSSession $ServerMachines
+}
+
 Invoke-Command -Session $s -ScriptBlock { 
     $DscModulePath = "$($env:SystemDrive)\Program Files\WindowsPowerShell\Modules\ArcGIS"
     if(Test-Path $DscModulePath){
         Start-Job -Name "DeleteArcGISModule" -ScriptBlock {Remove-Item $args[0] -Force -Recurse} -ArgumentList $DscModulePath
-    }
-}
-Invoke-Command -Session $s -Command {
-    $DscModulePath = "$($env:SystemDrive)\Program Files\WindowsPowerShell\Modules\ArcGIS"
-    if(Test-Path $DscModulePath){
         Wait-Job -Name "DeleteArcGISModule"
     }
 }
-Remove-PSSession $s
 
 workflow ParallelCopyArcGISDSCModule {
-    param ([string[]]$ServerMachineNames, [string]$ModuleSourcePath )
+    param (
+        [string[]]
+        $ServerMachineNames, 
+    
+        [System.String]
+        $ModuleSourcePath
+    )
     foreach -parallel ($machineName in $ServerMachineNames) {
         InlineScript {
             if(-not($machineName -ieq $env:computername)){
@@ -79,14 +93,22 @@ workflow ParallelCopyArcGISDSCModule {
                 Write-Host "Copying ArcGIS Module to $using:machineName"
                 Copy-Item $using:ModuleSourcePath -Destination "\\$using:machineName\$RemoteSystemDrive$\$DSC_TARGET" -Recurse -Force
                 Write-Host "Successfully Copied ArcGIS Module to $using:machineName"
-                Write-Host "Unblocking ArcGIS Module on $using:machineName"
-                Invoke-Command -Computer $using:machineName -ScriptBlock { Get-ChildItem -Path $args[0] -Recurse | Unblock-File } -ArgumentList $ModulePath
-                Write-Host "Successfully Unblocking ArcGIS Module on $using:machineName"
             }
         }
     }
 }
 
 ParallelCopyArcGISDSCModule -ServerMachineNames $ServerMachines -ModuleSourcePath $ModuleSourcePath
+
+Write-Host "Unblocking ArcGIS Module on $ServerMachines"
+Invoke-Command -Session $s -Command {
+    $DscModulePath = "$($env:SystemDrive)\Program Files\WindowsPowerShell\Modules\ArcGIS"
+    if(Test-Path $DscModulePath){
+        Start-Job -Name "UnblockArcGISModuleFiles" -ScriptBlock {Get-ChildItem -Path $args[0] -Recurse | Unblock-File} -ArgumentList $DscModulePath
+        Wait-Job -Name "UnblockArcGISModuleFiles"
+    }
+}
+Write-Host "Successfully Unblocked ArcGIS Module files on $ServerMachines"
+Remove-PSSession $s
 
 ```
