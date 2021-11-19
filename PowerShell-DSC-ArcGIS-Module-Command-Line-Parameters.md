@@ -81,6 +81,14 @@ Creates an MSI log file for each ArcGIS Enterprise setup that is being installed
 Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -EnableMSILogging
 ```
 
+**-UseSSL**
+
+Uses WinRM HTTPS (port 5986) instead of WinRM HTTP (port 5985). Available at v3.3.0 and above. The `-Credential` parameter is required when using `-UseSSL` parameter. Example:
+
+```
+Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -UseSSL -Credential Domain\username
+```
+
 # V2.1.1 and Below
 
 ### Command Name
