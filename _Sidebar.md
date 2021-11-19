@@ -82,6 +82,7 @@
 
 ### Variable Reference Guides
 
+#### [v3.3.0](v3.3.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v3.2.0](v3.2.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v3.0.0-v3.1.1](V3.-Variables-reference-page-for-JSON-configuration-files)
 #### [v2.0.0-v2.1.1](V2.-Variables-reference-page-for-JSON-configuration-files)
