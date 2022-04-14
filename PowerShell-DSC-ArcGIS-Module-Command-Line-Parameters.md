@@ -15,13 +15,13 @@ Invoke-ArcGISConfiguration [-ConfigurationParametersFile] <array> [[-Mode] {Inst
 
 ### Parameters
 
-**-ConfigurationParametersFile**
+#### -ConfigurationParametersFile
 
 Path to a configuration json file containing variable parameters. Example:
 
    `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json`
 
-**-Mode**
+#### -Mode
   * **Install**: Executes the installation setup files specified in the configuration file. Example:
 
     `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Install`
@@ -45,7 +45,7 @@ Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment
 ```
 
 
-**-Credential**
+#### -Credential
 
 Specifies a user name for the credential, such as User01 or Domain01\User01. The parameter name, -Credential, is optional. When you submit the command and specify a user name, you're prompted for a password. If you omit this parameter, you're prompted for a user name and a password. Example of providing the -Credential parameter:
 
@@ -53,7 +53,7 @@ Specifies a user name for the credential, such as User01 or Domain01\User01. The
 Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username
 ```
 
-**-MappedDriveOverrideFlag**
+#### -MappedDriveOverrideFlag
 
 Set to _true_ if using mapped network drives for the Portal content directory ("ContentDirectoryLocation"), and/or the ArcGIS Server configuration store and directories ("ConfigStoreLocation", "ServerDirectoriesRootLocation", "ServerDirectories"). Otherwise, the default is _false_. Example:
 
@@ -61,7 +61,7 @@ Set to _true_ if using mapped network drives for the Portal content directory ("
 Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username -MappedDriveOverrideFlag true
 ```
 
-**-DebugSwitch**
+#### -DebugSwitch
 
 Changes the portal [logLevel](https://developers.arcgis.com/rest/enterprise-administration/portal/edit-log-settings.htm) and server [logLevel](https://developers.arcgis.com/rest/enterprise-administration/server/editlogsettings.htm) settings from WARNING to DEBUG. Additionally, it displays debug logging in the output stream for PowerShell DSC. 
 
@@ -73,7 +73,7 @@ Example:
 Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -DebugSwitch
 ```
 
-**-EnableMSILogging**
+#### -EnableMSILogging
 
 Creates an MSI log file for each ArcGIS Enterprise setup that is being installed (available at v3.2.0 and above). Example:
 
@@ -81,7 +81,7 @@ Creates an MSI log file for each ArcGIS Enterprise setup that is being installed
 Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -EnableMSILogging
 ```
 
-**-UseSSL**
+#### -UseSSL
 
 Uses WinRM HTTPS (port 5986) instead of WinRM HTTP (port 5985). Available at v3.3.0 and above. The `-Credential` parameter is required when using `-UseSSL` parameter. Example:
 
@@ -105,13 +105,13 @@ ArcGIS-Configure [-ConfigurationParametersFile] <array> [[-Mode] {Install | Inst
 ```
 
 ### Parameters
-**-ConfigurationParametersFile**
+#### -ConfigurationParametersFile
 
 Path to a configuration json file containing variable parameters. Example:
 
    `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json`
 
-**-Mode**
+#### -Mode
   * **Install**: Executes the installation setup files specified in the configuration file. Example:
 
     `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Install`
@@ -133,20 +133,20 @@ Path to a configuration json file containing variable parameters. Example:
     `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json, C:\config\AdditionalFederatedServer.json -Mode Upgrade`
 
 
-**-Credential**
+#### -Credential
 
 Specifies a user name for the credential, such as User01 or Domain01\User01. The parameter name, -Credential, is optional. When you submit the command and specify a user name, you're prompted for a password. If you omit this parameter, you're prompted for a user name and a password. Example of specifying the -Credential parameter:
 
    `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username`
 
 
-**-MappedDriveOverrideFlag**
+#### -MappedDriveOverrideFlag
 
 Set to _true_ if using mapped network drives for the Portal content directory ("ContentDirectoryLocation"), and/or ArcGIS Server configuration store and directories ("ConfigStoreLocation", "ServerDirectoriesRootLocation"). Otherwise, the default is _false_. Example:
 
   `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username -MappedDriveOverrideFlag true`
 
-**-DebugSwitch**
+#### -DebugSwitch
 
 Enables debug logging in the output stream for PowerShell DSC. Example:
 
