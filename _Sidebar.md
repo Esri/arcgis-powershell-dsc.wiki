@@ -1,5 +1,17 @@
 ### [Home](Home)
 
+### [Version 4](V4.-Getting-Started)
+<details>
+<summary>Click to Expand</summary>
+
+> #### [Getting Started](V4.-Getting-Started)
+> #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v4)
+> #### [PowerShell DSC-ArcGIS Module Command Line Parameters](PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
+> #### [Password Files and Encrypted Deployments](Password-Files-and-Encrypted-Deployments)
+> #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
+
+</details>
+
 ### [Version 3](V3.-Getting-Started)
 <details>
 <summary>Click to Expand</summary>
