@@ -33,7 +33,7 @@ Use one of the following options to download the ArcGIS Module:
 # Edit the configuration file
 
 1. Open the **BaseDeployment-SingleMachine.json** file from the **SampleConfigs** folder on your orchestrating machine.
-2. Replace the placeholder variables in brackets with your deployment properties and parameters. Refer to the [Variables reference](v3.3.2-Variables-reference-page-for-JSON-configuration-files) page for a full list.
+2. Replace the placeholder variables in brackets with your deployment properties and parameters. Refer to the [Variables reference](v4.0.0-Variables-reference-page-for-JSON-configuration-files) page for a full list.
 
 # Install your deployment
 
