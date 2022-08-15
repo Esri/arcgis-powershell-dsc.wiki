@@ -40,6 +40,6 @@ Use the following workflows for the fresh installation of a specific ArcGIS Pro 
 
 [Deploy an ArcGIS Pro Named User License](V3.-Deploy-an-ArcGIS-Pro-Named-User)
 
-All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v3) folder of this repository. For a guide to the variables, you'll edit, see the [Variables reference page](v3.3.1-Variables-reference-page-for-JSON-configuration-files).
+All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v4) folder of this repository. For a guide to the variables, you'll edit, see the [Variables reference page](v4.0.0-Variables-reference-page-for-JSON-configuration-files).
 
 We also provide [two sample scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module) from your workstation to a remote machine, or to the PsModule Path.
