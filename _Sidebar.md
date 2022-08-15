@@ -9,6 +9,9 @@
 > #### [PowerShell DSC-ArcGIS Module Command Line Parameters](PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
 > #### [Password Files and Encrypted Deployments](Password-Files-and-Encrypted-Deployments)
 > #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
+> #### [Downloading ArcGIS Installation Setups](Downloading-ArcGIS-Installation-Setups)
+> #### [Configure the ArcGIS Module to use WinRM HTTPS](Configure-the-ArcGIS-Module-to-use-WinRM-HTTPS)
+> #### [How to retrieve the ConfigData.SQLServerClient.ProductID for Microsoft SQL Server client ODBC drivers](How-to-retrieve-the-ConfigData.SQLServerClient.ProductID-for-Microsoft-SQL-Server-client-ODBC-drivers)
 
 </details>
 
@@ -21,6 +24,8 @@
 > #### [PowerShell DSC ArcGIS Module Command Line Parameters](PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
 > #### [Password Files and Encrypted Deployments](V3.-Password-Files-and-Encrypted-Deployments)
 > #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
+> #### [Configure the ArcGIS Module to use WinRM HTTPS](Configure-the-ArcGIS-Module-to-use-WinRM-HTTPS)
+> #### [How to retrieve the ConfigData.SQLServerClient.ProductID for Microsoft SQL Server client ODBC drivers](How-to-retrieve-the-ConfigData.SQLServerClient.ProductID-for-Microsoft-SQL-Server-client-ODBC-drivers)
 
 > 
 > #### ArcGIS Enterprise
