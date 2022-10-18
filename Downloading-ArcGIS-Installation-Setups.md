@@ -52,8 +52,6 @@ Version | Setup File Name                              | ConfigData.Portal.Insta
 10.8    | Portal_for_ArcGIS_Windows_108_172870.exe     | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_108_172870.exe     |
 10.7.1  | Portal_for_ArcGIS_Windows_1071_169688.exe    | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_1071_169688.exe    |
 10.7    | Portal_for_ArcGIS_Windows_107_167632.exe     | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_107_167632.exe     |
-10.6.1  | Portal_for_ArcGIS_Windows_1061_163979.exe    | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_1061_163979.exe    |
-10.6    | Portal_for_ArcGIS_Windows_106_161831.exe     | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_106_161831.exe     |
 
 #### Portal for ArcGIS Webstyles
 
@@ -77,8 +75,6 @@ Version | Setup File Name                              | ConfigData.Server.Insta
 10.8    | ArcGIS_Server_Windows_108_172859.exe         | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_108_172859.exe         |
 10.7.1  | ArcGIS_Server_Windows_1071_169677.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_1071_169677.exe        |
 10.7    | ArcGIS_Server_Windows_107_167621.exe         | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_107_167621.exe         |
-10.6.1  | ArcGIS_Server_Windows_1061_163968.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_1061_163968.exe        |
-10.6    | ArcGIS_Server_Windows_106_159940.exe         | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_106_159940.exe         |
 
 #### ArcGIS Data Store
 
@@ -91,8 +87,6 @@ Version | Setup File Name                              | ConfigData.DataStore.In
 10.8    | ArcGIS_DataStore_Windows_108_172872.exe      | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_108_172872.exe      |
 10.7.1  | ArcGIS_DataStore_Windows_1071_169689.exe     | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_1071_169689.exe     |
 10.7    | ArcGIS_DataStore_Windows_107_167633.exe      | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_107_167633.exe      |
-10.6.1  | ArcGIS_DataStore_Windows_1061_163980.exe     | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_1061_163980.exe     |
-10.6    | ArcGIS_DataStore_Windows_106_161832.exe      | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_106_161832.exe      |
 
 #### ArcGIS Web Adaptor (IIS)
 
@@ -105,8 +99,6 @@ Version | Setup File Name                              | ConfigData.WebAdaptor.I
 10.8    | Web_Adaptor_for_Microsoft_IIS_108_172749.exe  | C:\\\\Software\\\\Archives\\\\Web_Adaptor_for_Microsoft_IIS_108_172749.exe  |
 10.7.1  | Web_Adaptor_for_Microsoft_IIS_1071_169690.exe | C:\\\\Software\\\\Archives\\\\Web_Adaptor_for_Microsoft_IIS_1071_169690.exe |
 10.7    | Web_Adaptor_for_Microsoft_IIS_107_167634.exe  | C:\\\\Software\\\\Archives\\\\Web_Adaptor_for_Microsoft_IIS_107_167634.exe  |
-10.6.1  | Web_Adaptor_for_Microsoft_IIS_1061_163981.exe | C:\\\\Software\\\\Archives\\\\Web_Adaptor_for_Microsoft_IIS_1061_163981.exe |
-10.6    | Web_Adaptor_for_Microsoft_IIS_106_161833.exe  | C:\\\\Software\\\\Archives\\\\Web_Adaptor_for_Microsoft_IIS_106_161833.exe  |
 
 #### ArcGIS Notebook Server
 
@@ -183,8 +175,6 @@ Version | Setup File Name                              | ConfigData.GeoEventServ
 10.8    | ArcGIS_GeoEvent_Server_108_172924.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_108_172924.exe        |
 10.7.1  | ArcGIS_GeoEvent_Server_1071_169716.exe       | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_1071_169716.exe       |
 10.7    | ArcGIS_GeoEvent_Server_107_167668.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_107_167668.exe        |
-10.6.1  | ArcGIS_GeoEvent_Server_1061_163795.exe       | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_1061_163795.exe       |
-10.6    | ArcGIS_GeoEvent_Server_106_161815.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_106_161815.exe        |
 
 #### ArcGIS Insights
 
@@ -226,7 +216,6 @@ Version | Setup File Name                              | ConfigData.Desktop.Inst
 10.8    | ArcGIS_Desktop_108_172737.exe                | C:\\\\Software\\\\Archives\\\\ArcGIS_Desktop_108_172737.exe                |
 10.7.1  | ArcGIS_Desktop_1071_169506.exe               | C:\\\\Software\\\\Archives\\\\ArcGIS_Desktop_1071_169506.exe               |
 10.7    | ArcGIS_Desktop_107_167519.exe                | C:\\\\Software\\\\Archives\\\\ArcGIS_Desktop_107_167519.exe                |
-10.6.1  | ArcGIS_Desktop_1061_163864.exe               | C:\\\\Software\\\\Archives\\\\ArcGIS_Desktop_1061_163864.exe               |
 
 #### ArcGIS License Manager
 
