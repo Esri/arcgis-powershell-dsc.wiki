@@ -178,8 +178,9 @@ Version | Setup File Name                              | ConfigData.GeoEventServ
 
 #### ArcGIS Insights
 
-Version | Setup File Name                              | ConfigData.Insights.Installer.Path                                         |
-------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+Version   | Setup File Name                            | ConfigData.Insights.Installer.Path                                         |
+--------- | ------------------------------------------ | -------------------------------------------------------------------------- |
+2022.3    | ArcGIS_Insights_Windows_2022_3_184093.exe  | C:\\\\Software\\\\Archives\\\\ArcGIS_Insights_Windows_2022_3_184093.exe    |
 2022.2    | ArcGIS_Insights_Windows_2022_2_183474.exe  | C:\\\\Software\\\\Archives\\\\ArcGIS_Insights_Windows_2022_2_183474.exe    |
 2022.1.1  | ArcGIS_Insights_Windows_2022_1_1_181548.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Insights_Windows_2022_1_1_181548.exe  |
 2022.1    | ArcGIS_Insights_Windows_2022_1_181546.exe  | C:\\\\Software\\\\Archives\\\\ArcGIS_Insights_Windows_2022_1_181546.exe    |
@@ -197,7 +198,7 @@ Version | Setup File Name                              | ConfigData.Insights.Ins
 
 Version | Setup File Name                              | ConfigData.Pro.Installer.Path                                              |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
-3.0     | ArcGISPro_30_182209.exe                      | C:\\\\Software\\\\Archives\\\\ArcGISPro_30_182209.exe                      |
+3.0.3   | ArcGISPro_303_184244.exe                     | C:\\\\Software\\\\Archives\\\\ArcGISPro_303_184244.exe                     |
 2.9     | ArcGISPro_29_179927.exe                      | C:\\\\Software\\\\Archives\\\\ArcGISPro_29_179927.exe                      |
 2.8     | ArcGISPro_28_177688.exe                      | C:\\\\Software\\\\Archives\\\\ArcGISPro_28_177688.exe                      |
 2.7     | ArcGISPro_27_176624.exe                      | C:\\\\Software\\\\Archives\\\\ArcGISPro_27_176624.exe                      |
