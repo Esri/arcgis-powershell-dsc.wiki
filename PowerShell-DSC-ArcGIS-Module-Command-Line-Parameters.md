@@ -93,15 +93,15 @@ Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment
 
 ### Command Name
 
-`ArcGIS-Configure`
+`Configure-ArcGIS`
 
 ### Description
 
-The `ArcGIS-Configure` cmdlet executes the configuration file on a local or remote computer to install, authorize, and configure ArcGIS software.
+The `Configure-ArcGIS` cmdlet executes the configuration file on a local or remote computer to install, authorize, and configure ArcGIS software.
 
 ### Syntax
 ```    
-ArcGIS-Configure [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>][-DebugSwitch][<CommonParameters>]
+Configure-ArcGIS [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>][-DebugSwitch][<CommonParameters>]
 ```
 
 ### Parameters
@@ -109,45 +109,45 @@ ArcGIS-Configure [-ConfigurationParametersFile] <array> [[-Mode] {Install | Inst
 
 Path to a configuration json file containing variable parameters. Example:
 
-   `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json`
+   `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json`
 
 #### -Mode
   * **Install**: Executes the installation setup files specified in the configuration file. Example:
 
-    `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Install`
+    `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Install`
   
   * **InstallLicense**: Executes the installation setup files and authorizes software using the licenses specified in the configuration file. Example:
   
-    `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicense`
+    `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicense`
 
   * **InstallLicenseConfigure**: Executes the installation setup files, authorizes software using the licenses specified in the configuration file, and configures the deployment based on all parameters specified in the configuration file (Examples include but are not limited to: creating a portal and ArcGIS Server site, registering Web Adaptors, federating ArcGIS Server sites, and applying Secure Socket Layer (SSL) certificates). Example:
   
-    `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure`
+    `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure`
 
   * **Uninstall**: Uninstalls the components specified in the configuration file. Example:
   
-    `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Uninstall`
+    `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Uninstall`
 
   * **Upgrade**: Upgrades components specified in the configuration file. With `-Mode Upgrade` an array of configuration parameter json files can be specified in the `-ConfigurationParametersFile` parameter. Example:
 
-    `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json, C:\config\AdditionalFederatedServer.json -Mode Upgrade`
+    `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json, C:\config\AdditionalFederatedServer.json -Mode Upgrade`
 
 
 #### -Credential
 
 Specifies a user name for the credential, such as User01 or Domain01\User01. The parameter name, -Credential, is optional. When you submit the command and specify a user name, you're prompted for a password. If you omit this parameter, you're prompted for a user name and a password. Example of specifying the -Credential parameter:
 
-   `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username`
+   `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username`
 
 
 #### -MappedDriveOverrideFlag
 
 Set to _true_ if using mapped network drives for the Portal content directory ("ContentDirectoryLocation"), and/or ArcGIS Server configuration store and directories ("ConfigStoreLocation", "ServerDirectoriesRootLocation"). Otherwise, the default is _false_. Example:
 
-  `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username -MappedDriveOverrideFlag true`
+  `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -Credential Domain\username -MappedDriveOverrideFlag true`
 
 #### -DebugSwitch
 
 Enables debug logging in the output stream for PowerShell DSC. Example:
 
-  `ArcGIS-Configure -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -DebugSwitch`
+  `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure -DebugSwitch`
