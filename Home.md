@@ -40,6 +40,15 @@
 
 [Deploy an ArcGIS Pro Named User License](Deploy-an-ArcGIS-Pro-Named-User)
 
-All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs) folder of this repository. For a guide to the variables, you'll edit, see the [Variables reference page](v4.1.0-Variables-reference-page-for-JSON-configuration-files).
+#### All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs) folder of this repository. For a guide to the variable descriptions, see the Variables reference pages:
+
+- [v4.1.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.1.0-Variables-reference-page-for-JSON-configuration-files)
+- [v4.0.2](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.0.2-Variables-reference-page-for-JSON-configuration-files)
+- [v4.0.1](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.0.1-Variables-reference-page-for-JSON-configuration-files)
+- [v4.0.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.0.0-Variables-reference-page-for-JSON-configuration-files)
+- [v3.3.2](https://github.com/Esri/arcgis-powershell-dsc/wiki/v3.3.2-Variables-reference-page-for-JSON-configuration-files)
+- [v3.3.1](https://github.com/Esri/arcgis-powershell-dsc/wiki/v3.3.1-Variables-reference-page-for-JSON-configuration-files)
+- [v3.3.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v3.3.0-Variables-reference-page-for-JSON-configuration-files)
+- [v3.2.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v3.2.0-Variables-reference-page-for-JSON-configuration-files)
 
 We also provide [two sample scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module) from your workstation to a remote machine, or to the PsModule Path.
