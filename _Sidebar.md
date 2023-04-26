@@ -10,6 +10,7 @@
 > #### [Password Files and Encrypted Deployments](https://github.com/Esri/arcgis-powershell-dsc/wiki/Password-Files-and-Encrypted-Deployments)
 > #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](https://github.com/Esri/arcgis-powershell-dsc/wiki/Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
 > #### [Downloading ArcGIS Installation Setups](https://github.com/Esri/arcgis-powershell-dsc/wiki/Downloading-ArcGIS-Installation-Setups)
+> #### [Download and Install ArcGIS Enterprise Patches](https://github.com/Esri/arcgis-powershell-dsc/wiki/Download-and-Install-patches-for-ArcGIS-Enterprise)
 > #### [Configure the ArcGIS Module to use WinRM HTTPS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Configure-the-ArcGIS-Module-to-use-WinRM-HTTPS)
 > #### [How to retrieve the ConfigData.SQLServerClient.ProductID for Microsoft SQL Server client ODBC drivers](https://github.com/Esri/arcgis-powershell-dsc/wiki/How-to-retrieve-the-ConfigData.SQLServerClient.ProductID-for-Microsoft-SQL-Server-client-ODBC-drivers)
 
@@ -32,6 +33,7 @@
 > ##### [Publish GIS services](https://github.com/Esri/arcgis-powershell-dsc/wiki/Publishing-GIS-Services-via-the-ArcGIS-Module)
 > ##### [Uninstall an ArcGIS Enterprise deployment](https://github.com/Esri/arcgis-powershell-dsc/wiki/Uninstall-an-ArcGIS-Enterprise-deployment)
 > ##### [Upgrade an ArcGIS Enterprise deployment](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-an-ArcGIS-Enterprise-deployment)
+> ##### [Upgrade ArcGIS Insights](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-ArcGIS-Insights)
 > 
 > #### ArcGIS Pro 
 > 
