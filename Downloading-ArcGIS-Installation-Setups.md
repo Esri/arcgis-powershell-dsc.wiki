@@ -45,6 +45,7 @@ ArcGIS Module v4.0.0, and above, has the ability to download ArcGIS installation
 
 Version | Setup File Name                              | ConfigData.Portal.Installer.Path                                           |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+11.2    | Portal_for_ArcGIS_Windows_112_188250.exe     | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_112_188250.exe     |
 11.1    | Portal_for_ArcGIS_Windows_111_185219.exe     | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_111_185219.exe     |
 11.0    | Portal_for_ArcGIS_Windows_110_182885.exe     | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_110_182885.exe     |
 10.9.1  | Portal_for_ArcGIS_Windows_1091_180052.exe    | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Windows_1091_180052.exe    |
@@ -58,6 +59,7 @@ Version | Setup File Name                              | ConfigData.Portal.Insta
 
 Version | Setup File Name                              | ConfigData.Portal.Installer.WebStylesPath                                  |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+11.2    | Portal_for_ArcGIS_Web_Styles_Windows_112_188251.exe | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Web_Styles_Windows_112_188251.exe |
 11.1    | Portal_for_ArcGIS_Web_Styles_Windows_111_185220.exe | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Web_Styles_Windows_111_185220.exe |
 11.0    | Portal_for_ArcGIS_Web_Styles_Windows_110_182886.exe | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Web_Styles_Windows_110_182886.exe |
 10.9.1  | Portal_for_ArcGIS_Web_Styles_Windows_1091_180053.exe | C:\\\\Software\\\\Archives\\\\Portal_for_ArcGIS_Web_Styles_Windows_1091_180053.exe |
@@ -70,6 +72,7 @@ Version | Setup File Name                              | ConfigData.Portal.Insta
 
 Version | Setup File Name                              | ConfigData.Server.Installer.Path                                           |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+11.2    | ArcGIS_Server_Windows_112_188239.exe         | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_112_188239.exe         |
 11.1    | ArcGIS_Server_Windows_111_185208.exe         | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_111_185208.exe         |
 11.0    | ArcGIS_Server_Windows_110_182874.exe         | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_110_182874.exe         |
 10.9.1  | ArcGIS_Server_Windows_1091_180041.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_Server_Windows_1091_180041.exe        |
@@ -83,6 +86,7 @@ Version | Setup File Name                              | ConfigData.Server.Insta
 
 Version | Setup File Name                              | ConfigData.DataStore.Installer.Path                                        |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+11.2    | ArcGIS_DataStore_Windows_112_188252.exe      | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_112_188252.exe      |
 11.1    | ArcGIS_DataStore_Windows_111_185221.exe      | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_111_185221.exe      |
 11.0    | ArcGIS_DataStore_Windows_110_182887.exe      | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_110_182887.exe      |
 10.9.1  | ArcGIS_DataStore_Windows_1091_180054.exe     | C:\\\\Software\\\\Archives\\\\ArcGIS_DataStore_Windows_1091_180054.exe     |
@@ -96,6 +100,7 @@ Version | Setup File Name                              | ConfigData.DataStore.In
 
 Version | Setup File Name                              | ConfigData.WebAdaptor.Installer.Path                                       |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+11.2    | ArcGIS_Web_Adaptor_for_Microsoft_IIS_112_188253.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_for_Microsoft_IIS_112_188253.exe |
 11.1    | ArcGIS_Web_Adaptor_for_Microsoft_IIS_111_185222.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_for_Microsoft_IIS_111_185222.exe |
 11.0    | ArcGIS_Web_Adaptor_for_Microsoft_IIS_110_182888.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_for_Microsoft_IIS_110_182888.exe |
 10.9.1  | ArcGIS_Web_Adaptor_for_Microsoft_IIS_1091_180055.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_for_Microsoft_IIS_1091_180055.exe |
@@ -105,10 +110,25 @@ Version | Setup File Name                              | ConfigData.WebAdaptor.I
 10.7.1  | Web_Adaptor_for_Microsoft_IIS_1071_169690.exe | C:\\\\Software\\\\Archives\\\\Web_Adaptor_for_Microsoft_IIS_1071_169690.exe |
 10.7    | Web_Adaptor_for_Microsoft_IIS_107_167634.exe  | C:\\\\Software\\\\Archives\\\\Web_Adaptor_for_Microsoft_IIS_107_167634.exe  |
 
+#### ArcGIS Web Adaptor (Java Windows)
+
+Version | Setup File Name                              | ConfigData.WebAdaptor.Installer.Path                                       |
+------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+11.2    | ArcGIS_Web_Adaptor_Java_Windows_112_188264.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_Java_Windows_112_188264.exe |
+11.1    | ArcGIS_Web_Adaptor_Java_Windows_111_185197.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_Java_Windows_111_185197.exe |
+11.0    | ArcGIS_Web_Adaptor_Java_Windows_110_182899.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_Java_Windows_110_182899.exe |
+10.9.1  | ArcGIS_Web_Adaptor_Java_Windows_1091_180066.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_Java_Windows_1091_180066.exe |
+10.9    | ArcGIS_Web_Adaptor_Java_Windows_109_177707.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_Java_Windows_109_177707.exe |
+10.8.1  | ArcGIS_Web_Adaptor_Java_Windows_1081_175228.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Web_Adaptor_Java_Windows_1081_175228.exe |
+10.8    | Web_Adaptor_Java_Windows_108_172910.exe  | C:\\\\Software\\\\Archives\\\\Web_Adaptor_Java_Windows_108_172910.exe  |
+10.7.1  | Web_Adaptor_Java_Windows_1071_169701.exe | C:\\\\Software\\\\Archives\\\\Web_Adaptor_Java_Windows_1071_169701.exe |
+10.7    | Web_Adaptor_Java_Windows_107_167645.exe  | C:\\\\Software\\\\Archives\\\\ Web_Adaptor_Java_Windows_107_167645.exe  |
+
 #### ArcGIS Notebook Server
 
 Version | Setup File Name                               | ConfigData.Server.Installer.Path                                            |
 ------- | --------------------------------------------- | --------------------------------------------------------------------------- |
+11.2    | ArcGIS_Notebook_Server_Windows_112_188287.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Server_Windows_112_188287.exe |
 11.1    | ArcGIS_Notebook_Server_Windows_111_185261.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Server_Windows_111_185261.exe |
 11.0    | ArcGIS_Notebook_Server_Windows_110_182932.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Server_Windows_110_182932.exe |
 10.9.1  | ArcGIS_Notebook_Server_Windows_1091_180089.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Server_Windows_1091_180089.exe|
@@ -122,6 +142,7 @@ Version | Setup File Name                               | ConfigData.Server.Inst
 
 Version | Setup File Name                               | ConfigData.Server.Installer.NotebookServerSamplesDataPath                   |
 ------- | --------------------------------------------- | --------------------------------------------------------------------------- |
+11.2    | ArcGIS_Notebook_Server_Samples_Data_Windows_112_188219.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Server_Samples_Data_Windows_112_188219.exe |
 11.1    | ArcGIS_Notebook_Server_Samples_Data_Windows_111_185269.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Server_Samples_Data_Windows_111_185269.exe |
 11.0    | ArcGIS_Notebook_Server_Samples_Data_Windows_110_182939.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Server_Samples_Data_Windows_110_182939.exe |
 10.9.1  | ArcGIS_Notebook_Server_Samples_Data_Windows_1091_180107.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Server_Samples_Data_Windows_1091_180107.exe|
@@ -131,6 +152,7 @@ Version | Setup File Name                               | ConfigData.Server.Inst
 
 Version | Setup File Name                               | ConfigData.Server.ContainerImagePaths                                       |
 ------- | --------------------------------------------- | --------------------------------------------------------------------------- |
+11.2    | ArcGIS_Notebook_Docker_Advanced_112_188289.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Docker_Advanced_112_188289.tar.gz |
 11.1    | ArcGIS_Notebook_Docker_Advanced_111_185263.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Docker_Advanced_111_185263.tar.gz |
 11.0    | ArcGIS_Notebook_Docker_Advanced_110_182934.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Docker_Advanced_110_182934.tar.gz |
 10.9.1  | ArcGIS_Notebook_Docker_Advanced_1091_180091.tar.gz| C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Docker_Advanced_1091_180091.tar.gz|
@@ -144,6 +166,7 @@ Version | Setup File Name                               | ConfigData.Server.Cont
 
 Version | Setup File Name                               | ConfigData.Server.ContainerImagePaths                                       |
 ------- | --------------------------------------------- | --------------------------------------------------------------------------- |
+11.2    | ArcGIS_Notebook_Docker_Standard_112_188288.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Docker_Standard_112_188288.tar.gz |
 11.1    | ArcGIS_Notebook_Docker_Standard_111_185262.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Docker_Standard_111_185262.tar.gz |
 11.0    | ArcGIS_Notebook_Docker_Standard_110_182933.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Docker_Standard_110_182933.tar.gz |
 10.9.1  | ArcGIS_Notebook_Docker_Standard_1091_180090.tar.gz| C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Docker_Standard_1091_180090.tar.gz|
@@ -157,12 +180,14 @@ Version | Setup File Name                               | ConfigData.Server.Cont
 
 Version | Setup File Name                               | ConfigData.Server.ContainerImagePaths                                       |
 ------- | --------------------------------------------- | --------------------------------------------------------------------------- |
-11.1    | ArcGIS_Notebook_Windows_Container_Image_111_185892.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Windows_Container_Image_111_185892.tar |
+11.2    | ArcGIS_Notebook_Windows_Container_Image_112_188290.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Windows_Container_Image_112_188290.tar.gz |
+11.1    | ArcGIS_Notebook_Windows_Container_Image_111_185892.tar.gz | C:\\\\Software\\\\Archives\\\\ArcGIS_Notebook_Windows_Container_Image_111_185892.tar.gz |
 
 #### ArcGIS Mission Server
 
 Version | Setup File Name                              | ConfigData.Server.Installer.Path                                           |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+11.2    | ArcGIS_Mission_Server_Windows_112_188286.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Mission_Server_Windows_112_188286.exe |
 11.1    | ArcGIS_Mission_Server_Windows_111_185264.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Mission_Server_Windows_111_185264.exe |
 11.0    | ArcGIS_Mission_Server_Windows_110_182935.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Mission_Server_Windows_110_182935.exe |
 10.9.1  | ArcGIS_Mission_Server_Windows_1091_180092.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Mission_Server_Windows_1091_180092.exe|
@@ -174,6 +199,7 @@ Version | Setup File Name                              | ConfigData.Server.Insta
 
 Version | Setup File Name                               | ConfigData.WorkflowManagerServer.Installer.Path                             |
 ------- | --------------------------------------------- | --------------------------------------------------------------------------- |
+11.2    | ArcGIS_Workflow_Manager_Server_112_188216.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Workflow_Manager_Server_112_188216.exe |
 11.1    | ArcGIS_Workflow_Manager_Server_111_185267.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Workflow_Manager_Server_111_185267.exe |
 11.0    | ArcGIS_Workflow_Manager_Server_110_182937.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Workflow_Manager_Server_110_182937.exe |
 10.9.1  | ArcGIS_Workflow_Manager_Server_1091_180100.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Workflow_Manager_Server_1091_180100.exe|
@@ -184,6 +210,7 @@ Version | Setup File Name                               | ConfigData.WorkflowMan
 
 Version | Setup File Name                              | ConfigData.GeoEventServer.Installer.Path                                   |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+11.2    | ArcGIS_GeoEvent_Server_112_188278.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_112_188278.exe        |
 11.1    | ArcGIS_GeoEvent_Server_111_185251.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_111_185251.exe        |
 11.0    | ArcGIS_GeoEvent_Server_110_182914.exe        | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_110_182914.exe        |
 10.9.1  | ArcGIS_GeoEvent_Server_1091_180081.exe       | C:\\\\Software\\\\Archives\\\\ArcGIS_GeoEvent_Server_1091_180081.exe       |
@@ -216,6 +243,7 @@ Version | Setup File Name                              | ConfigData.Insights.Ins
 
 Version | Setup File Name                              | ConfigData.Pro.Installer.Path                                              |
 ------- | -------------------------------------------- | -------------------------------------------------------------------------- |
+3.2     | ArcGISPro_32_188049.exe                      | C:\\\\Software\\\\Archives\\\\ArcGISPro_32_188049.exe                      |
 3.1     | ArcGISPro_31_184994.exe                      | C:\\\\Software\\\\Archives\\\\ArcGISPro_31_184994.exe                      |
 3.0.3   | ArcGISPro_303_184244.exe                     | C:\\\\Software\\\\Archives\\\\ArcGISPro_303_184244.exe                     |
 2.9     | ArcGISPro_29_179927.exe                      | C:\\\\Software\\\\Archives\\\\ArcGISPro_29_179927.exe                      |
@@ -241,6 +269,7 @@ Version | Setup File Name                              | ConfigData.Desktop.Inst
 
 Version | Setup File Name                                 | ConfigData.LicenseManager.Installer.Path                                   |
 ------- | ----------------------------------------------- | -------------------------------------------------------------------------- |
+2023.0  | ArcGIS_License_Manager_Windows_2023_0_187870.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_License_Manager_Windows_2023_0_187870.exe |
 2022.1  | ArcGIS_License_Manager_Windows_2022_1_184717.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_License_Manager_Windows_2022_1_184717.exe |
 2022.0  | ArcGIS_License_Manager_Windows_2022_0_182116.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_License_Manager_Windows_2022_0_182116.exe |
 2021.1  | ArcGIS_License_Manager_Windows_2021_1_180127.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_License_Manager_Windows_2021_1_180127.exe |
