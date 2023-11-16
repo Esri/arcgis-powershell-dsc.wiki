@@ -8,7 +8,9 @@ If the [legacy ArcGIS Web Adaptor configuration](#version-410-and-below-arcgis-w
 
 Below are examples of how the Web Adaptor Node configuration differs between version 4.2.0 and older versions (versions 4.1.0 and lower) of the PowerShell DSC Module for ArcGIS.
 
-It is important to note that `ConfigData.ServerContext` and `ConfigData.PortalContext` must be present when using the PowerShell DSC Module for ArcGIS, regardless of the version of the module. These attributes are used for federation of ArcGIS Server and Portal for ArcGIS. This is important in cases where mulitple web adaptors are deployed for an ArcGIS Server site. The web adaptor name used for the `ConfigData.ServerContext` will be used to federate with Portal for ArcGIS.
+It is important to note that `ConfigData.ServerContext` and `ConfigData.PortalContext` must be present when using the PowerShell DSC Module for ArcGIS, regardless of the version of the module. These attributes are used for federation of ArcGIS Server and Portal for ArcGIS. 
+
+When using multiple web adaptors for an ArcGIS Server site, it is important to note the web adaptor name defined for the `ConfigData.ServerContext` attribute will be used for federation with Portal for ArcGIS.
 
 ## Version 4.2.0 ArcGIS Web Adatpor Node Configuration
 This section describes how the ArcGIS Web Adaptor Node configuration should be defined in the JSON Configuration parameters file used to deploy ArcGIS Web Adaptor using the PowerShell DSC Module for ArcGIS version 4.2.0 or higher. If you are upgrading an existing deployment and using version 4.2.0 of the PowerShell DSC Module for ArcGIS, the following changes from previous versions of the PowerShell DSC Module for ArcGIS:
