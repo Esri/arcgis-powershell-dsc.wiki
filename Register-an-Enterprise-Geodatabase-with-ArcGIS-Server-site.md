@@ -34,7 +34,7 @@ Use one of the following options to prepare the files either through GitHub or u
 # Edit the configuration file
 
 1.	Open the **GISServer-Database.json** file from the **SampleConfigs** folder on your local machine.
-2.	Replace the placeholder variables in brackets with your deployment properties and parameters. Refer to the [Variables reference](https://devtopia.esri.com/WebGIS/arcgis-automation-dsc/wiki/V3.-Variables-reference-page-for-JSON-configuration-files) page for a full list.
+2.	Replace the placeholder variables in brackets with your deployment properties and parameters. Refer to the [Variables reference](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.2.0-Variables-reference-page-for-JSON-configuration-files) page for a full list.
 
 # Install your deployment
 
