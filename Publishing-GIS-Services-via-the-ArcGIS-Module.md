@@ -1,6 +1,6 @@
 The PowerShell DSC ArcGIS Module has a limited capability to publish GIS services to an existing ArcGIS Server site or ArcGIS Enterprise deployment. It can either publish services via a [service definition](https://enterprise.arcgis.com/en/server/latest/publish-services/windows/about-service-definition-files.htm#ESRI_SECTION1_4B52ED1F7A6E4ADD83C815E550E2C993) (.sd) file or can create a GIS service in a folder by submitting a JSON representation of the service using the ArcGIS Server [Create Service](https://developers.arcgis.com/rest/enterprise-administration/server/createservice.htm) resource.
 
-To publish GIS services, use the `Invoke-PublishService` cmdlet command along with the `-ConfigurationParameterFile` [PublishGISService.json](https://github.com/Esri/arcgis-powershell-dsc/blob/master/SampleConfigs/v3/v3.2.0/PublishGISService.json). 
+To publish GIS services, use the `Invoke-PublishGISService` cmdlet command along with the `-ConfigurationParameterFile` [PublishGISService.json](https://github.com/Esri/arcgis-powershell-dsc/blob/master/SampleConfigs/v3/v3.2.0/PublishGISService.json). 
 
 ### Variable definitions for PublishGISService.json
 * **ServerNode**: The machine name of the target node from which the services will be published. It can be different from the machines in your target deployment (ServerHostName) and/or (PortalHostName).
@@ -24,7 +24,7 @@ To publish GIS services, use the `Invoke-PublishService` cmdlet command along wi
     * **Folder**: The folder on the ArcGIS Server site machines to which the service will be published. If the folder does not exist, one will be created.
 
 ### Example 1: Publish GIS services using a service definition (.sd) file to an existing base ArcGIS Enterprise deployment.
-**Command:** `Invoke-PublishService -ConfigurationParameterFile PublishGISService.json`
+**Command:** `Invoke-PublishGISService -ConfigurationParameterFile PublishGISService.json`
 
 **PublishGISService.json**:
 
@@ -61,7 +61,7 @@ To publish GIS services, use the `Invoke-PublishService` cmdlet command along wi
 ```
 
 ### Example 2: Publish GIS services using a JSON file to an existing base ArcGIS Enterprise deployment.
-**Command:** `Invoke-PublishService -ConfigurationParameterFile PublishGISService.json`
+**Command:** `Invoke-PublishGISService -ConfigurationParameterFile PublishGISService.json`
 
 **PublishGISService.json**:
 
@@ -99,7 +99,7 @@ To publish GIS services, use the `Invoke-PublishService` cmdlet command along wi
 
 ### Example 3: Publish GIS services using a service definition (.sd) file to an existing stand-alone GIS Server site.
 
-**Command:** `Invoke-PublishService -ConfigurationParameterFile PublishGISService.json`
+**Command:** `Invoke-PublishGISService -ConfigurationParameterFile PublishGISService.json`
 
 **PublishGISService.json**:
 ```JSON
