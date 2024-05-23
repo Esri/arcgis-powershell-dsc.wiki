@@ -223,6 +223,13 @@ Version | Setup File Name                              | ConfigData.Server.Insta
 10.8.1  | ArcGIS_Mission_Server_Windows_1081_175253.exe| C:\\\\Software\\\\Archives\\\\ArcGIS_Mission_Server_Windows_1081_175253.exe|
 10.8    | ArcGIS_Mission_Server_Windows_108_172945.exe | C:\\\\Software\\\\Archives\\\\ArcGIS_Mission_Server_Windows_108_172945.exe |
 
+#### ArcGIS Video Server
+
+Version | Setup File Name                               | ConfigData.Server.Installer.Path                             |
+------- | --------------------------------------------- | --------------------------------------------------------------------------- |
+11.3    | ArcGIS_Video_Server_Windows_113_190272.exe    | C:\\\\Software\\\\Archives\\\\ArcGIS_Video_Server_Windows_113_190272.exe    |
+11.2    | ArcGIS_Video_Server_Windows_112_188292.exe    | C:\\\\Software\\\\Archives\\\\ArcGIS_Video_Server_Windows_112_188292.exe    |
+
 #### ArcGIS Workflow Manager Server
 
 Version | Setup File Name                               | ConfigData.WorkflowManagerServer.Installer.Path                             |
