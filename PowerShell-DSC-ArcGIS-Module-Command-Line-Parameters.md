@@ -6,11 +6,11 @@
 
 ### Description
 
-The `Invoke-ArcGISConfiguration` cmdlet executes the configuration file on a local or remote computer to install, authorize, and configure ArcGIS software.
+The `Invoke-ArcGISConfiguration` cmdlet runs the configuration file on a local or remote computer to install, authorize, and configure ArcGIS software.
 
 ### Syntax
 ```
-Invoke-ArcGISConfiguration [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>][-DebugSwitch][<CommonParameters>]
+Invoke-ArcGISConfiguration [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade | WebGISDRExport | WebGISDRImport}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>][-DebugSwitch][<CommonParameters>]
 ```
 
 ### Parameters
@@ -19,31 +19,52 @@ Invoke-ArcGISConfiguration [-ConfigurationParametersFile] <array> [[-Mode] {Inst
 
 Path to a configuration json file containing variable parameters. Example:
 
-   `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json`
+   ```
+   Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json
+   ```
 
 #### -Mode
-  * **Install**: Executes the installation setup files specified in the configuration file. Example:
+  * **Install**: Runs the installation setup files specified in the configuration file. Example:
 
-    `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Install`
+    ```
+    Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Install
+    ```
   
-  * **InstallLicense**: Executes the installation setup files and authorizes software using the licenses specified in the configuration file. Example:
+  * **InstallLicense**: Runs the installation setup files and authorizes software using the licenses specified in the configuration file. Example:
   
-    `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicense`
+    ```
+    Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicense
+    ```
 
-  * **InstallLicenseConfigure**: Executes the installation setup files, authorizes software using the licenses specified in the configuration file, and configures the deployment based on all parameters specified in the configuration file (Examples include but are not limited to: creating a portal and ArcGIS Server site, registering Web Adaptors, federating ArcGIS Server sites, and applying Secure Socket Layer (SSL) certificates). Example:
+  * **InstallLicenseConfigure**: Runs the installation setup files, authorizes software using the licenses specified in the configuration file, and configures the deployment based on all parameters specified in the configuration file (Examples include but are not limited to: creating a portal and ArcGIS Server site, registering Web Adaptors, federating ArcGIS Server sites, and applying Secure Socket Layer (SSL) certificates). Example:
   
-    `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure`
+    ```
+    Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure
+    ```
 
   * **Uninstall**: Uninstalls the components specified in the configuration file. Example:
   
-    `Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Uninstall`
+    ```
+    Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Uninstall
+    ```
 
-  * **Upgrade**: Upgrades the components specified in the configuration file. With `-Mode Upgrade`, an array of configuration parameter json files can be specified in the `-ConfigurationParametersFile` parameter to allow you to upgrade multiple components. Example:
+  * **Upgrade**: Upgrades the components specified in the configuration file. With `-Mode Upgrade`, an array of configuration parameter json files can be specified in the `-ConfigurationParametersFile` parameter to allow you to upgrade multiple components Example:
+  
+    ```
+    Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json, C:\config\AdditionalFederatedServer.json -Mode Upgrade
+    ```
 
-```
-Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment.json, C:\config\AdditionalFederatedServer.json -Mode Upgrade
-```
+  * **WebGISDRExport**: Creates an ArcGIS Enterprise backup using the [Web GIS Disaster Recovery (WebGISDR)](https://doc.arcgis.com/en/arcgis-enterprise/latest/administer/windows/web-gis-disaster-recovery.htm) tool. Introduced in ArcGIS Module v4.3.0. Example:
+  
+    ```
+    Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment-SingleMachine.json -Mode WebGISDRExport
+    ```
 
+  * **WebGISDRImport**: Restores an ArcGIS Enterprise from a backup using the [Web GIS Disaster Recovery (WebGISDR)](https://doc.arcgis.com/en/arcgis-enterprise/latest/administer/windows/web-gis-disaster-recovery.htm) tool. Introduced in ArcGIS Module v4.3.0. Example:
+  
+    ```
+    Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment-SingleMachine.json -Mode WebGISDRImport
+    ```
 
 #### -Credential
 
@@ -97,7 +118,7 @@ Invoke-ArcGISConfiguration -ConfigurationParametersFile C:\config\BaseDeployment
 
 ### Description
 
-The `Configure-ArcGIS` cmdlet executes the configuration file on a local or remote computer to install, authorize, and configure ArcGIS software.
+The `Configure-ArcGIS` cmdlet runs the configuration file on a local or remote computer to install, authorize, and configure ArcGIS software.
 
 ### Syntax
 ```    
@@ -112,15 +133,15 @@ Path to a configuration json file containing variable parameters. Example:
    `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json`
 
 #### -Mode
-  * **Install**: Executes the installation setup files specified in the configuration file. Example:
+  * **Install**: Runs the installation setup files specified in the configuration file. Example:
 
     `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode Install`
   
-  * **InstallLicense**: Executes the installation setup files and authorizes software using the licenses specified in the configuration file. Example:
+  * **InstallLicense**: Runs the installation setup files and authorizes software using the licenses specified in the configuration file. Example:
   
     `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicense`
 
-  * **InstallLicenseConfigure**: Executes the installation setup files, authorizes software using the licenses specified in the configuration file, and configures the deployment based on all parameters specified in the configuration file (Examples include but are not limited to: creating a portal and ArcGIS Server site, registering Web Adaptors, federating ArcGIS Server sites, and applying Secure Socket Layer (SSL) certificates). Example:
+  * **InstallLicenseConfigure**: Runs the installation setup files, authorizes software using the licenses specified in the configuration file, and configures the deployment based on all parameters specified in the configuration file (Examples include but are not limited to: creating a portal and ArcGIS Server site, registering Web Adaptors, federating ArcGIS Server sites, and applying Secure Socket Layer (SSL) certificates). Example:
   
     `Configure-ArcGIS -ConfigurationParametersFile C:\config\BaseDeployment.json -Mode InstallLicenseConfigure`
 
