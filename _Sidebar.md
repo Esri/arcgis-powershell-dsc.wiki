@@ -136,6 +136,7 @@
 
 ### Variable Reference Guides
 
+#### [v4.3.1](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.3.1-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.2.1](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.2.1-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.2.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.2.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.1.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.1.0-Variables-reference-page-for-JSON-configuration-files)
