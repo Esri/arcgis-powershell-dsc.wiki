@@ -16,6 +16,7 @@
 > #### [Configure the ArcGIS Module to use WinRM HTTPS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Configure-the-ArcGIS-Module-to-use-WinRM-HTTPS)
 > #### [How to retrieve the ConfigData.SQLServerClient.ProductID for Microsoft SQL Server client ODBC drivers](https://github.com/Esri/arcgis-powershell-dsc/wiki/How-to-retrieve-the-ConfigData.SQLServerClient.ProductID-for-Microsoft-SQL-Server-client-ODBC-drivers)
 > #### [Upgrade PowerShell DSC Module for ArcGIS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-PowerShell-DSC-Module-for-ArcGIS)
+> #### [Use PowerShell DSC ArcGIS Module to create ArcGIS Enterprise backups and restores with the WebGISDR-tool](https://github.com/Esri/arcgis-powershell-dsc/wiki/Use-PowerShell-DSC-ArcGIS-Module-to-create-ArcGIS-Enterprise-backups-and-restores-with-the-WebGISDR-tool)
 
 > 
 > #### ArcGIS Enterprise
