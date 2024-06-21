@@ -42,6 +42,7 @@
 
 #### All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs) folder of this repository. For a guide to the variable descriptions, see the Variables reference pages:
 
+- [v4.3.0](v4.3.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.2.0](v4.2.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.1.0](v4.1.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.0.2](v4.0.2-Variables-reference-page-for-JSON-configuration-files)
