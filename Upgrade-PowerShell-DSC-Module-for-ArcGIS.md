@@ -1,6 +1,6 @@
 ## When to Upgrade the PowerShell DSC Module for ArcGIS
 
-Upgrading the PowerShell DSC for ArcGIS Module may be required for a number of reasons, for example, upgrading to the latest version of ArcGIS Enterprise or to ensure all nodes have the latest version of the PowerShell DSC Module for ArcGIS installed. Before upgrading, ensure that the [ArcGIS Software component type and version](https://github.com/Esri/arcgis-powershell-dsc/wiki/Supported-ArcGIS-Versions) is supported with the desired PowerShell DSC for ArcGIS module version.
+Upgrading the PowerShell DSC for ArcGIS Module may be required for a number of reasons, for example, upgrading to the latest version of ArcGIS Enterprise or to ensure all nodes have the latest version of the PowerShell DSC Module for ArcGIS installed. Before upgrading, ensure that the [ArcGIS Software component type and version](Supported-ArcGIS-Versions) is supported with the desired PowerShell DSC for ArcGIS module version.
 
 > **Note:**
 > The PowerShell DSC Module for ArcGIS can be upgraded without upgrading ArcGIS Software. As long as the ArcGIS Software component type and version are supported with the desired version of the module.
@@ -44,7 +44,7 @@ The steps outlined below
     - Option 1: Using artifacts from GitHub
         - Use Git to clone the [repository](https://github.com/Esri/arcgis-powershell-dsc) to your local machine (e.g: c:\arcgis-automation-dsc)
         - Add the "ArcGIS" Modules folder to your PsModulePath or Copy the modules into the default PowerShell Modules folder (e.g:- `C:\Program Files\WindowsPowerShell\Modules`)
-            - If your deployment spans multiple nodes, please reference the [Scripts to push ArcGIS Module page](https://github.com/Esri/arcgis-powershell-dsc/wiki/Scripts-to-push-the-ArcGIS-Module) for instructions on how to automatically install the PowerShell DSC Module for ArcGIS
+            - If your deployment spans multiple nodes, please reference the [Scripts to push ArcGIS Module page](Scripts-to-push-the-ArcGIS-Module) for instructions on how to automatically install the PowerShell DSC Module for ArcGIS
     
     - Option 2: Using artifacts from PowerShell Gallery
         - Open PowerShell command-let as an Administrator
