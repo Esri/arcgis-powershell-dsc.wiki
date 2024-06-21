@@ -27,6 +27,7 @@
 > ##### [Create a base ArcGIS Enterprise deployment on two machines](https://github.com/Esri/arcgis-powershell-dsc/wiki/Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
 > ##### [Create a base ArcGIS Enterprise deployment on three machines](https://github.com/Esri/arcgis-powershell-dsc/wiki/Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
 > ##### [Create a base ArcGIS Enterprise deployment on many machines](https://github.com/Esri/arcgis-powershell-dsc/wiki/Create-a-base-ArcGIS-Enterprise-deployment-on-many-machines)
+> ##### [Deploy ArcGIS Enterprise with Java Web Adaptors using the PowerShell DSC Module for ArcGIS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Deploy-ArcGIS-Enterprise-with-Java-Web-Adaptors-using-the-PowerShell-DSC-Module-for-ArcGIS)
 > ##### [Deploy an ArcGIS GeoAnalytics Server site on one machine](https://github.com/Esri/arcgis-powershell-dsc/wiki/Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
 > ##### [Deploy an ArcGIS Notebook Server site on one machine that uses Linux Containers](https://github.com/Esri/arcgis-powershell-dsc/wiki/Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-Linux-Containers)
 > ##### [Deploy an ArcGIS Notebook Server site on many machines that uses Linux Containers](https://github.com/Esri/arcgis-powershell-dsc/wiki/Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines-that-use-Linux-Containers)
