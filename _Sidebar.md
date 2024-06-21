@@ -14,6 +14,7 @@
 > #### [Download and Install ArcGIS Enterprise Patches](https://github.com/Esri/arcgis-powershell-dsc/wiki/Download-and-Install-patches-for-ArcGIS-Enterprise)
 > #### [Configure the ArcGIS Module to use WinRM HTTPS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Configure-the-ArcGIS-Module-to-use-WinRM-HTTPS)
 > #### [How to retrieve the ConfigData.SQLServerClient.ProductID for Microsoft SQL Server client ODBC drivers](https://github.com/Esri/arcgis-powershell-dsc/wiki/How-to-retrieve-the-ConfigData.SQLServerClient.ProductID-for-Microsoft-SQL-Server-client-ODBC-drivers)
+> #### [Upgrade PowerShell DSC Module for ArcGIS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-PowerShell-DSC-Module-for-ArcGIS)
 
 > 
 > #### ArcGIS Enterprise
