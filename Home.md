@@ -16,9 +16,11 @@
 
 [Deploy an ArcGIS GeoAnalytics Server site on one machine](Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
 
-[Deploy an ArcGIS Notebook Server site on one machine](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine)
+[Deploy an ArcGIS Notebook Server site on one machine that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-Linux-Containers)
 
-[Deploy an ArcGIS Notebook Server site on many machines](Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines)
+[Deploy an ArcGIS Notebook Server site on many machines that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines-that-use-Linux-Containers)
+
+[Deploy an ArcGIS Notebook Server site on one machine that uses Windows Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-windows-containers)
 
 [Deploy an ArcGIS GeoEvent Server site on one machine](Deploy-an-ArcGIS-GeoEvent-Server-site-on-one-machine)
 
