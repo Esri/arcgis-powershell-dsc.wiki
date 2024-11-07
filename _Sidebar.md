@@ -4,7 +4,7 @@
 <details>
 <summary>Click to Expand</summary>
 
-> #### [Getting Started](https://github.com/Esri/arcgis-powershell-dsc/wiki/V4.-Getting-Started)
+> #### [Getting Started](https://github.com/Esri/arcgis-powershell-dsc/wiki/Getting-Started)
 > #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v4)
 > #### [PowerShell DSC ArcGIS Module Command Line Parameters](https://github.com/Esri/arcgis-powershell-dsc/wiki/PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
 > #### [ArcGIS Web Adaptor Node Configuration](https://github.com/Esri/arcgis-powershell-dsc/wiki/ArcGIS-Web-Adaptor-Node-Configuration)
