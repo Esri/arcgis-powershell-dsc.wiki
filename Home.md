@@ -46,15 +46,12 @@
 
 ## For a guide to the variable descriptions, see the Variables reference pages:
 
+- [v4.4.0](v4.4.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.3.0](v4.3.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.2.0](v4.2.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.1.0](v4.1.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.0.2](v4.0.2-Variables-reference-page-for-JSON-configuration-files)
 - [v4.0.1](v4.0.1-Variables-reference-page-for-JSON-configuration-files)
 - [v4.0.0](v4.0.0-Variables-reference-page-for-JSON-configuration-files)
-- [v3.3.2](v3.3.2-Variables-reference-page-for-JSON-configuration-files)
-- [v3.3.1](v3.3.1-Variables-reference-page-for-JSON-configuration-files)
-- [v3.3.0](v3.3.0-Variables-reference-page-for-JSON-configuration-files)
-- [v3.2.0](v3.2.0-Variables-reference-page-for-JSON-configuration-files)
 
 We also provide [two sample scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module) from your workstation to a remote machine, or to the PsModule Path.
