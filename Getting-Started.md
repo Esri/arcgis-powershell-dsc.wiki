@@ -8,7 +8,7 @@ Below are the main steps to get started using the PowerShell DSC Module for ArcG
 
 1. Ensure all infrastructure that will participate in the PowerShell DSC deployment is provisioned (For example: virtual machines, load balancers, storage accounts, S3 buckets, etc.)
 
-2. Ensure all [operating system platform](V4.-Getting-Started#supported-operating-system-os-platforms) and [system requirements](V4.-Getting-Started#system-requirements) are met.
+2. Ensure all [operating system platform](https://github.com/Esri/arcgis-powershell-dsc/wiki/Getting-Started#supported-operating-system-os-platforms) and [system requirements](V4.-Getting-Started#system-requirements) are met.
 
 3. Obtain all SSL certificates, if necessary.
 
