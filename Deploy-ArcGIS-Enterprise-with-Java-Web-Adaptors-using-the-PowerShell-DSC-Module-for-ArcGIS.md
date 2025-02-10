@@ -95,16 +95,16 @@ Tomcat web server. Below are the main steps used to create JSON Configuration Pa
                     "Path": "C:\\Software\\111_Final\\ArcGIS_Web_Adaptor_Java_Windows_111_185197.exe",
                     "InstallDir": "C:\\Program Files\\ArcGIS\\WebAdaptor11.1\\java",
                     "IsSelfExtracting": true,
-                    "PatchesDir": "C:\\Software\\Patches\\111\\WebAdaptor"
+                    "PatchesDir": "C:\\Software\\Patches\\111\\WebAdaptor",
+                    "ApacheTomcat": {
+                       "Version": "9.0.19",
+                       "Path": "C:\\Software\\ApacheTomact9\\apache-tomcat-9.0.19-windows-x64.zip",
+                       "DownloadUrl": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.19/bin/apache-tomcat-9.0.19-windows-x64.zip",
+                       "InstallDir": "C:\\Program Files\\Apache Software Foundation\\Tomcat 9.0",
+                       "ServiceName": "Tomcat9",
+                       "SSLProtocol": "TLSv1.3,TLSv1.2"  
+                    }
                 },
-                "ApacheTomcat": {
-                    "Version": "9.0.19",
-                    "Path": "C:\\Software\\ApacheTomact9\\apache-tomcat-9.0.19-windows-x64.zip",
-                    "DownloadUrl": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.19/bin/apache-tomcat-9.0.19-windows-x64.zip",
-                    "InstallDir": "C:\\Program Files\\Apache Software Foundation\\Tomcat 9.0",
-                    "ServiceName": "Tomcat9",
-                    "SSLProtocol": "TLSv1.3,TLSv1.2"  
-                }
             }
         ```
 - Save this JSON configuration file on the node that will be used to run `Invoke-ArcGISConfiguration` command-let (orchestration node)
