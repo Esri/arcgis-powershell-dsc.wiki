@@ -6,6 +6,133 @@ For general ArcGIS Software version compatability with the PowerShell DSC for Ar
 
 Below you will find the PowerShell DSC Module variable(s) and the corresponding ArcGIS PowerShell DSC module they were introduced. Unless otherwise noted, each section's variables and syntatical changes are cumulative and are assumed to be inherited in new versions of the PowerShell DSC Module for ArcGIS. Please visit the [Variables Reference page](https://github.com/Esri/arcgis-powershell-dsc/wiki#for-a-guide-to-the-variable-descriptions-see-the-variables-reference-pages) for the desired version of the PowerShell DSC Module for ArcGIS.
 
+## Version 4.4.0 release of ArcGIS PowerShell DSC Module
+Beginning at version 4.4.0 of the PowerShell DSC Module for ArcGIS, when `-DebugSwitch` is used with `Invoke-ArcGISConfiguration -Mode Upgrade`, the ArcGIS Server Administration API will set the `enableDebug` parameter to `true`.
+
+In addition, starting at version 11.4, ArcGIS Data Store SSL Certificates are managed using different tooling. ArcGIS Data Store 11.3 and below utilize the [updatesslcertificate.bat](https://enterprise.arcgis.com/en/data-store/latest/install/windows/data-store-utility-reference.htm#ESRI_SECTION1_8B52D04012A94F9184DDA1AA1E6EF3C6) ArcGIS Data Store command-line utility to handle the import of the certificates. Starting at version 11.4 ArcGIS Data Store uses the [replacesslcertificate.bat](https://enterprise.arcgis.com/en/data-store/latest/install/windows/data-store-utility-reference.htm#ESRI_SECTION1_E337D68AC85447499B31B4600BB41AE0) command-line utility. The ability to import web server ssl certificates into each Data Store type (via different ports) is supported as well.
+
+### JSON Configuration File Attribute Value Updates
+
+- **ConfigData.Version** - added accepted value of `11.4`.
+
+- **ConfigData.OldVersion** - added accepted value of `11.3`.
+
+### New Variable(s) and Attribute(s)
+<details open>
+<summary>
+<b>AllNodes</b>
+</summary>
+
+- **AllNodes.SslCertificates.Target** 
+    - *Optional.* Only required when a domain or CA-signed certificate needs to be imported into a particular application's web server (i.e. 7443 for ArcGIS Portal, 6443 for ArcGIS Server, etc.)
+    - This attribute now has additional functionality to support deploying SSL certificates into the different types of Data Store's running on ports other than 2443 (ArcGIS Data Store's default web server port). It now includes `DataStore-Relational` | `DataStore-TileCache` | `DataStore-ObjectStore` | `DataStore-GraphStore`.
+    - A full list of allowed target components (array) on Node on which the certificate can be installed on [`Server` | `Portal` | `WebAdaptor` | `DataStore` | `DataStore-Relational` | `DataStore-TileCache` | `DataStore-ObjectStore` | `DataStore-GraphStore`].
+
+
+</details>
+
+<details open>
+<summary>
+<b>ConfigData</b>
+</summary>
+
+</details>
+
+<details open>
+<summary>
+<b>ArcGIS Server</b>
+</summary>
+
+- **ConfigData.Server.Installer.DotnetDesktopRuntimeDownloadUrl** 
+    - *Optional.* Only Required when `ConfigData.Server.Installer.DotnetDesktopRuntimePath` is specified and the installer does not yet exist. `ConfigData.DownloadSetups` must also be set to `true`.
+    - String
+    - Use this attribute to define the URL used to download the Dot Net Dekstop Runtime for SOE/SOI's. Only required when ConfigData.DownloadSetups is set to true and SOE/SOI's are required for the deployment.
+    
+- **ConfigData.Server.Installer.DotnetDesktopRuntimePath** 
+    - *Optional*
+    - String
+    - Use this attribute to define the path of the Dot Net Desktop Runtime to be installed. If `ConfigData.DownloadSetups` is set to `true` and the `ConfigData.Server.Installer.DotnetDesktopRuntimeDownloadUrl` is defined, the value of this attribue will be the path on disk that the PowerShell DSC Module for ArcGIS will download and run the Dot Net Desktop Runtime executable. If `ConfigData.DownloadSetups` is set to `false`, then ensure the Dot Net Desktop Runtime is downloaded and staged in the appropriate location for the PowerShell DSC to deploy.
+
+</details>
+
+<details open>
+<summary>
+<b>Portal for ArcGIS</b>
+</summary>
+
+</details>
+
+<details open>
+<summary>
+<b>GeoEvent Server</b>
+</summary>
+
+</details>
+
+<details open>
+<summary>
+<b>Workflow Manager Server</b>
+</summary>
+
+</details>
+
+<details open>
+<summary>
+<b>ArcGIS Pro</b>
+</summary>
+
+</details>
+
+<details open>
+<summary>
+<b>ArcGIS Desktop</b>
+</summary>
+
+</details>
+
+<details open>
+<summary>
+<b>Example usage of abovementioned attributes:</b>
+</summary>
+
+```json
+"AllNodes":
+    {
+        "NodeName": "example.node.com",
+        "SslCertificates" : [
+            "Target": [
+                "DataStore-Relational",
+                "DataStore-TileCache",
+                "DataStore-ObjectStore",
+                "DataStore-GraphStore"
+            ]
+        ]
+    }
+"ConfigData": {
+    "Server": {
+        "Installer": {
+            "DotnetDesktopRuntimeDownloadUrl": "https://download.visualstudio.microsoft.com/download/pr/907765b0-2bf8-494e-93aa-5ef9553c5d68/a9308dc010617e6716c0e6abd53b05ce/windowsdesktop-runtime-8.0.8-win-x64.exe",
+            "DotnetDesktopRuntimePath": "C:\\Software\\Archives\\11.4\\windowsdesktop-runtime-8.0.8-win-x64.exe"
+        }
+    }
+}
+```
+</details>
+
+</details>
+
+### Deprectated Variables and Attributes
+
+<details open>
+<summary>
+<b>ArcGIS Desktop</b>
+</summary>
+
+- **ConfigData.DesktopVersion** 
+    - At version 4.4.0 of the PowerShell DSC Module only supports the following values: `10.8.1` and `10.8.2`. Support for `10.6, 10.6.1, 10.7, 10.7.1, ande 10.8` has been deprecated.
+
+</details>
+
 ## Version 4.3.0 release of ArcGIS PowerShell DSC Module
 Beginning at version 4.3.0 of the PowerShell DSC Module for ArcGIS, the use of Environment Variables to store passwords was introduced. This functionality can help provide a secure method of storing passwords on the local machines as environment variables instead of generating encrypted password files or keeping the passwords in plain text in the JSON configuration file. For more details on how to configure the nodes and the JSON configuration file to use these attributes, please visit [Use environment variables for passwords.](Use-System-Environment-Variables-to-store-Passwords)
 
