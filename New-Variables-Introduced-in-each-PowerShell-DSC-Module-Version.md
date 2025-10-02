@@ -6,6 +6,194 @@ For general ArcGIS Software version compatability with the PowerShell DSC for Ar
 
 Below you will find the PowerShell DSC Module variable(s) and the corresponding ArcGIS PowerShell DSC module they were introduced. Unless otherwise noted, each section's variables and syntatical changes are cumulative and are assumed to be inherited in new versions of the PowerShell DSC Module for ArcGIS. Please visit the [Variables Reference page](https://github.com/Esri/arcgis-powershell-dsc/wiki#for-a-guide-to-the-variable-descriptions-see-the-variables-reference-pages) for the desired version of the PowerShell DSC Module for ArcGIS.
 
+## Version 4.5.0 release of ArcGIS PowerShell DSC Module
+Beginning at version 4.5.0 of the PowerShell DSC Module for ArcGIS, ArcGIS Web Adaptor 11.5 Java includes support for both Tomcat 9 and Tomcat 10. There is also support for ArcGIS Data Store Graph v. 11.5 for single instance mode and cluster mode. 
+
+In addition, additional attributes have been added to help control the URLs used for federation (even supported in the Base Enterprise Deployment JSON configuration files). These new attributes can be used to construct the desired ArcGIS Server services and ArcGIS Server Administration URLs when federating an ArcGIS Server site or Base Enterprise deployment.
+
+### JSON Configuration File Attribute Value Updates
+
+- **ConfigData.Version** - added accepted value of `11.5`.
+
+- **ConfigData.OldVersion** - added accepted value of `11.4`.
+
+- **ConfigData.ProVersion** - added accepted value of `3.5`.
+
+- **ConfigData.LicenseManagerVersion** - added accepted value of `2025.0`.
+
+- **ConfigData.InsightsVersion** - added accepted value of `2024.2`.
+
+### New Variable(s) and Attribute(s)
+<details open>
+<summary>
+<b>AllNodes</b>
+</summary>
+
+- **AllNodes.SslCertificates.ImportCertificateChain** 
+    - Boolean
+    - *Optional.* Imports the full certificate chain. Defaults to `true`.
+    - This attribute is only supported when working with ArcGIS software v. 11.5+
+
+- **AllNodes.SslCertificates.ForceImport**  
+    - Boolean
+    - *Optional.* Force import the full certificate chain. Defaults to `false`.
+    - This attribute is only supported when working with ArcGIS software v. 11.5+
+
+
+</details>
+
+<details open>
+<summary>
+<b>Web Adaptor</b>
+</summary>
+
+- **ConfigData.WebAdaptor.Installer.ApacheTomcat.OldVersion** 
+    - String
+    - *Optional.* Old version of Apache Tomcat. Only required if upgrading to a newer version.
+
+- **ConfigData.WebAdaptor.Installer.ApacheTomcat.OldServiceName** 
+    - String
+    - *Optional.* Old Apache Tomcat service name. Only required if upgrading to a newer version.
+
+- **ConfigData.WebAdaptor.JavaWebServerType** 
+    - String
+    - *Conditional.* Only required when `ConfigData.WebAdaptor.IsJavaWebAdaptor` is set to `True`.
+    - Allowed values include: `ApacheTomcat9`, `ApacheTomcat10`
+    
+</details>
+
+<details open>
+<summary>
+<b>Federation</b>
+</summary>
+
+- **ConfigData.Federation.ServerHostName** 
+    - String
+    - *Optional.* User-provided domain name (Ex. friendlydns.domain.com). This should be the friendly DNS of the ArcGIS server site.
+    - This attribute is used to construct the ArcGIS Server Services URL for federation. All services that will be published to Portal for ArcGIS will use this url to construct the REST API urls.
+
+- **ConfigData.Federation.ServerUrlPort**     
+    - String
+    - *Optional.* User-provided custom URL Port. This should be set to the port the ArcGIS Server services URL uses for communication. Typically this is port 443 (IIS) or 8443 (Apache Tomcat).
+    - This attribute is used to construct the ArcGIS Server Services URL for federation.
+
+- **ConfigData.Federation.ServerContext** 
+    - String
+    - *Optional.* Custom server context (Ex. arcgis). The context name to use when connecting to ArcGIS Server through https://`ConfigData.Federation.ServerHostName`:`ConfigData.Federation.ServerUrlPort`/`ConfigData.Federation.ServerContext`.
+    - Typically this is the name of the ArcGIS Server web adaptor that will be used to access the site/publish services, etc.
+    - This attribute is used to construct the ArcGIS Server Services URL for federation.
+
+- **ConfigData.Federation.ServerAdminHostName** 
+    - String
+    - *Optional.* User-provided domain name (Ex. friendlydns.domain.com or the server admin domain name). Depending on the desired Administration URL for federation, this can be set to a few different values. 
+        - If the desired Admininstration URL for federation is to be the same as the external DNS (ArcGIS Server services URL), then this should be set to the `friendlydns.domain.com` domain.
+        - If the desired Administration URL for federation is to be set as the internal ArcGIS Server Admin URL (ex. https://server.machine.com:6443/arcgis), then this attribute should be defined as the FQDN of the server machine name or the FQDN of the Load Balancer that directs 6443 traffic to multiple ArcGIS Server's (in HA configurations).
+    - This attribute is used to construct the ArcGIS Server Administration URL for federation. All portal and server administrative tasks will communicate through this URL.
+
+- **ConfigData.Federation.ServerAdminUrlPort**     
+    - String
+    - *Optional.* User-provided custom URL Port. This should be set to the port the desired ArcGIS Server Administration URL uses for communication. Typically this is port 6443 (directly to ArcGIS Server - :6443/arcgis), 443 (IIS Web Adaptor), 8443 (Apache Tomcat Web Adaptor). Depending on the desired Administration URL for federation, this can be set to a few different values. 
+        - If the desired Admininstration URL for federation is to be the same as the external DNS (ArcGIS Server services URL), then this should be set to the same value as `ConfigData.Federation.ServerUrlPort`. 
+        - If the desired Administration URL for federation is to be set as the internal ArcGIS Server Admin URL (ex. https://server.machine.com:6443/arcgis), then this attribute should be defined as `6443`.
+    - This attribute is used to construct the ArcGIS Server Administration URL for federation. All portal and server administrative tasks will communicate through this URL.
+
+- **ConfigData.Federation.ServerAdminContext** 
+    - String
+    - *Optional.* Custom server context (Ex. arcgis). The context name to use when connecting to ArcGIS Server through https://`ConfigData.Federation.ServerAdminHostName`:`ConfigData.Federation.ServerAdminUrlPort`/`ConfigData.Federation.ServerAdminContext`. Depending on the desired Administration URL for federation, this can be set to a few different values. 
+        - If the desired Admininstration URL for federation is to be the same as the external DNS (ArcGIS Server services URL), then this should be set to the same value as `ConfigData.Federation.ServerContext`. Typically this is the name of the ArcGIS Server web adaptor that will be used to access the site/publish services, etc.
+        - If the desired Administration URL for federation is to be set as the internal ArcGIS Server Admin URL (ex. https://server.machine.com:6443/arcgis), then this attribute should be defined as `arcgis`.
+    - This attribute is used to construct the ArcGIS Server Administration URL for federation. All portal and server administrative tasks will communicate through this URL.
+
+</details>
+
+<details open>
+<summary>
+<b>Example usage of abovementioned attributes:</b>
+</summary>
+
+- This example shows how the federation block attributes can be used to set the ArcGIS Server Administration URL to the internal ArcGIS Server Adminitration URL (https://server.machine.com:6443/arcgis)
+```json
+{
+    "AllNodes":
+    {
+        "NodeName": "example.node.com",
+        "SslCertificates" : [
+            "ImportCertificateChain": true,
+            "ForceImport": true
+        ]
+    },
+    "ConfigData": {
+        "WebAdaptor": {
+            "Installer": {
+                "ApacheTomcat": {
+                    "OldVersion": "9.0.19",
+                    "OldServiceName": "Tomcat9"
+                }
+            },
+            "IsJavaWebAdaptor": true,
+            "JavaWebServerType": "ApacheTomcat10"
+        },
+        "Federation": {
+            "ServerHostName": "external.dns.com",
+            "ServerUrlPort": "443",
+            "ServerContext": "server",
+            "ServerAdminHostName": "server.machine.com",
+            "ServerUrlPort": "6443",
+            "ServerContext": "arcgis",
+        }
+    }
+}
+```
+- This example shows how the federation block attributes can be used to set the ArcGIS Server Administration URL to the same URL as the ArcGIS Server Services URL (https://external.dns.com:443/server or https://external.dns.com/server)
+```json
+{
+    "AllNodes":
+    {
+        "NodeName": "example.node.com",
+        "SslCertificates" : [
+            "ImportCertificateChain": true,
+            "ForceImport": true
+        ]
+    },
+    "ConfigData": {
+        "WebAdaptor": {
+            "Installer": {
+                "ApacheTomcat": {
+                    "OldVersion": "9.0.19",
+                    "OldServiceName": "Tomcat9"
+                }
+            },
+            "IsJavaWebAdaptor": true,
+            "JavaWebServerType": "ApacheTomcat10"
+        },
+        "Federation": {
+            "ServerHostName": "external.dns.com",
+            "ServerUrlPort": "443",
+            "ServerContext": "server",
+            "ServerAdminHostName": "external.dns.com",
+            "ServerUrlPort": "443",
+            "ServerContext": "server",
+        }
+    }
+}
+```
+
+</details>
+
+</details>
+
+### Deprectated Variables and Attributes
+
+<details open>
+<summary>
+<b>AllNodes</b>
+</summary>
+
+- **AllNodes.WebAdaptorConfig.AdminAccessEnabled** 
+    - Beginning at ArcGIS Web Adaptor v. 11.5+ , `AdminAccessEnabled` has been deprecated and will always be set as `true`.
+
+</details>
+
 ## Version 4.4.0 release of ArcGIS PowerShell DSC Module
 Beginning at version 4.4.0 of the PowerShell DSC Module for ArcGIS, when `-DebugSwitch` is used with `Invoke-ArcGISConfiguration -Mode Upgrade`, the ArcGIS Server Administration API will set the `enableDebug` parameter to `true`.
 
