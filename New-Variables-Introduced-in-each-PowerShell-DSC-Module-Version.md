@@ -182,7 +182,7 @@ In addition, additional attributes have been added to help control the URLs used
 
 </details>
 
-### Deprectated Variables and Attributes
+### Deprecated Variables and Attributes
 
 <details open>
 <summary>
@@ -309,7 +309,7 @@ In addition, starting at version 11.4, ArcGIS Data Store SSL Certificates are ma
 
 </details>
 
-### Deprectated Variables and Attributes
+### Deprecated Variables and Attributes
 
 <details open>
 <summary>
@@ -674,7 +674,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-### Deprectated Variables and Attributes
+### Deprecated Variables and Attributes
 
 None.
 
@@ -698,7 +698,7 @@ None.
 
 </details>
 
-### Deprectated Variables and Attributes
+### Deprecated Variables and Attributes
 
 None.
 
@@ -906,7 +906,7 @@ The following variables and/or attributes were removed from the variables refere
 </details>
 
 
-### Deprectated Variables and Attributes
+### Deprecated Variables and Attributes
 
 None.
 
