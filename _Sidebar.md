@@ -1,6 +1,6 @@
 ### [Home](https://github.com/Esri/arcgis-powershell-dsc/wiki/Home)
 
-### [Version 4](https://github.com/Esri/arcgis-powershell-dsc/wiki/Getting-Started)
+### [Version 5](https://github.com/Esri/arcgis-powershell-dsc/wiki/Getting-Started)
 <details>
 <summary>Click to Expand</summary>
 
