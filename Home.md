@@ -46,6 +46,8 @@
 
 ## For a guide to the variable descriptions, see the Variables reference pages:
 
+- [v5.0.0](v5.0.0-Variables-reference-page-for-JSON-configuration-files)
+- [v4.5.0](v4.5.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.4.0](v4.4.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.3.0](v4.3.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.2.0](v4.2.0-Variables-reference-page-for-JSON-configuration-files)
