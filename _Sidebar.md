@@ -61,7 +61,7 @@
 
 #### [New Variables Introduced in each PowerShell DSC Module Version](https://github.com/Esri/arcgis-powershell-dsc/wiki/New-Variables-Introduced-in-each-PowerShell-DSC-Module-Version)
 
-#### [v5.0.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v5.0.0-Variables-reference-page-for-JSON-configuration-files)
+#### [v5.0.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v5.0.0‐Variables‐reference‐page‐for‐JSON‐configuration‐files)
 #### [v4.5.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.5.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.4.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.4.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.3.0](https://github.com/Esri/arcgis-powershell-dsc/wiki/v4.3.0-Variables-reference-page-for-JSON-configuration-files)
