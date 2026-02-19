@@ -1,11 +1,11 @@
 ### [Home](https://github.com/Esri/arcgis-powershell-dsc/wiki/Home)
 
-### [Version 5](https://github.com/Esri/arcgis-powershell-dsc/wiki/Getting-Started)
+### Resources
 <details>
 <summary>Click to Expand</summary>
 
 > #### [Getting Started](https://github.com/Esri/arcgis-powershell-dsc/wiki/Getting-Started)
-> #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs/v4)
+> #### [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs)
 > #### [PowerShell DSC ArcGIS Module Command Line Parameters](https://github.com/Esri/arcgis-powershell-dsc/wiki/PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
 > #### [ArcGIS Web Adaptor Node Configuration](https://github.com/Esri/arcgis-powershell-dsc/wiki/ArcGIS-Web-Adaptor-Node-Configuration)
 > #### [Password Files and Encrypted Deployments](https://github.com/Esri/arcgis-powershell-dsc/wiki/Password-Files-and-Encrypted-Deployments)
