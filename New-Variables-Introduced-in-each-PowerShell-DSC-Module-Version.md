@@ -2,7 +2,7 @@
 
 With each release of the PowerShell DSC for ArcGIS Module, there may be new variables that are introduced to support the deployment, configuration, and customization of continuously evolving ArcGIS Software. This page is designed to help quickly identify new variables and when they were introduced to the PowerShell DSC Module. 
 
-For general ArcGIS Software version compatibility with the PowerShell DSC for ArcGIS, checkout the [Supported ArcGIS Versions](Supported-ArcGIS-Versions) to see if the desired ArcGIS Software component type and version are supported with the desired PowerShell DSC for ArcGIS module version.
+For general ArcGIS Software version compatibility with the PowerShell DSC for ArcGIS, checkout the [Supported ArcGIS Versions](Supported-ArcGIS-Versions) page to see if the desired ArcGIS Software component type and version are supported with the desired PowerShell DSC for ArcGIS module version.
 
 Below you will find the PowerShell DSC Module variable(s) and the corresponding ArcGIS PowerShell DSC module they were introduced. Unless otherwise noted, each section's variables and syntatical changes are cumulative and are assumed to be inherited in new versions of the PowerShell DSC Module for ArcGIS. Please visit the [Variables Reference page](https://github.com/Esri/arcgis-powershell-dsc/wiki#2-reference-variable-documentation) for the desired version of the PowerShell DSC Module for ArcGIS.
 
