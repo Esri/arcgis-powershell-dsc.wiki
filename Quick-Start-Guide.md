@@ -1,6 +1,6 @@
 ## Overview
 
-The PowerShell DSC for ArcGIS module can be used to automate the deployment, configuration, upgrade, and patching of ArcGIS Enterprise, various ArcGIS Server Roles, ArcGIS Pro/Desktop, License Manager, and more on machines running Windows Operating Systems. Visit the [Supported ArcGIS Software type and version](Supported-ArcGIS-Versions) page for a comprehensive list of supported ArcGIS Software and versions.
+The PowerShell DSC for ArcGIS module can be used to automate the deployment, configuration, upgrade, and patching of ArcGIS Enterprise, various ArcGIS Server Roles, ArcGIS Pro/Desktop, License Manager, and more on machines running Windows Operating Systems. Visit the [Supported ArcGIS versions](Supported-ArcGIS-Versions) page for a comprehensive list of supported ArcGIS Software and versions.
 
 ---
 Below are the main steps to get started using the PowerShell DSC Module for ArcGIS to help your organization start managing ArcGIS Software using code:
