@@ -1,5 +1,5 @@
 # Documentation
-## [Home](home)
+#### [Home](home)
 
 #### [Quick Start Guide](Quick-Start-Guide)
 #### [Supported ArcGIS Versions](Supported-ArcGIS-Versions)
