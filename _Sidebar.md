@@ -41,14 +41,12 @@
 </details>
 
 > 
-> #### Additional Server Roles
+> #### Server Roles
 >
 
 <details>
 <summary>Show More</summary>
 
-> ##### [Deploy an ArcGIS GeoEnrichment Server site on one machine](Deploy-ArcGIS-GeoEnrichment-Server)
-> ##### [Deploy an ArcGIS Data Pipelines Server site on one machine](Deploy-ArcGIS-Data-Pipelines-Server)
 > ##### [Deploy an ArcGIS GeoAnalytics Server site on one machine](Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
 > ##### [Deploy an ArcGIS Notebook Server site on one machine that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-Linux-Containers)
 > ##### [Deploy an ArcGIS Notebook Server site on many machines that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines-that-uses-Linux-Containers)
