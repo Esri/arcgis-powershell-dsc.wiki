@@ -4,7 +4,7 @@ With each release of the PowerShell DSC for ArcGIS Module, there may be new vari
 
 For general ArcGIS Software version compatability with the PowerShell DSC for ArcGIS, checkout the [Supported ArcGIS Versions page](Supported-ArcGIS-Versions) to see if the desired ArcGIS Software component type and version are supported with the desired PowerShell DSC for ArcGIS module version.
 
-Below you will find the PowerShell DSC Module variable(s) and the corresponding ArcGIS PowerShell DSC module they were introduced. Unless otherwise noted, each section's variables and syntatical changes are cumulative and are assumed to be inherited in new versions of the PowerShell DSC Module for ArcGIS. Please visit the [Variables Reference page](https://github.com/Esri/arcgis-powershell-dsc/wiki#for-a-guide-to-the-variable-descriptions-see-the-variables-reference-pages) for the desired version of the PowerShell DSC Module for ArcGIS.
+Below you will find the PowerShell DSC Module variable(s) and the corresponding ArcGIS PowerShell DSC module they were introduced. Unless otherwise noted, each section's variables and syntatical changes are cumulative and are assumed to be inherited in new versions of the PowerShell DSC Module for ArcGIS. Please visit the [Variables Reference page](https://github.com/Esri/arcgis-powershell-dsc/wiki#2-reference-variable-documentation) for the desired version of the PowerShell DSC Module for ArcGIS.
 
 ## Version 4.5.0 release of ArcGIS PowerShell DSC Module
 Beginning at version 4.5.0 of the PowerShell DSC Module for ArcGIS, ArcGIS Web Adaptor 11.5 Java includes support for both Tomcat 9 and Tomcat 10. There is also support for ArcGIS Data Store Graph v. 11.5 for single instance mode and cluster mode. 
