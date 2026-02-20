@@ -1,50 +1,90 @@
-## Welcome to the **ArcGIS Automation using Windows PowerShell DSC** wiki!
 
-[Esri](http://www.esri.com) provides a Powershell DSC Module to automate the software installs, configuration, upgrades, and uninstalls of [ArcGIS Enterprise](https://enterprise.arcgis.com), [ArcGIS Desktop](http://desktop.arcgis.com/en/) and [ArcGIS Pro](https://pro.arcgis.com/en/) deployments on your own infrastructure. The resources in this repository cover a range of different deployment patterns, supporting ArcGIS Enterprise 10.5.0 and later, ArcGIS Desktop 10.4.0 and later, and ArcGIS Pro 2.0 and later. The repository contains the module itself and several sample configuration JSON files to run in PowerShell DSC.
+# Deployment Automation with PowerShell DSC ArcGIS Module
 
-## Use the following workflows for the fresh installation of a specific ArcGIS Enterprise deployment:
+Welcome to the **ArcGIS Automation using Windows PowerShell DSC** project!  
 
-[Create a base ArcGIS Enterprise deployment on one machine](Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
+This repository offers a robust PowerShell DSC module and resources to automate the installation, configuration, upgrade, and patching of:
 
-[Create a base ArcGIS Enterprise deployment on two machines](Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
+- [ArcGIS Enterprise](https://enterprise.arcgis.com/en/documentation/install/):
+    - Base Deployment:
+        - [Portal for ArcGIS](https://enterprise.arcgis.com/en/portal/latest/install/windows/welcome-to-the-portal-for-arcgis-installation-guide.htm)
+        - [ArcGIS Server](https://enterprise.arcgis.com/en/server/latest/install/windows/welcome-to-the-arcgis-for-server-install-guide.htm)
+        - [ArcGIS Data Store](https://enterprise.arcgis.com/en/data-store/latest/install/windows/welcome-to-arcgis-data-store-installation-guide.htm)
+        - [ArcGIS Web Adaptor](https://enterprise.arcgis.com/en/web-adaptor/latest/install/iis/welcome-arcgis-web-adaptor-install-guide.htm)
+    - Roles:
+        - [ArcGIS GIS Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_DD3657E382A44370923E4E86C1F9B582)
+        - [ArcGIS Image Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_03B0045F0C0A406C886B155895071962)
+        - [ArcGIS GeoEvent Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_F7B03953E7864058970E591E9D2CE859)
+        - [ArcGIS Notebook Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_DAF95154193A432E8E26EEF6F331B49A)
+        - [ArcGIS Knowledge Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_38C597DAD1D94FEE8F4D5989DE405AEE)
+        - [ArcGIS Workflow Manager Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_C929FFFC850C4A2D9C215A88354957D4)
+        - [ArcGIS Video Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_7AC23C2101CB4985BA1A3F492C57E125)
+        - [ArcGIS Mission Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_29A4B9B185B4451AB1FABE00E738AA45)
+    - Extensions:
+        - [ArcGIS Maritime](https://enterprise.arcgis.com/en/documentation/install/maritime/latest/windows/welcome-to-the-maritime-server-installation-guide.htm)
+        - [ArcGIS Data Interoperability](https://enterprise.arcgis.com/en/documentation/install/data-interoperability/latest/arcgis-data-interoperability-server-extension-installation-steps.htm)
+- [ArcGIS Pro](https://pro.arcgis.com/en/):
+    - Extensions:
+        - [ArcGIS Data Interoperability](https://www.esri.com/en-us/arcgis/products/arcgis-data-interoperability/overview)
+        - [ArcGIS Deep Learning Libraries](https://pro.arcgis.com/en/pro-app/latest/help/analysis/deep-learning/deep-learning-in-arcgis-pro.htm)
+- [ArcGIS License Manager](https://desktop.arcgis.com/en/license-manager/latest/arcgis-license-manager.htm)
+    
 
-[Create a base ArcGIS Enterprise deployment on three machines](Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
+The ArcGIS Module supports a wide range of deployment patterns and ArcGIS versions across your infrastructure.
 
-[Create a base ArcGIS Enterprise deployment on many machines](Create-a-base-ArcGIS-Enterprise-deployment-on-many-machines)
+---
 
-## The following group of workflows will install and configure a specific ArcGIS Server role on a machine, and federate it with an existing ArcGIS Enterprise portal:
+## Overview
 
-[Deploy an ArcGIS GeoAnalytics Server site on one machine](Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
+This project enables IT administrators and GIS professionals to:
 
-[Deploy an ArcGIS Notebook Server site on one machine that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-Linux-Containers)
+- Rapidly deploy and configure ArcGIS software in a repeatable, automated manner
+- Manage new deployments, patches, upgrades and ssl certificates with minimal manual intervention
+- Support both single-machine and multi-machine enterprise deployments
+- Leverage sample configuration files and scripts for common scenarios
 
-[Deploy an ArcGIS Notebook Server site on many machines that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines-that-use-Linux-Containers)
+**Supported ArcGIS Versions:**  
+For comprehensive information on supported ArcGIS product versions for each version of the ArcGIS Module, please refer to the [Supported Versions](Supported-ArcGIS-Versions) documentation.
 
-[Deploy an ArcGIS Notebook Server site on one machine that uses Windows Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-windows-containers)
+---
 
-[Deploy an ArcGIS GeoEvent Server site on one machine](Deploy-an-ArcGIS-GeoEvent-Server-site-on-one-machine)
+## Getting Started
 
-[Deploy an ArcGIS GIS Server site on one machine](Deploy-an-ArcGIS-GIS-Server-site-on-one-machine)
+To get started with automating your ArcGIS deployments, we recommend reviewing the [Quick Start Guide](Quick-Start-Guide). This resource provides step-by-step instructions on setting up your environment, preparing configuration files, and running your first deployment. Whether you are new to PowerShell DSC or experienced with ArcGIS automation, the guide offers practical examples and best practices to help you achieve a smooth and reliable deployment process.
 
-[Deploy an ArcGIS Image Server site on one machine](Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
+### 1. Explore Sample Workflows
 
-## Use the following workflows for the fresh installation of a specific ArcGIS Desktop deployment:
+Choose a workflow that matches your deployment scenario:
 
-[Deploy an ArcGIS Desktop Single-Use License](Deploy-an-ArcGIS-Desktop-Single-Use)
+#### ArcGIS Enterprise Deployments
 
-[Deploy an ArcGIS Desktop Float Use License](Deploy-an-ArcGIS-Desktop-Float-Use)
+- [Single machine base deployment](Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
+- [Two machine base deployment](Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
+- [Three machine base deployment](Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
+- [Multi-machine base deployment](Create-a-base-ArcGIS-Enterprise-deployment-on-many-machines)
 
-## Use the following workflows for the fresh installation of a specific ArcGIS Pro deployment:
+#### Additional ArcGIS Server Roles
 
-[Deploy an ArcGIS Pro Single-Use License](Deploy-an-ArcGIS-Pro-Single-Use)
+- [Notebook Server with Linux Containers (single machine)](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-Linux-Containers)
+- [Notebook Server with Linux Containers (multi machine)](Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines-that-uses-Linux-Containers)  
+- [Notebook Server with Windows Containers (single machine)](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-windows-containers)
+- [GeoEvent Server (single machine)](Deploy-an-ArcGIS-GeoEvent-Server-site-on-one-machine)
+- [GIS Server (single machine)](Deploy-an-ArcGIS-GIS-Server-site-on-one-machine)
+- [Image Server (single machine)](Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
 
-[Deploy an ArcGIS Pro Concurrent Use License](Deploy-an-ArcGIS-Pro-Concurrent-Use)
+#### ArcGIS Pro
 
-[Deploy an ArcGIS Pro Named User License](Deploy-an-ArcGIS-Pro-Named-User)
+- [Pro Single-Use License](Deploy-an-ArcGIS-Pro-Single-Use)
+- [Pro Concurrent Use License](Deploy-an-ArcGIS-Pro-Concurrent-Use)
+- [Pro Named User License](Deploy-an-ArcGIS-Pro-Named-User)
 
-#### All of the above workflows involve editing a JSON file found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs) folder of this repository. 
+> **Note:** All workflows require editing a JSON configuration file. Some samples can found in the [SampleConfigs](https://github.com/Esri/arcgis-powershell-dsc/tree/master/SampleConfigs) folder.
 
-## For a guide to the variable descriptions, see the Variables reference pages:
+---
+
+### 2. Reference Variable Documentation
+
+Each ArcGIS Module version has its own variable reference for configuration files:
 
 - [v5.0.0](v5.0.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.5.0](v4.5.0-Variables-reference-page-for-JSON-configuration-files)
@@ -56,4 +96,29 @@
 - [v4.0.1](v4.0.1-Variables-reference-page-for-JSON-configuration-files)
 - [v4.0.0](v4.0.0-Variables-reference-page-for-JSON-configuration-files)
 
-We also provide [two sample scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module) from your workstation to a remote machine, or to the PsModule Path.
+---
+
+### 3. Additional Resources
+
+- [Scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module): Automate deployment of the PowerShell module to remote machines or the PSModulePath.
+- [Command Line Parameters](PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters): Detailed documentation of all supported command line options for module execution.
+- [Use Encrypted Password Files and MOFs](Password-Files-and-Encrypted-Deployments): Learn how to securely manage credentials using encrypted password files and MOF documents.
+- [Use System Environment Variables to Store Passwords](Use-System-Environment-Variables-to-store-Passwords): Store sensitive information such as passwords in environment variables for enhanced security.
+- [Download ArcGIS Installation Setups](Downloading-ArcGIS-Installation-Setups): Automate the retrieval of ArcGIS software installers directly from My Esri.
+- [Download and Install ArcGIS Patches](Download-and-Install-patches-for-ArcGIS-Enterprise): Streamline the process of downloading and applying the latest ArcGIS patches.
+- [Use IP Addresses Instead of Hostnames](Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN)): Configure deployments to use machine IP addresses rather than fully qualified domain names.
+---
+
+## Support & Community
+
+- For issues, or feature requests, please use the repository’s [Issues](https://github.com/Esri/arcgis-powershell-dsc/issues) page or contact [Esri Technical Support](https://support.esri.com/en-us/contact).
+- For questions, please use the repository's [Discussons](https://github.com/Esri/arcgis-powershell-dsc/discussions) page.
+
+
+---
+
+## About Esri
+
+[Esri](http://www.esri.com) is the global leader in GIS technology, providing powerful mapping and spatial analytics solutions for organizations worldwide.
+
+---
