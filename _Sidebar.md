@@ -47,7 +47,6 @@
 <details>
 <summary>Show More</summary>
 
-> ##### [Deploy an ArcGIS GeoAnalytics Server site on one machine](Deploy-an-ArcGIS-GeoAnalytics-Server-site-on-one-machine)
 > ##### [Deploy an ArcGIS Notebook Server site on one machine that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-Linux-Containers)
 > ##### [Deploy an ArcGIS Notebook Server site on many machines that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines-that-uses-Linux-Containers)
 > ##### [Deploy an ArcGIS Notebook Server site on one machine that uses windows containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-windows-containers)
@@ -90,11 +89,12 @@
 ## Variable Reference Guides
 
 #### [New Variables Introduced in each PowerShell DSC Module Version](New-Variables-Introduced-in-each-PowerShell-DSC-Module-Version)
-#### [v5.0.0](v5.0.0-Variables-reference-page-for-JSON-configuration-files)
+#### [v5.0.1](v5.0.1-Variables-reference-page-for-JSON-configuration-files)
 
 <details>
 <summary>Show More</summary>
 
+#### [v5.0.0](v5.0.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.5.0](v4.5.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.4.0](v4.4.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.3.0](v4.3.0-Variables-reference-page-for-JSON-configuration-files)
