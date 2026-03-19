@@ -86,6 +86,7 @@ Choose a workflow that matches your deployment scenario:
 
 Each ArcGIS Module version has its own variable reference for configuration files:
 
+- [v5.0.1](v5.0.1-Variables-reference-page-for-JSON-configuration-files)
 - [v5.0.0](v5.0.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.5.0](v4.5.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.4.0](v4.4.0-Variables-reference-page-for-JSON-configuration-files)
