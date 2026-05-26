@@ -12,14 +12,16 @@ This repository offers a robust PowerShell DSC module and resources to automate 
         - [ArcGIS Data Store](https://enterprise.arcgis.com/en/data-store/latest/install/windows/welcome-to-arcgis-data-store-installation-guide.htm)
         - [ArcGIS Web Adaptor](https://enterprise.arcgis.com/en/web-adaptor/latest/install/iis/welcome-arcgis-web-adaptor-install-guide.htm)
     - Roles:
-        - [ArcGIS GIS Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_DD3657E382A44370923E4E86C1F9B582)
-        - [ArcGIS Image Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_03B0045F0C0A406C886B155895071962)
-        - [ArcGIS GeoEvent Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_F7B03953E7864058970E591E9D2CE859)
-        - [ArcGIS Notebook Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_DAF95154193A432E8E26EEF6F331B49A)
-        - [ArcGIS Knowledge Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_38C597DAD1D94FEE8F4D5989DE405AEE)
-        - [ArcGIS Workflow Manager Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_C929FFFC850C4A2D9C215A88354957D4)
-        - [ArcGIS Video Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_7AC23C2101CB4985BA1A3F492C57E125)
-        - [ArcGIS Mission Server](https://enterprise.arcgis.com/en/get-started/latest/windows/additional-server-deployment.htm#ESRI_SECTION1_29A4B9B185B4451AB1FABE00E738AA45)
+        - [ArcGIS GIS Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#582)
+        - [ArcGIS Data Pipelines Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#BA6)
+        - [ArcGIS GeoEnrichment Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#9F4)
+        - [ArcGIS GeoEvent Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#859)
+        - [ArcGIS Image Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#962)
+        - [ArcGIS Knowledge Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#AEE)
+        - [ArcGIS Mission Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#A45)
+        - [ArcGIS Notebook Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#49A)
+        - [ArcGIS Video Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#125)
+        - [ArcGIS Workflow Manager Server](https://doc.esri.com/en/arcgis-enterprise/latest/plan/additional-server-deployment.html?pivots=os-windows#7D4)
     - Extensions:
         - [ArcGIS Maritime](https://enterprise.arcgis.com/en/documentation/install/maritime/latest/windows/welcome-to-the-maritime-server-installation-guide.htm)
         - [ArcGIS Data Interoperability](https://enterprise.arcgis.com/en/documentation/install/data-interoperability/latest/arcgis-data-interoperability-server-extension-installation-steps.htm)
@@ -65,6 +67,8 @@ Choose a workflow that matches your deployment scenario:
 
 #### Additional ArcGIS Server Roles
 
+- [ArcGIS Data Pipelines Server](Deploy-ArcGIS-Data-Pipelines-Server)
+- [ArcGIS GeoEnrichment Server](Deploy-ArcGIS-GeoEnrichment-Server)
 - [Notebook Server with Linux Containers (single machine)](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-Linux-Containers)
 - [Notebook Server with Linux Containers (multi machine)](Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines-that-uses-Linux-Containers)  
 - [Notebook Server with Windows Containers (single machine)](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-windows-containers)
@@ -86,6 +90,7 @@ Choose a workflow that matches your deployment scenario:
 
 Each ArcGIS Module version has its own variable reference for configuration files:
 
+- [v5.1.0](v5.1.0-Variables-reference-page-for-JSON-configuration-files)
 - [v5.0.1](v5.0.1-Variables-reference-page-for-JSON-configuration-files)
 - [v5.0.0](v5.0.0-Variables-reference-page-for-JSON-configuration-files)
 - [v4.5.0](v4.5.0-Variables-reference-page-for-JSON-configuration-files)
