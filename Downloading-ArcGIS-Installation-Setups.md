@@ -41,7 +41,7 @@ ArcGIS Module v4.0.0 and above, has the ability to download ArcGIS installation 
 }
 ```
 
-> Note: Instead of passing in plaintext passwords, you can use PasswordFilePath attributes to define an encrypted password file. For additional information see: [Password Files and Encrypted Deployments](V3.-Password-Files-and-Encrypted-Deployments).
+> Note: Instead of passing in plaintext passwords, you can use PasswordFilePath attributes to define an encrypted password file. For additional information see: [Password Files and Encrypted Deployments](Password-Files-and-Encrypted-Deployments).
 
 ### ArcGIS Installation Setup Archive File Names (Self Extracting EXE's)
 
