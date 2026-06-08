@@ -4,7 +4,324 @@ With each release of the PowerShell DSC for ArcGIS Module, there may be new vari
 
 For general ArcGIS Software version compatibility with the PowerShell DSC for ArcGIS, checkout the [Supported ArcGIS Versions](Supported-ArcGIS-Versions) page to see if the desired ArcGIS Software component type and version are supported with the desired PowerShell DSC for ArcGIS module version.
 
-Below you will find the PowerShell DSC Module variable(s) and the corresponding ArcGIS PowerShell DSC module they were introduced. Unless otherwise noted, each section's variables and syntatical changes are cumulative and are assumed to be inherited in new versions of the PowerShell DSC Module for ArcGIS. Please visit the [Variables Reference page](https://github.com/Esri/arcgis-powershell-dsc/wiki#2-reference-variable-documentation) for the desired version of the PowerShell DSC Module for ArcGIS.
+Below you will find the PowerShell DSC Module variable(s) and the corresponding ArcGIS PowerShell DSC module they were introduced. Unless otherwise noted, each section's variables and syntactical changes are cumulative and are assumed to be inherited in new versions of the PowerShell DSC Module for ArcGIS. Please visit the [Variables Reference page](https://github.com/Esri/arcgis-powershell-dsc/wiki#2-reference-variable-documentation) for the desired version of the PowerShell DSC Module for ArcGIS.
+
+## Version 5.1.0 release of ArcGIS PowerShell DSC Module
+
+### JSON Configuration File Attribute Value Updates
+
+- **ConfigData.Version** - added accepted value of `12.1`.
+
+- **ConfigData.OldVersion** - added accepted value of `12.0`.
+
+- **ConfigData.ProVersion** - added accepted value of `3.7`.
+
+### New Variable(s) and Attribute(s)
+<details open>
+<summary>
+<b>AllNodes</b>
+</summary>
+
+- **AllNodes.WebAdaptorConfig.HostName** 
+
+    - A Fully Qualified Domain Name (FQDN) to be used for the Web Adaptor Url. When this is not defined the SslCertificates.CNameFQDN will be used instead.
+    - *Optional.*
+
+- **AllNodes.ConfigData.ServerRole**
+
+    - New values are `GeoEnrichmentServer` and `DataPipelinesServer.`
+
+</details>
+
+<details open>
+<summary>
+<b>Server</b>
+</summary>
+
+- **Server.LogLevel** 
+
+    - *Optional.*
+    - Acceptable values are: SEVERE, WARNING, INFO, FINE, VERBOSE, DEBUG, or OFF.
+    - When using -DebugSwitch with the Invoke-ArcGISConfiguration command it will set LogLevel to DEBUG.
+
+</details>
+
+<details open>
+<summary>
+<b>GeoEnrichmentServer</b>
+</summary>
+
+- **GeoEnrichmentServer.Installer.Path**
+
+    - The path to the self extracting setup archive file downloaded from My Esri or the already extracted Setup.exe.
+
+- **GeoEnrichmentServer.Installer.IsSelfExtracting**
+
+    - boolean true|false. Default is true. Set to false if using a pre-extracted setup.exe.
+
+- **GeoEnrichmentServer.Installer.InstallDir**
+
+    - The path where the GeoEnrichment Server component will be installed.
+
+- **GeoEnrichmentServer.Installer.PatchesDir**
+
+    - *Optional.*
+    - The path to a folder that contains patch installation (.msp) files.
+
+- **GeoEnrichmentServer.Installer.PatchInstallOrder**
+
+    - *Optional.*
+    - An array of patch installation (.msp) file names. The patches will be installed in the exact order listed.
+
+- **GeoEnrichmentServer.Installer.DotnetDesktopRuntimeDownloadUrl**
+
+    - he download Url to the Microsoft .Net Desktop Runtime installer file.
+
+- **GeoEnrichmentServer.Installer.DotnetDesktopRuntimePath**
+
+    - The path to the.Net Desktop Runtime installer file.
+
+- **GeoEnrichmentServer.DataStoreDataDirectory**
+
+    - Local directory for the data store.
+
+- **GeoEnrichmentServer.RegisterGeoEnrichmentAsPortalUtilityService**
+
+    - Boolean (true default|false) to configure the GeoEnrichment Server environment.
+
+- **GeoEnrichmentServer.ForceRepair**
+
+    - Boolean (true|false default) To repair an enviornment.
+
+</details>
+
+<details open>
+<summary>
+<b>Portal</b>
+</summary>
+
+- **Portal.LogLevel** 
+
+    - *Optional.*
+    - Acceptable values are: SEVERE, WARNING, INFO, FINE, VERBOSE, DEBUG, or OFF.
+    - When using -DebugSwitch with the Invoke-ArcGISConfiguration command it will set LogLevel to DEBUG.
+
+</details>
+
+### Deprecated Variables and Attributes
+
+<details open>
+<summary>
+<b>AllNodes</b>
+</summary>
+
+- **AllNodes.Role** 
+
+    - Removed `Desktop` as an accepted value
+
+- **AllNodes.ConfigData.DesktopVersion** 
+
+- **AllNodes.ConfigData.InsightsVersion** 
+
+- **AllNodes.ConfigData.OldInsightsVersion** 
+
+- **AllNodes.ConfigData.Insights.Installer.Path** 
+
+- **AllNodes.ConfigData.Insights.Installer.IsSelfExtracting** 
+
+</details>
+
+## Version 5.0.0 release of ArcGIS PowerShell DSC Module
+
+### JSON Configuration File Attribute Value Updates
+
+- **ConfigData.Version** - added accepted value of `12.0`.
+
+- **ConfigData.OldVersion** - added accepted value of `11.5`.
+
+- **ConfigData.ProVersion** - added accepted value of `3.6`.
+
+- **ConfigData.LicenseManagerVersion** - added accepted value of `2025.1`.
+
+- **ConfigData.InsightsVersion** - added accepted value of `2025.1`.
+
+### New Variable(s) and Attribute(s)
+<details>
+<summary>
+<b>Server</b>
+</summary>
+
+- **Server.ForwardProxy.HttpProxyHost** - Specifies the HTTP host name of the proxy server.
+- **Server.ForwardProxy.HttpProxyPort** - Specifies the HTTP port number of the proxy server.
+- **Server.ForwardProxy.HttpProxyCredential.UserName** - Specifies the HTTP proxy server user name (if needed).
+- **Server.ForwardProxy.HttpProxyCredential.Password** - Specifies the HTTP proxy server password (if needed).
+- **Server.ForwardProxy.HttpProxyCredential.PasswordFilePath** - Specifies the HTTP proxy server encrypted password file path (if needed).
+- **Server.ForwardProxy.HttpProxyCredential.PasswordEnvironmentVariableName** - Specifies the HTTP proxy server password environment variable (if needed).
+- **Server.ForwardProxy.HttpsProxyHost** - Specifies the HTTPS host name of the proxy server.
+- **Server.ForwardProxy.HttpsProxyPort** - Specifies the HTTPS port number of the proxy server.
+- **Server.ForwardProxy.HttpsProxyCredential.UserName** - Specifies the HTTPS proxy server user name (if needed).
+- **Server.ForwardProxy.HttpsProxyCredential.Password** - Specifies the HTTPS proxy server password (if needed).
+- **Server.ForwardProxy.HttpsProxyCredential.PasswordFilePath** - Specifies the HTTP proxy server encrypted password file path (if needed).
+- **Server.ForwardProxy.HttpsProxyCredential.PasswordEnvironmentVariableName** - Specifies the HTTP proxy server password environment variable (if needed).
+- **Server.ForwardProxy.NonProxyHosts**
+
+    - This property should always contain the machine name where your portal is installed.
+    - If you want to federate ArcGIS Server with your portal, this property should also include the name of the machine where ArcGIS Server is installed. 
+    - If the ArcGIS Server site contains multiple machines, a wildcard can be used for all machines in the domain.
+- **Server.SocMaximumHeapSize** 
+
+    - *Optional.*
+    - This property defines the maximum file size (in MB) that an individual ArcSOC process can send to the ArcGIS Server internal web server.
+- **Server.CloudServices.Provider**
+
+    - *Required.*
+    - AWS or Azure
+- **Server.CloudServices.Namespace** - Required if using cloud services for Configuration Store and Services Directory. 
+- **Server.CloudServices.Tags**
+
+    - *Optional.*
+- **Server.CloudServices.Azure.Credential.Type**
+
+    - *Required.*
+    - ServicePrincipal, or UserAssignedIdentity
+- **Server.CloudServices.Azure.Credential.UserAssignedManagedIdentityClientId** - Required if CredentialType is UserAssignedIdentity.
+- **Server.CloudServices.Azure.Credential.ServicePrincipal.TenantId** - Azure Service Principal Tenant Id.
+- **Server.CloudServices.Azure.Credential.ServicePrincipal.ClientId** - Azure Service Principal Client Id.
+- **Server.CloudServices.Azure.Credential.ServicePrincipal.ClientSecret** - Azure Service Principal Client Secret.
+- **Server.CloudServices.Azure.Credential.ServicePrincipal.AuthorityHost** 
+
+    - *Optional.*
+    - Default value is https://login.microsoftonline.com
+- **Server.CloudServices.Azure.StorageAccount.ContainerName**
+
+    - *Required.*
+    - Blob storage container name.
+- **Server.CloudServices.Azure.StorageAccount.RootDir** - The parent directory of the container. Example value: arcgis.
+- **Server.CloudServices.Azure.StorageAccount.AccountEndpointURL** 
+
+    - *Required.*
+    - Example value: https://<storageAccountName>.blob.core.windows.net.
+- **Server.CloudServices.Azure.StorageAccount.Credential.Type** - StorageAccountKey.
+- **Server.CloudServices.Azure.StorageAccount.Credential.StorageAccountKey.AccountName**
+
+    - *Required.*
+    - Storage Account Name.
+- **Server.CloudServices.Azure.StorageAccount.Credential.StorageAccountKey.AccountKey**
+
+    - *Required.*
+    - Storage Account Key.
+- **Server.CloudServices.Azure.CosmostDBAccount.AccountEndpointURL**
+
+    - *Required.*
+    - Example value: https://<CosmosAccountName>.documents.azure.com:443.
+- **Server.CloudServices.Azure.CosmostDBAccount.SubscriptionId**
+
+    - *Required.*
+    - CosmosDB Account Subscription Id. Optional if using CosmosDBAccountKey.
+- **Server.CloudServices.Azure.CosmostDBAccount.ResourceGroupName**
+
+    - *Required.*
+    - CosmosDB Account Resource Group Name. Optional if using CosmosDBAccountKey.
+- **Server.CloudServices.Azure.CosmostDBAccount.DatabaseId**
+
+    - *Required.*
+    - CosmosDB Account Database Id.
+- **Server.CloudServices.Azure.CosmostDBAccount.ConnectionMode**
+
+    - *Optional.*
+    - Default is Gateway. Valid values: Direct, or Gateway.
+- **Server.CloudServices.Azure.CosmostDBAccount.Credential**
+
+    - Required if using a CosmosDBAccountKey.
+- **Server.CloudServices.Azure.CosmostDBAccount.Credential.Type** - CosmosDBAccountKey
+- **Server.CloudServices.Azure.CosmostDBAccount.Credential.CosmosDBAccountKey.AccountName**
+
+    - *Required.*
+    - CosmosDB Account Name.
+- **Server.CloudServices.Azure.CosmostDBAccount.Credential.CosmosDBAccountKey.Accountkey**
+
+    - *Required.*
+    - CosmosDB Account Key.
+- **Server.CloudServices.Azure.ServiceBusNamespace.ServiceBusEndpointUrl**
+
+    - *Required.*
+    - Service Bus Endpoint URL.
+- **Server.CloudServices.Azure.ServiceBusNamespace.Credential** - Required if using Service Bus AccessKey
+- **Server.CloudServices.Azure.ServiceBusNamespace.Credential.Type** - ServiceBusNamespaceAccessKey
+- **Server.CloudServices.Azure.ServiceBusNamespace.Credential.ServiceBusNamespaceAccessKey.SharedAccessKeyName** 
+
+    - *Required.*
+    - Shared Access Key Name.
+- **Server.CloudServices.Azure.ServiceBusNamespace.Credential.ServiceBusNamespaceAccessKey.SharedAccessKey**
+
+    - *Required.*
+    - Shared Access Key.
+- **Server.CloudServices.AWS.Region** - The region in which the Amazon S3 bucket resides. Example value: us-east-1.
+- **Server.CloudServices.AWS.Credential.Type**
+
+    - *Required.*
+    - IAMRole or AccessKey.
+- **Server.CloudServices.AWS.Credential.AccessKey** - Required if CredentialType is AccessKey
+- **Server.CloudServices.AWS.Credential.AccessKey.AccessKeyId** 
+
+    - *Required.*
+    - Access Key Id.
+- **Server.CloudServices.AWS.Credential.AccessKey.SecretKey**
+
+    - *Required.*
+    - Secret Access Key.
+- **Server.CloudServices.AWS.Credential.AmazonS3.BucketName**
+
+    - *Required.*
+    - Bucket name. Example value: YourS3Bucket.
+- **Server.CloudServices.AWS.Credential.AmazonS3.RootDir** - A parent folder name within the bucket. Example value: arcgis.
+- **Server.CloudServices.AWS.Credential.AmazonS3.RegionEndpointURL** - Region Endpoint URL. Example value: https://s3.us-east-1.amazonaws.com.
+- **Server.CloudServices.AWS.Credential.AmazonDynamoDB.RegionEndpointURL** - Region Endpoint URL. Example value: https://dynamodb.us-east-1.amazonaws.com
+- **Server.CloudServices.AWS.Credential.AmazonQueueService.RegionEndpointURL** - Region Endpoint URL. Example value: https://sqs.us-east-1.amazonaws.com.
+
+</details>
+
+<details>
+<summary>
+<b>Portal</b>
+</summary>
+
+- **Portal.ForwardProxy.HttpProxyHost** - Specifies the HTTP host name of the proxy server.
+- **Portal.ForwardProxy.HttpProxyPort** - Specifies the HTTP port number of the proxy server.
+- **Portal.ForwardProxy.HttpProxyCredential.UserName** - Specifies the HTTP proxy server user name (if needed).
+- **Portal.ForwardProxy.HttpProxyCredential.Password** - Specifies the HTTP proxy server password (if needed).
+- **Portal.ForwardProxy.HttpProxyCredential.PasswordFilePath** - Specifies the HTTP proxy server encrypted password file path (if needed).
+- **Portal.ForwardProxy.HttpProxyCredential.PasswordEnvironmentVariableName** - Specifies the HTTP proxy server password environment variable (if needed).
+- **Portal.ForwardProxy.HttpsProxyHost** - Specifies the HTTPS host name of the proxy server.
+- **Portal.ForwardProxy.HttpsProxyPort** - Specifies the HTTPS port number of the proxy server.
+- **Portal.ForwardProxy.HttpsProxyCredential.UserName** - Specifies the HTTPS proxy server user name (if needed).
+
+- **Portal.ForwardProxy.HttpsProxyCredential.Password** - Specifies the HTTPS proxy server password (if needed).
+
+- **Portal.ForwardProxy.HttpsProxyCredential.PasswordFilePath** - Specifies the HTTP proxy server encrypted password file path (if needed).
+- **Portal.ForwardProxy.HttpsProxyCredential.PasswordEnvironmentVariableName** - Specifies the HTTP proxy server password environment variable (if needed).
+- **Portal.ForwardProxy.NonProxyHosts**
+    - This property should always contain the machine name where your portal is installed.
+    - If you want to federate ArcGIS Server with your portal, this property should also include the name of the machine where ArcGIS Server is installed. 
+    - If the ArcGIS Server site contains multiple machines, a wildcard can be used for all machines in the domain.
+
+</details>
+
+<details>
+<summary>
+<b>GeoEventServer</b>
+</summary>
+
+- **GeoEventServer.WebSocketContextUrl**
+
+    - *Optional.*
+    - Used if you are using a web socket reverse proxy server for Stream Services.
+
+</details>
+
+### Deprecated Variables and Attributes
+
+None.
 
 ## Version 4.5.0 release of ArcGIS PowerShell DSC Module
 Beginning at version 4.5.0 of the PowerShell DSC Module for ArcGIS, ArcGIS Web Adaptor 11.5 Java includes support for both Tomcat 9 and Tomcat 10. There is also support for ArcGIS Data Store Graph v. 11.5 for single instance mode and cluster mode. 
@@ -24,7 +341,7 @@ In addition, additional attributes have been added to help control the URLs used
 - **ConfigData.InsightsVersion** - added accepted value of `2024.2`.
 
 ### New Variable(s) and Attribute(s)
-<details open>
+<details>
 <summary>
 <b>AllNodes</b>
 </summary>
@@ -42,7 +359,7 @@ In addition, additional attributes have been added to help control the URLs used
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Web Adaptor</b>
 </summary>
@@ -62,7 +379,7 @@ In addition, additional attributes have been added to help control the URLs used
     
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Federation</b>
 </summary>
@@ -106,7 +423,7 @@ In addition, additional attributes have been added to help control the URLs used
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Example usage of abovementioned attributes:</b>
 </summary>
@@ -184,7 +501,7 @@ In addition, additional attributes have been added to help control the URLs used
 
 ### Deprecated Variables and Attributes
 
-<details open>
+<details>
 <summary>
 <b>AllNodes</b>
 </summary>
@@ -206,7 +523,7 @@ In addition, starting at version 11.4, ArcGIS Data Store SSL Certificates are ma
 - **ConfigData.OldVersion** - added accepted value of `11.3`.
 
 ### New Variable(s) and Attribute(s)
-<details open>
+<details>
 <summary>
 <b>AllNodes</b>
 </summary>
@@ -219,14 +536,14 @@ In addition, starting at version 11.4, ArcGIS Data Store SSL Certificates are ma
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ConfigData</b>
 </summary>
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Server</b>
 </summary>
@@ -243,42 +560,42 @@ In addition, starting at version 11.4, ArcGIS Data Store SSL Certificates are ma
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Portal for ArcGIS</b>
 </summary>
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>GeoEvent Server</b>
 </summary>
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Workflow Manager Server</b>
 </summary>
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Pro</b>
 </summary>
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Desktop</b>
 </summary>
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Example usage of abovementioned attributes:</b>
 </summary>
@@ -311,7 +628,7 @@ In addition, starting at version 11.4, ArcGIS Data Store SSL Certificates are ma
 
 ### Deprecated Variables and Attributes
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Desktop</b>
 </summary>
@@ -333,7 +650,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 - **ConfigData.OldVersion** - added accepted value of `11.2`.
 
 ### New Variable(s) and Attribute(s)
-<details open>
+<details>
 <summary>
 <b>AllNodes</b>
 </summary>
@@ -455,7 +772,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ConfigData</b>
 </summary>
@@ -479,7 +796,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Server</b>
 </summary>
@@ -503,7 +820,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Portal for ArcGIS</b>
 </summary>
@@ -538,7 +855,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>GeoEvent Server</b>
 </summary>
@@ -549,7 +866,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Workflow Manager Server</b>
 </summary>
@@ -560,7 +877,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Pro</b>
 </summary>
@@ -579,7 +896,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Desktop</b>
 </summary>
@@ -590,7 +907,7 @@ In addition, the ability to run webgisdr import and export processes via the Pow
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Example usage of abovementioned attributes:</b>
 </summary>
@@ -686,7 +1003,7 @@ None.
 - **ConfigData.OldInsightsVersion** - added accepted value of `2023.1` and `2023.2`.
 
 ### New Variable(s) and Attribute(s)
-<details open>
+<details>
 <summary>
 <b>ConfigData</b>
 </summary>
@@ -722,7 +1039,7 @@ None.
 - **ConfigData.OldInsightsVersion** - added accepted value of `2022.3`. 
 
 ### New Variables and Attributes
-<details open>
+<details>
 <summary>
 <b>ArcGIS Server</b>
 </summary>
@@ -745,7 +1062,7 @@ None.
 </details>
 
 
-<details open>
+<details>
 <summary>
 <b>Portal for ArcGIS</b>
 </summary>
@@ -767,7 +1084,7 @@ None.
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Data Store</b>
 </summary>
@@ -796,7 +1113,7 @@ None.
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Web Adaptor</b>
 </summary>
@@ -848,7 +1165,7 @@ The following variables and/or attributes were removed from the variables refere
     > **Note:**
     > The '*' above indicates that this applies to all of the JSON object blocks under `ConfigData` that include an `Installer` object. For example, this applies to `Portal`, `Server`, `DataStore`, `WebAdaptor`, etc.
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Server</b>
 </summary>
@@ -860,7 +1177,7 @@ The following variables and/or attributes were removed from the variables refere
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>Portal for ArcGIS</b>
 </summary>
@@ -871,7 +1188,7 @@ The following variables and/or attributes were removed from the variables refere
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS WebAdaptor</b>
 </summary>
@@ -881,7 +1198,7 @@ The following variables and/or attributes were removed from the variables refere
 - **ConfigData.WebAdaptor.Installer.DotnetHostingBundleDownloadUrl**
 - **ConfigData.WebAdaptor.Installer.WebDeployDownloadUrl**
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Desktop</b>
 </summary>
@@ -892,7 +1209,7 @@ The following variables and/or attributes were removed from the variables refere
 
 </details>
 
-<details open>
+<details>
 <summary>
 <b>ArcGIS Pro</b>
 </summary>
