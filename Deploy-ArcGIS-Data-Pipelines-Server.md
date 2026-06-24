@@ -139,7 +139,7 @@ Deployment is driven by a JSON configuration file. Below is a summary of the key
 After deployment, verify the following:
 
 - **DataPipelines Server Service:** Confirm the Windows service is running.
-- **ArcGIS Server Site:** Access the ArcGIS Server Manager (typically `https://<server>:6443/arcgis/manager`) and verify the DataPipelines capability is present.
+- **ArcGIS DataPipelines Server Site:** Access the Administrator endpoint (typically `https://<server>:14443/arcgis/admin`) and verify the DataPipelines capability is present.
 - **Portal Federation:** If federated, check the Portal for ArcGIS to ensure the DataPipelines utility service is registered and available.
 - **Web Adaptor:** Confirm the Web Adaptor endpoint is accessible and properly routes requests.
 - **Logs:** Review logs in the `Logs/<node>/` directory for errors or warnings.
