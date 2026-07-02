@@ -91,11 +91,12 @@
 ## Variable Reference Guides
 
 #### [New Variables Introduced in each PowerShell DSC Module Version](New-Variables-Introduced-in-each-PowerShell-DSC-Module-Version)
-#### [v5.1.0](v5.1.0-Variables-reference-page-for-JSON-configuration-files)
+#### [v5.1.1](v5.1.1-Variables-reference-page-for-JSON-configuration-files)
 
 <details>
 <summary>Show More</summary>
 
+#### [v5.1.0](v5.1.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v5.0.1](v5.0.1-Variables-reference-page-for-JSON-configuration-files)
 #### [v5.0.0](v5.0.0-Variables-reference-page-for-JSON-configuration-files)
 #### [v4.5.0](v4.5.0-Variables-reference-page-for-JSON-configuration-files)
