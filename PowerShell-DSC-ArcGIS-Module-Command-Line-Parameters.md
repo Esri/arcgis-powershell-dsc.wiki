@@ -10,7 +10,7 @@ The `Invoke-ArcGISConfiguration` cmdlet runs the configuration file on a local o
 
 ### Syntax
 ```
-Invoke-ArcGISConfiguration [-ConfigurationParametersFile] <array> [[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade | WebGISDRExport | WebGISDRImport}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>][-DebugSwitch][<CommonParameters>]
+Invoke-ArcGISConfiguration [-ConfigurationParametersFile][[-Mode] {Install | InstallLicense | InstallLicenseConfigure | Uninstall | Upgrade | WebGISDRExport | WebGISDRImport}] [-Credential <pscredential>] [-MappedDriveOverrideFlag <bool>][-DebugSwitch][<CommonParameters>]
 ```
 
 ### Parameters
