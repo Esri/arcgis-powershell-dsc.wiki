@@ -112,7 +112,7 @@ A JSON configuration parameter file is used to define how and where ArcGIS Softw
 Below are the main steps used to create JSON Configuration Parameters file for deployment:
 - Download sample configuration files from the GitHub repository.
 - Make a copy of the sample JSON configuration file that meets the deployment requirements 
-- Modify the desired JSON configuration file for the parameters of the intended deployment. Visit the [variables reference page](v4.3.0-Variables-reference-page-for-JSON-configuration-files) for available attributes and their definitions to help populate the JSON configuration files 
+- Modify the desired JSON configuration file for the parameters of the intended deployment. Visit the [variables reference page](v5.1.x-Variables-reference-page-for-JSON-configuration-files) for available attributes and their definitions to help populate the JSON configuration files 
 - Save this JSON configuration file on the node that will be used to run `Invoke-ArcGISConfiguration` command-let (orchestration node)
 
 
