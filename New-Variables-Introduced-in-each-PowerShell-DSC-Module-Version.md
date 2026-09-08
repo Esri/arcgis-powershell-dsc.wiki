@@ -6,7 +6,7 @@ For general ArcGIS Software version compatibility with the PowerShell DSC for Ar
 
 Below you will find the PowerShell DSC Module variable(s) and the corresponding ArcGIS PowerShell DSC module they were introduced. Unless otherwise noted, each section's variables and syntactical changes are cumulative and are assumed to be inherited in new versions of the PowerShell DSC Module for ArcGIS. Please visit the [Variables Reference page](https://github.com/Esri/arcgis-powershell-dsc/wiki#2-reference-variable-documentation) for the desired version of the PowerShell DSC Module for ArcGIS.
 
-## Version 5.1.0 release of ArcGIS PowerShell DSC Module
+## Version 5.1.x release of ArcGIS PowerShell DSC Module
 
 ### JSON Configuration File Attribute Value Updates
 
@@ -131,7 +131,7 @@ Below you will find the PowerShell DSC Module variable(s) and the corresponding 
 
 </details>
 
-## Version 5.0.0 release of ArcGIS PowerShell DSC Module
+## Version 5.0.x release of ArcGIS PowerShell DSC Module
 
 ### JSON Configuration File Attribute Value Updates
 
