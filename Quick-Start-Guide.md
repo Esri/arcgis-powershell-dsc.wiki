@@ -8,11 +8,11 @@ Before you begin, confirm that the module supports the ArcGIS products and versi
 
 ## Choose a deployment sample
 
-Start with a sample that matches your intended topology and module release. The public repository currently provides v5.1.x samples; use the configuration and reference that match the module release you select. If you use a later release that is not yet represented in the public sample catalog, use the matching samples distributed with that release. Samples are templates, not ready-to-run deployments; review and customize them for your environment.
+Start with a v5.2.x sample that matches your intended topology. Samples are templates, not ready-to-run deployments; review and customize them for your environment.
 
-- For a base deployment on one machine, start with the [`BaseDeployment-SingleMachine.json` sample](https://github.com/Esri/arcgis-powershell-dsc/blob/main/SampleConfigs/v5/v5.1.x/Base%20Deployment/BaseDeployment-SingleMachine.json) and the [single-machine deployment guide](Deploy-ArcGIS-Enterprise-on-one-machine).
-- For distributed base deployments and additional server sites, browse the [v5.1.x sample configurations](https://github.com/Esri/arcgis-powershell-dsc/tree/main/SampleConfigs/v5/v5.1.x) and follow the guide for the topology or component you are deploying.
-- Use the [v5.1.x JSON Configuration Reference](v5.1-JSON-Configuration-Reference) for v5.1.x samples. For other module releases, use the matching reference.
+- For a base deployment on one machine, start with the [`SingleMachine.json` sample](https://github.com/Esri/arcgis-powershell-dsc/blob/main/SampleConfigs/v5/v5.2.x/Base%20Deployment/SingleMachine.json) and the [single-machine deployment guide](Deploy-ArcGIS-Enterprise-on-one-machine).
+- For distributed base deployments and additional server sites, browse the [v5.2.x sample configurations](https://github.com/Esri/arcgis-powershell-dsc/tree/main/SampleConfigs/v5/v5.2.x) and follow the guide for the topology or component you are deploying.
+- Use the [v5.2.x JSON Configuration Reference](v5.2-JSON-Configuration-Reference) when customizing your configuration.
 
 ## Requirements
 
@@ -67,7 +67,7 @@ Confirm that the version PowerShell will load is the intended one and matches ac
 
 1. Make a copy of the sample that matches your topology and module version.
 2. Set the target node names and roles. Update software versions, installer and license paths, service accounts, administrator credentials, storage locations, and other environment-specific values.
-3. Remove optional configuration blocks that do not apply, and review the JSON Configuration Reference matching the module version (for example, [v5.1.x](v5.1-JSON-Configuration-Reference)).
+3. Remove optional configuration blocks that do not apply, and review the JSON Configuration Reference matching the module version (for example, [v5.2.x](v5.2-JSON-Configuration-Reference)).
 4. Protect secrets. Do not commit plain-text passwords to source control. Use the supported password-file or credential options; environment variables are machine-scoped values, not encrypted secret storage. See [Encrypt ArcGIS DSC Credentials and MOFs](Encrypt-ArcGIS-DSC-Credentials-and-MOFs) and [ArcGIS DSC Environment Variables](ArcGIS-DSC-Environment-Variables).
 5. Save the customized JSON file on the orchestration computer. Keep a protected copy of the configuration used for the deployment.
 
