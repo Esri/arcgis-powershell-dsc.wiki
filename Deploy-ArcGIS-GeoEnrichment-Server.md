@@ -22,13 +22,13 @@ Before you begin, ensure the following prerequisites are met:
 
 ## Best Practices and Summary
 
-- **Use Secure Credential Handling:** Prefer [environment variables](https://github.com/Esri/arcgis-powershell-dsc/wiki/Use-System-Environment-Variables-to-store-Passwords) or [encrypted files](https://github.com/Esri/arcgis-powershell-dsc/wiki/Password-Files-and-Encrypted-Deployments) for passwords.
+- **Keep passwords out of JSON:** Use [environment variables](https://github.com/Esri/arcgis-powershell-dsc/wiki/ArcGIS-DSC-Environment-Variables) only if machine-scoped variables meet your security requirements; they are not encrypted. For encrypted files, see [encrypted password files](https://github.com/Esri/arcgis-powershell-dsc/wiki/Encrypt-ArcGIS-DSC-Credentials-and-MOFs).
 - **Version Control Configurations:** Store your JSON configuration files in version control for traceability.
 - **Test in Staging:** Validate deployments in a non-production environment before rolling out to production.
 - **Monitor Logs:** Regularly review deployment and ArcGIS logs for early detection of issues.
 - **Stay Updated:** Keep ArcGIS software and the DSC module up to date with the latest patches and releases.  
-    - [Upgrade PowerShell DSC Module for ArcGIS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-PowerShell-DSC-Module-for-ArcGIS)
-    - [Download and Install patches for ArcGIS Enterprise](https://github.com/Esri/arcgis-powershell-dsc/wiki/Download-and-Install-patches-for-ArcGIS-Enterprise)
+    - [Upgrade PowerShell DSC Module for ArcGIS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-ArcGIS-DSC-Module)
+    - [Manage ArcGIS Enterprise Patches](https://github.com/Esri/arcgis-powershell-dsc/wiki/Manage-ArcGIS-Enterprise-Patches)
 
 ---
 
@@ -43,7 +43,7 @@ Follow these steps to deploy and configure ArcGIS GeoEnrichment Server:
 - Ensure all prerequisites are met see [Prerequisites](#prerequisites).
 - Place all required installers, license files, and your JSON configuration on the the orchestrating and target node(s).
 
-> **Tip** The ArcGIS Module can also be used to download the ArcGIS Software. Refer to [Downloading ArcGIS Installation Setups](https://github.com/Esri/arcgis-powershell-dsc/wiki/Downloading-ArcGIS-Installation-Setups)
+> **Tip** The ArcGIS Module can also be used to download ArcGIS software. Refer to [Downloading ArcGIS Software Installers](https://github.com/Esri/arcgis-powershell-dsc/wiki/Download-ArcGIS-Installers).
 
 ### 2. Install the PowerShell DSC ArcGIS Module
 
@@ -73,7 +73,7 @@ Invoke-ArcGISConfiguration -ConfigurationParametersFile $configFile -Mode Instal
 - `-Credential`: Service account credentials (used for remote execution).
 - `-DebugSwitch`: (Optional) - Enables Portal for ArcGIS and ArcGIS Server `DEBUG` log level for troubleshooting. To avoid disk space filling up, once the deployment completes and has been validated, re-run the `Invoke-ArcGISConfiguration` command without `DebugSwitch` to reset the log level to `WARNING`
 
-> **Tip:** For comprehensive details on available command-line parameters, refer to the [PowerShell DSC ArcGIS Module Command-Line Parameters documentation](https://github.com/Esri/arcgis-powershell-dsc/wiki/PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters#v300-and-above).
+> **Tip:** For details on available command-line parameters, see the [ArcGIS DSC Command Reference](ArcGIS-DSC-Command-Reference).
 
 ### 4. Monitor Progress
 

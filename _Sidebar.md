@@ -1,114 +1,111 @@
 # Documentation
 #### [Home](home)
-
 #### [Quick Start Guide](Quick-Start-Guide)
 #### [Supported ArcGIS Versions](Supported-ArcGIS-Versions)
-#### [Sample Json Configuration Files](https://github.com/Esri/arcgis-powershell-dsc/tree/main/SampleConfigs)
+#### [Troubleshooting ArcGIS DSC](Troubleshooting-ArcGIS-DSC)
+#### [Sample JSON Configurations](https://github.com/Esri/arcgis-powershell-dsc/tree/main/SampleConfigs)
 
 <details>
-<summary>Show More</summary>
+<summary>More Documentation</summary>
 
-> #### [PowerShell DSC ArcGIS Module Command Line Parameters](PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)
-> #### [Password Files and Encrypted Deployments](Password-Files-and-Encrypted-Deployments)
-> #### [Use System Environment Variables to store Passwords](Use-System-Environment-Variables-to-store-Passwords)
-> #### [Using Internet Protocol (IP) address instead of Fully Qualified Domain Names (FQDN)](Using-Internet-Protocol-(IP)-address-instead-of-Fully-Qualified-Domain-Names-(FQDN))
-> #### [Downloading ArcGIS Installation Setups](Downloading-ArcGIS-Installation-Setups)
-> #### [Download and Install ArcGIS Enterprise Patches](Download-and-Install-patches-for-ArcGIS-Enterprise)
-> #### [Configure the ArcGIS Module to use WinRM HTTPS](Configure-the-ArcGIS-Module-to-use-WinRM-HTTPS)
-> #### [How to retrieve the ConfigData.SQLServerClient.ProductID for Microsoft SQL Server client ODBC drivers](How-to-retrieve-the-ConfigData.SQLServerClient.ProductID-for-Microsoft-SQL-Server-client-ODBC-drivers)
-> #### [Upgrade PowerShell DSC Module for ArcGIS](Upgrade-PowerShell-DSC-Module-for-ArcGIS)
+> ##### Configuration and security
+> ###### [ArcGIS DSC Command Reference](ArcGIS-DSC-Command-Reference)
+> ###### [Encrypt ArcGIS DSC Credentials and MOFs](Encrypt-ArcGIS-DSC-Credentials-and-MOFs)
+> ###### [Use Environment Variables for ArcGIS DSC Credentials](ArcGIS-DSC-Environment-Variables)
+> ###### [Use IP Addresses in ArcGIS DSC](Use-IP-Addresses-in-ArcGIS-DSC)
+> ###### [WinRM HTTPS](Use-WinRM-HTTPS)
+> ###### [Deploy ArcGIS DSC in a DMZ](Deploy-ArcGIS-DSC-in-a-DMZ)
+> ###### [Find the SQL Server ODBC Driver Product Code](Find-SQL-ODBC-Product-Code)
+
+> ##### Operations
+> ###### [Download ArcGIS Installers](Download-ArcGIS-Installers)
+> ###### [Manage ArcGIS Enterprise Patches](Manage-ArcGIS-Enterprise-Patches)
+> ###### [Upgrade the ArcGIS DSC Module](Upgrade-ArcGIS-DSC-Module)
 
 </details>
 
-> 
 > #### ArcGIS Enterprise
-> 
-
 <details>
-<summary>Show More</summary>
+<summary>Deployment and administration</summary>
 
-> ##### [Scenarios and Site Configurations](Scenarios-and-Site-Configurations)
-> ##### [Create a base ArcGIS Enterprise deployment on one machine](Create-a-base-ArcGIS-Enterprise-deployment-on-one-machine)
-> ##### [Create a base ArcGIS Enterprise deployment on two machines](Create-a-base-ArcGIS-Enterprise-deployment-on-two-machines)
-> ##### [Create a base ArcGIS Enterprise deployment on three machines](Create-a-base-ArcGIS-Enterprise-deployment-on-three-machines)
-> ##### [Create a base ArcGIS Enterprise deployment on many machines](Create-a-base-ArcGIS-Enterprise-deployment-on-many-machines)
-> ##### [Deploy ArcGIS Enterprise with Java Web Adaptors using the PowerShell DSC Module for ArcGIS](Deploy-ArcGIS-Enterprise-with-Java-Web-Adaptors-using-the-PowerShell-DSC-Module-for-ArcGIS)
-> ##### [Upgrade an ArcGIS Enterprise deployment](Upgrade-an-ArcGIS-Enterprise-deployment)
+> ##### [ArcGIS Enterprise Deployment Scenarios](ArcGIS-Enterprise-Deployment-Scenarios)
+> ##### [Using Load Balancers with ArcGIS Enterprise](ArcGIS-Enterprise-Load-Balancers)
+> ##### [Deploy ArcGIS Enterprise (single machine)](Deploy-ArcGIS-Enterprise-on-one-machine)
+> ##### [Deploy ArcGIS Enterprise (three machines)](Deploy-ArcGIS-Enterprise-on-three-machines)
+> ##### [Deploy ArcGIS Enterprise (three machines, Portal and Server pairs)](Deploy-ArcGIS-Enterprise-with-Portal-and-Server-pairs)
+> ##### [Deploy ArcGIS Enterprise (multiple machines)](Deploy-ArcGIS-Enterprise-on-many-machines)
+> ##### [Deploy ArcGIS Enterprise with Java Web Adaptors](Deploy-ArcGIS-Enterprise-with-Java-Web-Adaptors)
+> ##### [Upgrade ArcGIS Enterprise](Upgrade-ArcGIS-Enterprise)
 > ##### [Upgrade ArcGIS Insights](Upgrade-ArcGIS-Insights)
-> ##### [Automate ArcGIS Enterprise backups and restores with the WebGISDR tool](Use-PowerShell-DSC-ArcGIS-Module-to-create-ArcGIS-Enterprise-backups-and-restores-with-the-WebGISDR-tool)
-> ##### [Uninstall an ArcGIS Enterprise deployment](Uninstall-an-ArcGIS-Enterprise-deployment)
+> ##### [ArcGIS Enterprise Backup and Restore with WebGISDR](ArcGIS-Enterprise-WebGISDR)
+> ##### [Uninstall an ArcGIS Enterprise deployment](Uninstall-ArcGIS-Enterprise)
+> ##### [Portal URL Configuration](Portal-URL-Configuration)
 
 </details>
 
-> 
-> #### Server Roles
->
-
+> #### ArcGIS Enterprise servers
 <details>
-<summary>Show More</summary>
+<summary>Deployment and publishing</summary>
 
-> ##### [Deploy an ArcGIS GeoEnrichment Server site on one machine](Deploy-ArcGIS-GeoEnrichment-Server)
-> ##### [Deploy an ArcGIS Data Pipelines Server site on one machine](Deploy-ArcGIS-Data-Pipelines-Server)
-> ##### [Deploy an ArcGIS Notebook Server site on one machine that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-Linux-Containers)
-> ##### [Deploy an ArcGIS Notebook Server site on many machines that uses Linux Containers](Deploy-an-ArcGIS-Notebook-Server-site-on-many-machines-that-uses-Linux-Containers)
-> ##### [Deploy an ArcGIS Notebook Server site on one machine that uses windows containers](Deploy-an-ArcGIS-Notebook-Server-site-on-one-machine-that-uses-windows-containers)
-> ##### [Deploy an ArcGIS GeoEvent Server site on one machine](Deploy-an-ArcGIS-GeoEvent-Server-site-on-one-machine)
-> ##### [Deploy an ArcGIS GIS Server site on one machine](Deploy-an-ArcGIS-GIS-Server-site-on-one-machine)
-> ##### [Deploy an ArcGIS Image Server site on one machine](Deploy-an-ArcGIS-Image-Server-site-on-one-machine)
-> ##### [Register an Enterprise Geodatabase with ArcGIS Server site](Register-an-Enterprise-Geodatabase-with-ArcGIS-Server-site)
-> ##### [Publish GIS Services](Publishing-GIS-Services-via-the-ArcGIS-Module)
+> ##### [Deploy ArcGIS GeoEnrichment Server (single machine)](Deploy-ArcGIS-GeoEnrichment-Server)
+> ##### [Deploy ArcGIS Data Pipelines Server (single machine)](Deploy-ArcGIS-Data-Pipelines-Server)
+> ##### [Deploy ArcGIS Velocity Server (single machine)](Deploy-ArcGIS-Velocity-Server)
+> ##### [Deploy ArcGIS Reality Server (single machine)](Deploy-ArcGIS-Reality-Server)
+> ##### [Deploy ArcGIS Mission Server (single machine)](Deploy-ArcGIS-Mission-Server)
+> ##### [Deploy ArcGIS Notebook Server (Linux containers, single machine)](Deploy-ArcGIS-Notebook-Server-with-Linux-Containers-on-one-machine)
+> ##### [Deploy ArcGIS Notebook Server (Linux containers, multiple machines)](Deploy-ArcGIS-Notebook-Server-with-Linux-Containers-on-many-machines)
+> ##### [Deploy ArcGIS Notebook Server (Windows containers, single machine)](Deploy-ArcGIS-Notebook-Server-with-Windows-Containers-on-one-machine)
+> ##### [Deploy ArcGIS Video Server (single machine)](Deploy-ArcGIS-Video-Server)
+> ##### [Deploy ArcGIS GeoEvent Server (single machine)](Deploy-ArcGIS-GeoEvent-Server-on-one-machine)
+> ##### [Deploy ArcGIS GIS Server (single machine)](Deploy-ArcGIS-GIS-Server-on-one-machine)
+> ##### [Deploy ArcGIS Image Server (single machine)](Deploy-ArcGIS-Image-Server-on-one-machine)
+> ##### [Register an Enterprise Geodatabase with ArcGIS Server](Register-Enterprise-Geodatabase)
+> ##### [Publish GIS Services](Publish-GIS-Services)
 
 </details>
 
->
-> #### ArcGIS Pro 
-> 
-
+> #### ArcGIS Pro
 <details>
-<summary>Show More</summary>
+<summary>Deployment and licensing</summary>
 
-> ##### [Deploy an ArcGIS Pro Single Use License](Deploy-an-ArcGIS-Pro-Single-Use)
-> ##### [Deploy an ArcGIS Pro Concurrent Use License](Deploy-an-ArcGIS-Pro-Concurrent-Use)
-> ##### [Deploy an ArcGIS Pro Named User License](Deploy-an-ArcGIS-Pro-Named-User)
-> ##### [Upgrade an ArcGIS Pro Single Use deployment](Upgrade-an-ArcGIS-Pro-Single-Use-deployment)
+> ##### [Deploy ArcGIS Pro with Single-Use Licensing](Deploy-ArcGIS-Pro-Single-Use)
+> ##### [Deploy ArcGIS Pro with Concurrent-Use Licensing](Deploy-ArcGIS-Pro-Concurrent-Use)
+> ##### [Deploy ArcGIS Pro with Named-User Licensing](Deploy-ArcGIS-Pro-Named-User)
+> ##### [Upgrade ArcGIS Pro Single Use](Upgrade-ArcGIS-Pro-Single-Use)
 
 </details>
 
-> 
 > #### ArcGIS Desktop
-> 
-
 <details>
-<summary>Show More</summary>
+<summary>Deployment and licensing</summary>
 
-> ##### [Deploy an ArcGIS Desktop Single Use License](Deploy-an-ArcGIS-Desktop-Single-Use)
-> ##### [Deploy an ArcGIS Desktop Float Use License](Deploy-an-ArcGIS-Desktop-Float-Use)
-> ##### [Upgrade an ArcGIS Desktop Single Use deployment](Upgrade-an-ArcGIS-Desktop-Single-Use-deployment)
-> ##### [Upgrade an ArcGIS License Manager deployment](Upgrade-an-ArcGIS-License-Manager-deployment)
+> ##### [Deploy ArcGIS Desktop Single Use License](Deploy-ArcGIS-Desktop-Single-Use)
+> ##### [Deploy ArcGIS Desktop Float Use License](Deploy-ArcGIS-Desktop-Float-Use)
+> ##### [Upgrade ArcGIS Desktop Single Use](Upgrade-ArcGIS-Desktop-Single-Use)
+> ##### [Upgrade ArcGIS License Manager](Upgrade-ArcGIS-License-Manager)
 
 </details>
 
-## Variable Reference Guides
-
-#### [New Variables Introduced in each PowerShell DSC Module Version](New-Variables-Introduced-in-each-PowerShell-DSC-Module-Version)
-#### [v5.1.x](v5.1.x-Variables-reference-page-for-JSON-configuration-files)
+## Module and Configuration References
+#### [ArcGIS DSC Module Version Changes](ArcGIS-DSC-Module-Version-Changes)
+#### [v5.2.x JSON Configuration Reference](v5.2-JSON-Configuration-Reference)
 
 <details>
-<summary>Show More</summary>
+<summary>Previous module versions</summary>
 
-#### [v5.0.x](v5.0.x-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.5.0](v4.5.0-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.4.0](v4.4.0-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.3.0](v4.3.0-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.2.1](v4.2.1-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.2.0](v4.2.0-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.1.0](v4.1.0-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.0.2](v4.0.2-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.0.1](v4.0.1-Variables-reference-page-for-JSON-configuration-files)
-#### [v4.0.0](v4.0.0-Variables-reference-page-for-JSON-configuration-files)
+#### [v5.1.x JSON Configuration Reference](v5.1-JSON-Configuration-Reference)
+#### [v5.0.x JSON Configuration Reference](v5.0-JSON-Configuration-Reference)
+#### [v4.5.0 JSON Configuration Reference](v4.5.0-JSON-Configuration-Reference)
+#### [v4.4.0 JSON Configuration Reference](v4.4.0-JSON-Configuration-Reference)
+#### [v4.3.0 JSON Configuration Reference](v4.3.0-JSON-Configuration-Reference)
+#### [v4.2.1 JSON Configuration Reference](v4.2.1-JSON-Configuration-Reference)
+#### [v4.2.0 JSON Configuration Reference](v4.2.0-JSON-Configuration-Reference)
+#### [v4.1.0 JSON Configuration Reference](v4.1.0-JSON-Configuration-Reference)
+#### [v4.0.2 JSON Configuration Reference](v4.0.2-JSON-Configuration-Reference)
+#### [v4.0.1 JSON Configuration Reference](v4.0.1-JSON-Configuration-Reference)
+#### [v4.0.0 JSON Configuration Reference](v4.0.0-JSON-Configuration-Reference)
 
 </details>
 
-## Appendix
-
-#### [Scripts to push the ArcGIS Module](Scripts-to-push-the-ArcGIS-Module)
+## Module Deployment
+#### [Deploy the ArcGIS DSC Module to Nodes](Deploy-ArcGIS-Module-to-Nodes)

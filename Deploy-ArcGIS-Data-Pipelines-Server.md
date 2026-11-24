@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide provides step-by-step instructions for deploying and configuring [ArcGIS DataPipelines Server](https://enterprise.arcgis.com/en/datapipelines/latest/install/windows/overview.htm) using the PowerShell DSC ArcGIS Module. The approach leverages Desired State Configuration (DSC) to automate installation, licensing, and integration with ArcGIS Enterprise environments, ensuring repeatable and reliable deployments.
+This guide provides step-by-step instructions for deploying and configuring [ArcGIS DataPipelines Server](https://doc.esri.com/en/arcgis-data-pipelines/latest/install-and-administer/data-pipelines-server-install-guide.html?pivots=os-windows) using the PowerShell DSC ArcGIS Module. The approach leverages Desired State Configuration (DSC) to automate installation, licensing, and integration with ArcGIS Enterprise environments, ensuring repeatable and reliable deployments.
 
 ## Prerequisites
 
@@ -21,13 +21,13 @@ Before you begin, ensure the following prerequisites are met:
 
 ## Best Practices and Summary
 
-- **Use Secure Credential Handling:** Prefer [environment variables](https://github.com/Esri/arcgis-powershell-dsc/wiki/Use-System-Environment-Variables-to-store-Passwords) or [encrypted files](https://github.com/Esri/arcgis-powershell-dsc/wiki/Password-Files-and-Encrypted-Deployments) for passwords.
+- **Keep passwords out of JSON:** Use [environment variables](https://github.com/Esri/arcgis-powershell-dsc/wiki/ArcGIS-DSC-Environment-Variables) only if machine-scoped variables meet your security requirements; they are not encrypted. For encrypted files, see [encrypted password files](https://github.com/Esri/arcgis-powershell-dsc/wiki/Encrypt-ArcGIS-DSC-Credentials-and-MOFs).
 - **Version Control Configurations:** Store your JSON configuration files in version control for traceability.
 - **Test in Staging:** Validate deployments in a non-production environment before rolling out to production.
 - **Monitor Logs:** Regularly review deployment and ArcGIS logs for early detection of issues.
 - **Stay Updated:** Keep ArcGIS software and the DSC module up to date with the latest patches and releases.
-	- [Upgrade PowerShell DSC Module for ArcGIS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-PowerShell-DSC-Module-for-ArcGIS)
-	- [Download and Install patches for ArcGIS Enterprise](https://github.com/Esri/arcgis-powershell-dsc/wiki/Download-and-Install-patches-for-ArcGIS-Enterprise)
+	- [Upgrade PowerShell DSC Module for ArcGIS](https://github.com/Esri/arcgis-powershell-dsc/wiki/Upgrade-ArcGIS-DSC-Module)
+	- [Manage ArcGIS Enterprise Patches](https://github.com/Esri/arcgis-powershell-dsc/wiki/Manage-ArcGIS-Enterprise-Patches)
 
 ---
 
@@ -70,7 +70,7 @@ Invoke-ArcGISConfiguration -ConfigurationParametersFile $configFile -Mode Instal
 - `-Credential`: Service account credentials (used for remote execution).
 - `-DebugSwitch`: Enables verbose logging for troubleshooting.
 
-> **Tip:** For comprehensive details on available command-line parameters, refer to the [PowerShell DSC ArcGIS Module Command-Line Parameters documentation](https://github.com/Esri/arcgis-powershell-dsc/wiki/PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters#v300-and-above).
+> **Tip:** For details on available command-line parameters, see the [ArcGIS DSC Command Reference](ArcGIS-DSC-Command-Reference).
 
 ### 4. Monitor Progress
 
@@ -130,7 +130,7 @@ Deployment is driven by a JSON configuration file. Below is a summary of the key
 - `ConfigData.WebAdaptor`: Web Adaptor installer and settings.
 - `ConfigData.Federation`: Portal federation details (host, port, context, admin credentials).
 
-> **Note:** See `SampleConfigs/v5/v5.1.0/Gis Servers/GISServer-DataPipelines.json` for a complete example.
+> **Note:** See `SampleConfigs/v5/v5.1.0/Gis Servers/SingleMachine-DataPipelinesServer.json` for a complete example.
 
 ## Validation and Troubleshooting
 
