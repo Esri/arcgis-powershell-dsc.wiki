@@ -58,6 +58,10 @@ For product interoperability, operating-system requirements, and product lifecyc
 | Data Reviewer | 10.9.1 | 10.9.1 | 10.9.1, 10.8.1 | 10.9.1, 10.8.1 |
 | Workflow Manager Classic | 10.9.1 | 10.9.1 | 10.9.1, 10.8.1 | 10.9.1, 10.8.1 |
 | Location Referencing | Not Supported | Not Supported | 10.8.1 | 10.8.1 |
+| Deep Learning Libraries | 12.2, 12.1, 12.0, 11.5, 11.4, 11.3, 11.2, 11.1, 11.0 | Not Supported | Not Supported | Not Supported |
+| ArcGIS Raster Data | 1.0.1014 | Not Supported | Not Supported | Not Supported |
+| DJI Thermal Camera Support | 12.2 | Not Supported | Not Supported | Not Supported |
+| ArcGIS Coordinate System Data | 12.2, 12.1 | Not Supported | Not Supported | Not Supported |
 
 ## ArcGIS Pro
 
