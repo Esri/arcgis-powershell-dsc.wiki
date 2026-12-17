@@ -89,47 +89,75 @@ Deployment is driven by a JSON configuration file. Below is a summary of the key
 
 ```json
 {
-	"AllNodes": [
-		{
-			"NodeName": "[Machine Name]",
-			"Role": ["Server", "WebAdaptor", "RasterDataStoreItem"],
-			"WebAdaptorConfig": [
-				{ "Role": "Server" }
-			]
-		}
-	],
-	"ConfigData": {
-		"Version": "[ArcGIS Version]",
-		"ServerRole": "RealityServer",
-		"ServerContext": "reality",
-		"Credentials": { ... },
-		"Server": {
-			"LicenseFilePath": "[License File Path]",
-			"Installer": {
-				"Path": "[Server Installer Path]",
-				"VolumePaths": [ ... ],
-				"InstallDir": "[Server Install Dir]"
-			},
-			"ServerDirectoriesRootLocation": "C:\\arcgisserver\\directories",
-			"ConfigStoreLocation": "C:\\arcgisserver\\config-store",
-			"PrimarySiteAdmin": { ... },
-			"Extensions": { ... }
-		},
-		"RealityServer": {
-			"LicenseFilePath": "[Reality License File Path]",
-			"Installer": {
-				"Path": "[Reality Server Installer Path]"
-			}
-		},
-		"DataStoreItems": {
-			"RasterStore": {
-				"FileShareLocalPath": "[File Share Local Path]",
-				"FileShareName": "[File Share Name]"
-			}
-		},
-		"WebAdaptor": { ... },
-		"Federation": { ... }
-	}
+    "AllNodes": [
+        {
+            "NodeName": "[Machine Name]",
+            "Role": [
+                "Server",
+                "WebAdaptor",
+                "RasterDataStoreItem"
+            ],
+            "WebAdaptorConfig": [
+                {
+                    "Role": "Server"
+                }
+            ]
+        }
+    ],
+    "ConfigData": {
+        "Version": "[ArcGIS Version]",
+        "ServerRole": "RealityServer",
+        "ServerContext": "reality",
+        "Credentials": { ... },
+        "Server": {
+            "LicenseFilePath": "[License File Path]",
+            "Installer": {
+                "Path": "[Server Installer Path]",
+                "VolumePaths": [ ... ],
+                "InstallDir": "[Server Install Dir]"
+            },
+            "ServerDirectoriesRootLocation": "C:\\arcgisserver\\directories",
+            "ConfigStoreLocation": "C:\\arcgisserver\\config-store",
+            "PrimarySiteAdmin": { ... },
+            "Extensions": {
+                "DeepLearningLibraries": {
+                    "Installer": {
+                        "Path": "[Server Deep Learning Libraries Installer Path]"
+                    }
+                },
+                "CoordinateSystemsData": {
+                    "Installer": {
+                        "Path": "[Coordinate Systems Data Installer Path]"
+                    }
+                },
+                "RasterData": {
+                    "Version": "[Raster Data Version]",
+                    "Installer": {
+                        "Path": "[Raster Data Installer Path]"
+                    }
+                },
+                "DJI": {
+                    "Installer": {
+                        "Path": "[Server DJI Installer Path]"
+                    }
+                }
+            }
+        },
+        "RealityServer": {
+            "LicenseFilePath": "[Reality License File Path]",
+            "Installer": {
+                "Path": "[Reality Server Installer Path]"
+            }
+        },
+        "DataStoreItems": {
+            "RasterStore": {
+                "FileShareLocalPath": "[File Share Local Path]",
+                "FileShareName": "[File Share Name]"
+            }
+        },
+        "WebAdaptor": { ... },
+        "Federation": { ... }
+    }
 }
 ```
 
